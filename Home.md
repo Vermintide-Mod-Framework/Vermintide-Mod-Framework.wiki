@@ -1,3 +1,5 @@
+(this is very old text I made when I started to work on the new VMF. It's outdated, but can be helpful in the future)
+
 Goals
 =====
 The old Vermintide Mod Framework is a good tool, but it has a lot of legacy code, some of its components' code is hardly readable, and after the new workshop update it's more like a bunch of functions than a framework. So I decided to rewrite the whole thing from the scratch. My goals were:
