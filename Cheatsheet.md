@@ -56,7 +56,7 @@ Initializes mod data:
   mod_data.description = "Mod description" -- Readable mod description
   mod_data.is_togglable = true -- If the mod can be enabled/disabled
   mod_data.is_mutator = true -- If the mod is mutator
-  mod_data.mutator_setting = { -- Extra settings for mutator
+  mod_data.mutator_settings = { -- Extra settings for mutator
       ...
   }
   mod_data.options_widgets = { -- Widgets in the options menu
