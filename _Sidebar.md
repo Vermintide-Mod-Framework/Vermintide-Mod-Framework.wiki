@@ -7,7 +7,7 @@
 * **[Get Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools)**
 * **[Get Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
 * **[Get Vermintide's Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
-* **[Install VMF](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
+* **[Installing VMF](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
 * **[Building Your First Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
 * **[Using Steam Workshop](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**
 
