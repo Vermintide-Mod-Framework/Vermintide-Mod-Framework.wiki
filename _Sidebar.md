@@ -5,6 +5,7 @@
 
 * **[Quickstart Guide](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Quickstart-Guide)** **(start here)**
 * **[Get Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools)**
+* **[Get Pre-Made Setup Folder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Pre-Made-Setup-Folder)**
 * **[Get Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
 * **[Get Vermintide's Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
 * **[Installing VMF](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
