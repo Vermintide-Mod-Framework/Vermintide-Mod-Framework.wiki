@@ -1,4 +1,4 @@
-# **[Overview](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Overview)**
+# **[Overview](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Home)**
 
 
 ## Getting Started
