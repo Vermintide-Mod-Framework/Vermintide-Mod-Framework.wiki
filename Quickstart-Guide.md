@@ -2,7 +2,7 @@
 
 So you've got some great mod idea, or maybe just a lot of questions. You've come to the right place.
 
-This quickstart guide has everything you'll need to set out on a lifetime of shaping Vermintide to whatever you're interested in. You'll soon find yourself wishing you could do this for every game you play.
+This quickstart guide has everything you'll need to set out on a lifetime of shaping Vermintide to whatever you're interested in. You'll soon find yourself wishing you could do this for every game!
 
 
 ## Steps to Getting Started
