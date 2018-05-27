@@ -1,1 +1,0 @@
-For now, there is no documentation. But you can use [this cheatsheet](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Cheatsheet) and another modders' mods as an example. The documentation will be added later. Also, you can ask your questions on [Vermintide Modders](https://discord.gg/gFWAJjX) discord server.
