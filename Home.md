@@ -2,7 +2,7 @@
 
 ### About this Wiki:
 
-These pages serve as a helpful resource for aspiring and veteran Vermintide modders that would like to work with VMF.
+These pages serve as a helpful resource for aspiring modders that would like to work with VMF.
 
 New users should check out our **[Quickstart Guide](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Quickstart-Guide)**.
 
