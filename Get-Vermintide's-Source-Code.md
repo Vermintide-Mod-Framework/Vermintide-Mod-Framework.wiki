@@ -13,5 +13,5 @@ Vermintide modders have historically used decompiled Lua code to write mods. The
 ## How to Get Vermintide's Source Code:
 
 1. With **[Git](https://git-scm.com/downloads)** installed on your computer, double-click the `Setup Vermintide Source Code` files in the mod setup folder of the previous steps. These files exist for both versions of the game in their respective folders.
-2. The source code should download directly from GitHub and fill the folder. If you receive a message about `Git` not being a valid command, it isn't installed properly.
+2. The source code should download directly from **[GitHub](https://github.com/Aussiemon?utf8=%E2%9C%93&tab=repositories&q=Source-Code&type=&language=)** and fill the folder. If you receive a message about `Git` not being a valid command, it isn't installed properly.
 3. To update the source code as future versions release, use the `Update Vermintide Source Code` file in the same directory.
