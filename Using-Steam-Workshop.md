@@ -17,6 +17,10 @@ In the previous step, you uploaded your first mod to the workshop. After uploadi
 
 ## How to Use the Steam Workshop:
 
+**IMPORTANT NOTE: The workshop allows you to set 'required mods' that must be installed before your own workshop item.**
+
+**If your new mod is built to use VMF, remember to set it as one of your mod's dependencies!**
+
 ### Using the Configuration File:
 
 Every mod has its own configuration file that determines how it uploads to the Steam Workshop. The configuration file will always overwrite the title, description, and visibility you set at the workshop page, so keep this in mind when uploading your changes. VMB generates these configuration files automatically for us, but only with placeholder information.
