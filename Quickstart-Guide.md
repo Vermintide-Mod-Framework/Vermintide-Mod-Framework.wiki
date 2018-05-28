@@ -49,3 +49,11 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 * **Vanilla**: An adjective that refers to the state of the game when unmodified.
 
 * **Workshop**: The **[Steam Workshop](https://steamcommunity.com/app/552500/workshop/)**, a place to upload and share mods with others. All mods must be subscribed to at the workshop to function.
+
+<p align="center">
+<b>
+<a href="https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools">
+Let's Get Started!
+</a>
+</b>
+</p>
