@@ -4,7 +4,7 @@ So you have a great mod idea, or maybe just a lot of questions. You've come to t
 
 This quickstart guide has everything you'll need to set out on a lifetime of shaping Vermintide to whatever you're interested in. You'll soon find yourself wishing you could do this for every game!
 
-Please keep in mind that mod support for Vermintide is still in an early state. If you don't have any experience (basic experience is fine) with programming and text editors, you might have a hard time.
+Please keep in mind that mod support for is still in an early state. If you don't have any experience (basic experience is fine) with programming and text editors, you might have a hard time.
 
 
 ## Steps to Getting Started:
