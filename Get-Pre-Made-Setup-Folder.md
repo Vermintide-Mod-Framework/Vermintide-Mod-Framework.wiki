@@ -5,7 +5,9 @@
 </b>
 </p>
 
-Starting out is the most difficult part of creating mods, so we've prepared a pre-made collection of links and scripts to ease the process.
+Starting out is the most difficult part of creating mods. 
+
+We've prepared a pre-made collection of links and scripts to ease the process.
 
 ## Setup the Pre-Made Setup Folder:
 
