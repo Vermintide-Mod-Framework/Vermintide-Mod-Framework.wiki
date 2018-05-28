@@ -8,6 +8,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 
 ## Steps to Getting Started:
+
 1. **[Get the Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools) <-**
 2. **[Download the Pre-Made Setup Folder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Pre-Made-Setup-Folder)**
 3. **[Download Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
