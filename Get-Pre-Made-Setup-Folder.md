@@ -13,5 +13,5 @@ Starting out is the most difficult part of creating mods, so we've prepared a pr
 2. Download the **[latest version](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup/archive/master.zip)** of the project.
 3. Unzip the contents into the folder from Step 1.
 4. If you don't already have **[Git](https://git-scm.com/downloads)** installed on your computer, download and install with default settings. A link is provided in the mod setup folder.
-5. **Recommended, but optional:** Install 7-Zip (link provided) or an equivalent to easily right-click -> unpack zipped projects. 
-6. **Recommended, but optional:** Install Notepad++ (link provided) or an equivalent text editor to easily right-click -> open Lua and other files.
+5. **Recommended, but optional:** Install 7-Zip (link provided) or an equivalent to easily right-click and unpack zipped projects. 
+6. **Recommended, but optional:** Install Notepad++ (link provided) or an equivalent text editor to easily right-click and edit Lua files.
