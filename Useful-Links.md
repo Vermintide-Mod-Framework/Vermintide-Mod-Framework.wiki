@@ -14,7 +14,7 @@
 
 **[Vermintide Mod Framework](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework)**
 
-**[Vermintide Pre-Made Mod Setup](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup)
+**[Vermintide Pre-Made Mod Setup](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup)**
 
 **[Vermintide Bundle Reader](https://github.com/griffin02/BundleReaderBetaRelease)**
 
