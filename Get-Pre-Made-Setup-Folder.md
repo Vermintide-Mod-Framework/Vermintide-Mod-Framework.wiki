@@ -5,7 +5,7 @@
 </b>
 </p>
 
-Starting out is the most difficult part of creating mods. 
+Starting out is the difficult part.
 
 We've prepared a pre-made collection of links and scripts to ease the process.
 
