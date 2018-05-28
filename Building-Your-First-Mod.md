@@ -7,7 +7,7 @@
 
 If you've followed the previous steps, you're ready to build.
 
-Vermintide searches for mods by checking what you're subscribed to on the Steam Workshop. This means that you have to subscribe to the mod you're building before you can test it. Luckily, you can load any subscribed mod bundle, even if it wasn't downloaded from the workshop. If you build a mod with VMB, it'll automatically replace the downloaded file with your new file, so you can test your mods without uploading at every change.
+Vermintide searches for mods by checking what you're subscribed to on the Steam Workshop. This means you have to subscribe to the mod you're building before you can test it. Luckily, you can load any subscribed mod bundle, even if it wasn't downloaded from the workshop. If you build a mod with VMB, it'll automatically replace the downloaded file with your new file, so you can test your mods without uploading at every change.
 
 In this step, we'll walk through creating, building, and uploading your very first mod.
 
@@ -16,7 +16,7 @@ In this step, we'll walk through creating, building, and uploading your very fir
 
 1. In your mod setup folder, open the `vermintide-mod-builder` folder.
 2. Double-click the `_Create Mod` file
-3. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
+3. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two bundle files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
 4. Enter the game number for which you're making this mod. For Vermintide 2, use '2'.
 5. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
 5. If everything was installed correctly, your web browser will open and navigate to the Steam Workshop. You may need to sign-in to your Steam account to continue. If you can't find the page again, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
@@ -33,7 +33,7 @@ Let's go over the basic structure of an official Vermintide mod.
 
 The first item to note is the .mod file, located at the root directory of your mod. This mod is a renamed Lua file that Vermintide looks for to know what Lua files should be run immediately when your mod is loaded. You can open the .mod file with a text editor.
 
-The linchpin of every mod is a .resource_package file. If you built your mod with VMB, this file is located at `resource_packages\<Mod Name>\`. The resource package is a list of every file you want to go into your mod bundle and therefore the game. You can easily edit the resource package with a text editor.
+The linchpin of every mod is a .resource_package file. If you built your mod with VMB, this file is located at `resource_packages\<Mod Name>\`. The resource package is a list of every file you inside your mod bundle and therefore the game. You can easily edit the resource package with a text editor.
 
 The last part of your mod we'll talk about is the main script. Every VMF mod has a main Lua file. In your mod, this is located at `scripts/mods/<Mod Name>/<Mod Name>.lua`. Let's open this file with a text editor to make our change.
 
