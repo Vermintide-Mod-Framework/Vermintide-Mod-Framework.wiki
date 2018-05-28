@@ -12,7 +12,7 @@ Vermintide searches for mods by checking what you're subscribed to on the Steam 
 In this step, we'll walk through creating, building, and uploading your very first mod.
 
 
-## How to Build Your First Mod
+## How to Build Your First Mod:
 
 1. In your mod setup folder, open the `vermintide-mod-builder` folder.
 
@@ -29,7 +29,7 @@ In this step, we'll walk through creating, building, and uploading your very fir
 7. Subscribe to your mod.
 
 
-### Adding Functionality
+### Adding Functionality:
 
 If you've made it this far, you've uploaded your very first mod to the Steam Workshop. The mod is 'private' right now, so you're the only person who'll be able to see it until that changes.
 
@@ -56,7 +56,7 @@ The last part of your mod we'll talk about is the main script. Every VMF mod has
 13. Save the Lua file
 
 
-### Uploading Changes
+### Uploading Changes:
 
 We've made our code change, so it's time to build the mod.
 
