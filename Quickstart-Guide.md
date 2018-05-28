@@ -10,28 +10,48 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 ## Steps to Getting Started:
 
 * **[Get the Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools)**
+
 * **[Download the Pre-Made Setup Folder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Pre-Made-Setup-Folder)**
+
 * **[Download Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
+
 * **[Download Vermintide's Decompiled Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
+
 * **[Subscribe to the Vermintide Mod Framework](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
+
 * **[Build a Test Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
+
 * **[Understand Steam Workshop](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**
 
 
 ## Common Terms:
 
 * **Bundle**: A 'package' of game files that can be read by Vermintide. These can be 'mod bundles' created by the official tools, or 'game bundles' that are downloaded with Vermintide and contain vanilla assets (e.g. textures, sounds, units).
-* **Compile**: To take files and convert them into a format that's easier for a computer to read. 
+
+* **Compile**: To take files and convert them into a format that's easier for a computer to read.
+
 * **Discord**: A free chat / voicechat program used for instant messaging and communication. VMF has its **[own public Discord group](https://discord.gg/gFWAJjX)**.
+
 * **EAC**: The anti-cheat software of Vermintide 2 that keeps dangerous mods from affecting unmodified games.
+
 * **Fatshark**: The developer of Warhammer: Vermintide.
+
 * **Git**: A system of tracking changes among files. Often used as a way to store projects.
+
 * **Hook**: A change to one of Vermintide's functions (i.e. a 'function hook' or 'to hook a function').
+
 * **Lua**: The **[language](https://www.lua.org/)** used by all Vermintide mods. Don't be discouraged; it's easy to learn!
+
 * **Mutator**: A type of mod designed to be easily toggled on/off for a single game session (e.g. stronger enemies).
+
 * **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games.
+
 * **Untrusted**: The 'modded realm' of Vermintide 2 kept separate from unmodified games.
-* **VMB**: The Vermintide Mod Builder, a program made by UnShame that simplifies mod creation. 
+
+* **VMB**: The Vermintide Mod Builder, a program made by UnShame that simplifies mod creation.
+
 * **VMF**: The Vermintide Mod Framework; AKA the reason you're here.
+
 * **Vanilla**: An adjective that refers to the state of the game when unmodified.
+
 * **Workshop**: The **[Steam Workshop](https://steamcommunity.com/app/552500/workshop/)**, a place to upload and share mods with others. All mods must be subscribed to at the workshop to function.
