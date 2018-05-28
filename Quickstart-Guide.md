@@ -8,14 +8,13 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 
 ## Steps to Getting Started:
-
-* **[Get the Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools)**
-* **[Download the Pre-Made Setup Folder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Pre-Made-Setup-Folder)**
-* **[Download Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
-* **[Download Vermintide's Decompiled Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
-* **[Subscribe to the Vermintide Mod Framework](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
-* **[Build a Test Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
-* **[Understand Steam Workshop](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**
+1. **[Get the Official Modding Tools](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools)**
+2. **[Download the Pre-Made Setup Folder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Pre-Made-Setup-Folder)**
+3. **[Download Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
+4. **[Download Vermintide's Decompiled Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
+5. **[Subscribe to the Vermintide Mod Framework](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
+6. **[Build a Test Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
+7. **[Understand Steam Workshop](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**
 
 
 ## Common Terms:
