@@ -44,7 +44,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Untrusted**: The 'modded realm' of Vermintide 2 kept separate from unmodified games.
 
-* **VMB**: The Vermintide Mod Builder, a program made by UnShame that simplifies mod creation.
+* **VMB**: The Vermintide Mod Builder, a program made by **[UnShame](https://github.com/unshame)** that simplifies mod creation.
 
 * **VMF**: The Vermintide Mod Framework; AKA the reason you're here.
 
