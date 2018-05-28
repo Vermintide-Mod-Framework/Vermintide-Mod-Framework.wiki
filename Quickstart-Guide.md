@@ -25,7 +25,7 @@ This quickstart guide has everything you'll need to set out on a lifetime of sha
 * **Fatshark**: The developer of Warhammer: Vermintide.
 * **Git**: A system of tracking changes among files. Often used as a way to store projects.
 * **Hook**: A change to one of Vermintide's functions (i.e. a 'function hook' or 'to hook a function').
-* **Lua**: The **[programming language](https://www.lua.org/)** used by all Vermintide mods. Don't be discouraged; it's easy to learn.
+* **Lua**: The **[language](https://www.lua.org/)** used by all Vermintide mods. Don't be discouraged; it's easy to learn!
 * **Mutator**: A type of mod designed to be easily toggled on/off for a single game session (e.g. stronger enemies).
 * **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games.
 * **Untrusted**: The 'modded realm' of Vermintide 2 kept separate from unmodified games.
