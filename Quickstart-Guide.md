@@ -40,6 +40,8 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games.
 
+* **SDK**: Software Development Kit. In our case, this refers to the set of official modding tools.
+
 * **Untrusted**: The 'modded realm' of Vermintide 2 kept separate from unmodified games.
 
 * **VMB**: The Vermintide Mod Builder, a program made by UnShame that simplifies mod creation.
