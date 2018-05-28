@@ -5,7 +5,7 @@
 </b>
 </p>
 
-The Vermintide Mod Builder (VMB) is a program created by **[UnShame](https://github.com/unshame)** that simplifies the process of creating mods. Before VMB, all commands and configuration had to be done by hand.
+The Vermintide Mod Builder (VMB) is a program written by **[UnShame](https://github.com/unshame)** that simplifies the process of creating mods. Before VMB, all commands and configuration had to be done by hand.
 
 The Vermintide Mod Setup folder from the previous step contains a folder to place your copy of VMB; as well as several scripts to simplify the process even further. If you're an advanced user, you may be interested in the VMB source code and documentation, which may be found [here](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder).
 
