@@ -19,7 +19,7 @@ In the previous step, you uploaded your first mod to the workshop. After uploadi
 
 **IMPORTANT NOTE:**
 
-**The workshop allows you to set 'required mods' that must be installed before your own workshop item.**
+**The workshop allows setting 'required mods' for your workshop item.**
 
 **If your new mod is built to use VMF, remember to set it as one of your mod's dependencies!**
 
