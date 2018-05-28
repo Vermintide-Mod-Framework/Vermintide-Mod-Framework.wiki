@@ -53,7 +53,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 <p align="center">
 <b>
 <a href="https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Official-Modding-Tools">
-Let's Get Started!
+Let's Get Started!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </a>
 </b>
 </p>
