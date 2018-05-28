@@ -20,7 +20,7 @@ In this step, we'll walk through creating, building, and uploading your very fir
 
 3. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two bundle files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
 
-4. Enter the game number for which you're making this mod. For Vermintide 2, use '2'.
+4. Enter the game number for which you're making this mod. For Vermintide 2, use `2`.
 
 5. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
 
@@ -31,11 +31,11 @@ In this step, we'll walk through creating, building, and uploading your very fir
 
 ### Adding Functionality:
 
-If you've made it this far, you've uploaded your very first mod to the Steam Workshop. The mod is 'private' right now, so you're the only person who'll be able to see it until that changes.
+If you've made it this far, you've uploaded your very first mod to the Steam Workshop. The mod is `private` right now, so you're the only person who'll be able to see it until that changes.
 
 Back to your setup folder for now. Let's change some code.
 
-8. In your 'vermintide-mod-builder' directory, open the folder named `mods`. This is where your VMB mods are stored. Every folder in this directory is a single mod.
+8. In your `vermintide-mod-builder` directory, open the folder named `mods`. This is where your VMB mods are stored. Every folder in this directory is a single mod.
 
 9. Inside this folder, open the folder with the name of the mod you created in Step 3.
 
