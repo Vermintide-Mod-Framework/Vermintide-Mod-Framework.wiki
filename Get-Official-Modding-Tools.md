@@ -15,7 +15,7 @@ That said, the most accessible type of mod available to us right now is also the
 All owners of Warhammer End Times: Vermintide and Warhammer: Vermintide 2 should have access to their respective game's tools.
 
 1. Open the Steam client application on your computer.
-2. At the top of the window, hover your cursor over the 'LIBRARY' tab.
-3. Select 'Tools' from the resulting drop-down list.
+2. At the top of the window, hover your cursor over the `LIBRARY` tab.
+3. Select `Tools` from the resulting drop-down list.
 4. Scroll through this list to find the official Vermintide SDK tools.
 5. Install the mod SDK for the Vermintide game you'd like to modify; to the same hard disk as Vermintide, if possible.
