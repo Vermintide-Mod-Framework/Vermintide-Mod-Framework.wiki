@@ -9,7 +9,7 @@ Starting out is the most difficult part of creating mods.
 
 We've prepared a pre-made collection of links and scripts to ease the process.
 
-## Setup the Pre-Made Setup Folder:
+## How to Setup the Pre-Made Setup Folder:
 
 1. Create a folder to store your Vermintide modding resources.
 2. Download the **[latest version](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup/archive/master.zip)** of the Vermintide Mod Setup project.
