@@ -5,7 +5,7 @@
 </b>
 </p>
 
-Every Lua mod is a change to the actual live files used by the Vermintide games. This means that we have near-infinite capacity to make changes, but also a lot of room for breaking things. On the plus side, almost everything you can break is fixed by simply restarting the game.
+Every Lua mod is a temporary change to the actual live files used by the Vermintide games. This means that we have near-infinite capacity to make changes, but also a lot of room for breaking things. On the plus side, almost everything you can break is fixed by simply restarting the game.
 
 Vermintide modders have historically used decompiled Lua code to write mods. The files are mostly accurate, but we've occasionally had problems with some of the more complex parts of the game. With official mod support, Fatshark is providing us access to their actual, uncompiled code. This means that we've never had a better time to see and understand how the game works (and therefore how to change it).
 
