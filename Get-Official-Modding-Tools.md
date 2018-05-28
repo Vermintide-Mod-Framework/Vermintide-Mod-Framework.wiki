@@ -20,6 +20,6 @@ All owners of Warhammer End Times: Vermintide and Warhammer: Vermintide 2 should
 
 3. Select `Tools` from the resulting drop-down list.
 
-4. Scroll through this list to find the official Vermintide SDK tools.
+4. Scroll through the `Tools` list to find the official Vermintide SDK tools.
 
 5. Install the mod SDK for the Vermintide game you'd like to modify; to the same hard disk as Vermintide, if possible.
