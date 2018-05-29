@@ -24,9 +24,9 @@ In the previous step, you uploaded your first mod to the workshop. After uploadi
 
 Every mod has its own configuration file that determines how it uploads to the Steam Workshop. The configuration file will always overwrite the title, description, and visibility you set at the workshop page, so keep this in mind when uploading your changes. VMB generates these configuration files automatically for us, but only with placeholder information.
 
-In your mod's folder, you'll see a file named `itemV[1|2].cfg`. The number corresponds to the game number of your mod (e.g. `itemV2.cfg` for Vermintide 2). Let's open this file with a text editor.
+In your mod's folder, you'll find a file named `itemV[1|2].cfg`, with a number that corresponds to the game number of your mod (e.g. `itemV2.cfg` for Vermintide 2). Let's open this file with a text editor.
 
-1. Note the `title` field. This is the name of your mod as it will appear in the Steam Workshop. It doesn't have to be unique, but do us all a favor and at least capitalize the first letter of every word.
+1. Note the `title` field. This is the name of your mod as it will appear in the Steam Workshop. It doesn't have to be unique, but do us all a favor and capitalize the first letter of every word.
 
 2. Note the `description` field. This is the description of your mod as it will appear in the Steam Workshop. Multi-line descriptions are supported for this field. The description will take very line within the double quotation marks, before the ending semicolon of the field, so you may copy-paste lengthy descriptions without modification.
 
