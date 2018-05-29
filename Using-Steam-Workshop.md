@@ -18,7 +18,6 @@ In the previous step, you uploaded your first mod to the workshop. After uploadi
 ## How to Use the Steam Workshop:
 
 **IMPORTANT NOTE: The workshop supports adding 'required mods' to your workshop items.**
-
 **If your new mod is built to use VMF, remember to set it as one of your mod's dependencies!**
 
 ### Using the Configuration File:
