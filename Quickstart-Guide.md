@@ -38,7 +38,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Mutator**: A type of mod designed to be easily toggled on/off for a single game session (e.g. stronger enemies).
 
-* **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games.
+* **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games. Also known as 'Approved' or 'Trusted'.
 
 * **SDK**: Software Development Kit. In our case, this refers to the set of official modding tools.
 
