@@ -30,7 +30,7 @@ In your mod's folder, you'll find a file named `itemV[1|2].cfg` that matches the
 
 2. Note the `description` field. This is the description of your mod as it will appear in the Steam Workshop. Multi-line descriptions are supported for this field. The description will take very line within the double quotation marks, before the ending semicolon of the field, so you may copy-paste lengthy descriptions without modification.
 
-3. Note the `preview` field. This is the 'icon' of your mod that appears in the Vermintide launcher and as the portrait of your mod in the workshop. By default, VMB will set this to a placeholder image in your mod folder, but it can be replaced by any 256 x 256 JPEG or PNG file. This image will be seen by every person who looks at your mod, so changing the portrait is encouraged.
+3. Note the `preview` field. This is the 'icon' of your mod that appears in the Vermintide launcher and as the portrait of your mod in the workshop. By default, VMB will set this to a placeholder image in your mod folder, but it can be replaced by any 256 x 256 JPEG or PNG file. This image will be seen by every person that looks at your mod, so changing the portrait is encouraged.
 
 4. Note the `visibility` field. This field will overwrite the visibility setting of your mod in the workshop. The potential choices are `public` and `private`.
 
