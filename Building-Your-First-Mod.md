@@ -74,4 +74,4 @@ We've made our code change, so it's time to build the mod.
 
 20. Time to upload! Run the `_Upload Mod` file to push your changes to the Steam Workshop.
 
-In the next section, we'll cover how to use common Steam Workshop features.
+In the **[next section](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**, we'll cover how to use common Steam Workshop features.
