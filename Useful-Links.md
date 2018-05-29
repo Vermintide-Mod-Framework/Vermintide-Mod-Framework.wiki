@@ -40,7 +40,7 @@
 ---
 ## **Miscellaneous Links**
 
-**[Optimizing Lua code](https://www.lua.org/gems/sample.pdf)**
+**[Optimizing Lua Code](https://www.lua.org/gems/sample.pdf)**
 
 **[Some interesting Lua tests](http://lua-users.org/wiki/OrderedAssociativeTable)**
 
