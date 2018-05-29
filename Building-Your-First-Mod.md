@@ -49,7 +49,7 @@ The last part of your mod we'll talk about is the main script. Every VMF mod has
 
 10. Find the part of your Lua script that starts with `mod:hook("", function (func, ...)`. This line is an empty hook. If you wanted to change one of Vermintide's functions / methods, this is what you'd use. The variable named `func` is a copy of the original function. The ellipsis, `...`, means "all the parameters". By calling `func` within our hook and passing it the ellipsis, we've told the hook we want to call the original function with all of its parameters.
 
-11. Between the two double quotation marks of this line, add `StateLoading.on_exit`. Using Vermintide's source code, we can find this function in `scripts/game_state/state_loading.lua`. By adding this to our hook, we've told VMF that we want our code to be called every time Vermintide uses this function.
+11. Between the two double quotation marks of this line, add `StateLoading.on_exit`. Using Vermintide's source code, we can find this function in **[scripts/game_state/state_loading.lua](https://github.com/Aussiemon/Vermintide-2-Source-Code/blob/master/scripts/game_state/state_loading.lua)**. By adding this to our hook, we've told VMF that we want our code to be called every time Vermintide uses this function.
 
 12. Add the line `mod:echo("Hello world!")` directly underneath the previous line. An 'echo' is one of VMF's functions that prints a message to the game's chat window. In this case, taken in context, we've told VMF to print "Hello world!" every time Vermintide calls "StateLoading.on_exit", followed by the original function with all of its parameters.
 
