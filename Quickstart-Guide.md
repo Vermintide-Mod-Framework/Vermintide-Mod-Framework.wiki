@@ -14,7 +14,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 3. **[Download Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**
 4. **[Download Vermintide's Decompiled Source Code](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide's-Source-Code)**
 5. **[Subscribe to the Vermintide Mod Framework](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Framework)**
-6. **[Build a Test Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
+6. **[Build Your First Mod](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Building-Your-First-Mod)**
 7. **[Understand Steam Workshop](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Using-Steam-Workshop)**
 
 
