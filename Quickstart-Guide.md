@@ -26,7 +26,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Discord**: A free chat / voicechat program used for instant messaging and communication. VMF has its **[own public Discord group](https://discord.gg/gFWAJjX)**.
 
-* **EAC**: The anti-cheat software of Vermintide 2 that keeps dangerous mods from affecting unmodified games.
+* **EAC**: The anti-cheat software of Vermintide 2 that keeps dangerous mods from affecting unmodified games. Disabled in the modded realm.
 
 * **Fatshark**: The developer of Warhammer: Vermintide.
 
