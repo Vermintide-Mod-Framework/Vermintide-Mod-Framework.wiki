@@ -34,7 +34,7 @@ In your mod's folder, you'll find a file named `itemV[1|2].cfg` that matches the
 
 4. Note the `visibility` field. This field will overwrite the visibility setting of your mod in the workshop. The potential choices are `public` and `private`.
 
-5. Note the `published_id` field. This field is the ID of your mod on its workshop. If this field ever changes, your mod may be uploaded as a duplicate. If you ever need to reset your configuration file, set this field to the numbers at the end of your workshop item's URL, with an 'L' appended to the end.
+5. Note the `published_id` field. This field is the ID of your mod at the associated workshop. If this field ever changed, your mod would be uploaded as a duplicate workshop item. When rebuilding your configuration file, this field should be set to the numbers at the end of your workshop item's URL, with an 'L' appended to the end.
 
 6. Save your changes to the file.
 
