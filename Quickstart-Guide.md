@@ -36,7 +36,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Lua**: The **[language](https://www.lua.org/)** used by all Vermintide mods. Don't be discouraged; it's easy to learn!
 
-* **Mutator**: A type of mod designed to be easily toggled on/off for a single game session (e.g. stronger enemies, low gravity, or tiny heroes).
+* **Mutator**: A type of mod designed to be easily toggled on/off at the start of a single game session (e.g. stronger enemies, low gravity, or tiny heroes).
 
 * **Sanctioned**: A workshop mod that Fatshark has specifically approved for use in vanilla Vermintide 2 games. Also known as 'Approved' or 'Trusted'.
 
