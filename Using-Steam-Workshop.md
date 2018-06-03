@@ -54,4 +54,4 @@ Your workshop items are accessible in the Steam application.
 
 ### Adding Screenshots:
 
-The workshop item uploader may only upload a preview image with a maximum resolution of 256 x 256, but the Steam application itself can support screenshot uploads of up to 5MB. These screenshots are displayed in a slideshow on your workshop item's page. For best results, use screenshots that are 16:9 in aspect ratio.
+The workshop item uploader may only upload a preview image with a maximum resolution of 256 x 256, but the Steam application itself can support screenshot uploads of up to 2MB. These screenshots are displayed in a slideshow on your workshop item's page. For best results, use screenshots that are 16:9 in aspect ratio.
