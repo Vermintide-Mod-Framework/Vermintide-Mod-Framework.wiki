@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://nodejs.org/">
+  <a href="https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki">
     <img
       alt="Vermintide Mod Framework"
       src="https://i.imgur.com/ggIsleN.png"
