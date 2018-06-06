@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#welcome-to-the-vermintide-mod-framework-vmf-repository">
+  <a href="#welcome-to-the-vermintide-mod-framework-vmf-wiki">
     <img
       alt="Vermintide Mod Framework"
       src="https://i.imgur.com/ggIsleN.png"
@@ -8,7 +8,7 @@
   </a>
 </p>
 
-## Welcome to the Vermintide Mod Framework (VMF) Repository!
+## Welcome to the Vermintide Mod Framework (VMF) Wiki!
 
 ### About this Wiki:
 
