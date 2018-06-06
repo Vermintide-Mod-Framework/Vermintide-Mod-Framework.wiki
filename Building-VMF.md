@@ -1,7 +1,7 @@
 
 ## Prerequisites:
 
-- To start, you should be subscribed to the Steam Workshop version of VMF (**[Vermintide 1](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781)**, **[Vermintide 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612)**) that you'd like to compile.
+- To start, you should be subscribed to the Steam Workshop version of VMF that you'd like to compile. (**[Warhammer End Times - Vermintide](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781)** or **[Warhammer: Vermintide 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612)**)
 - You should also install **[Vermintide Mod Builder (VMB)](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Get-Vermintide-Mod-Builder)**.
 
 
