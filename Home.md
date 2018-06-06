@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="https://nodejs.org/">
+    <img
+      alt="Vermintide Mod Framework"
+      src="https://i.imgur.com/ggIsleN.png"
+      width="600"
+    />
+  </a>
+</p>
+
 ## Welcome to the Vermintide Mod Framework (VMF) Repository!
 
 ### About this Wiki:
