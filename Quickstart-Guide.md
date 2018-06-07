@@ -24,7 +24,7 @@ Please keep in mind that mod support is still in an early state. If you don't ha
 
 * **Compile**: To take files and convert them into a format that's easier for a computer to read.
 
-* **Discord**: A free chat / voicechat program used for instant messaging and communication. VMF has its **[own public Discord group](https://discord.gg/gFWAJjX)**.
+* **Discord**: A free chat / voicechat program used for instant messaging and communication. VMF has its **[own public Discord group](https://discord.gg/3G9cMw3)**.
 
 * **EAC**: The anti-cheat software of Vermintide 2 that keeps dangerous mods from affecting unmodified games. Disabled in the modded realm.
 
