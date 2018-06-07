@@ -1,6 +1,6 @@
 ## **Official VMF Discord Server**
 
-**[Vermintide Modders Group](https://discord.gg/gFWAJjX)**
+**[Vermintide Modders Group](https://discord.gg/3G9cMw3)**
 
 
 ---
