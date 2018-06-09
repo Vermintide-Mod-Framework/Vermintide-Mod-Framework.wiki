@@ -1,3 +1,4 @@
+Mod Managing, Initializing and Localization sections are outdated.
 
 # Mod Managing
 
