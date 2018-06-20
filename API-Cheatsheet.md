@@ -89,7 +89,7 @@ Returns formatted localized string with given `text_id` or "<text_id>" string if
 + Returns: *[string]*
 
 
-# Core functions
+# Core Functions
 
 ```lua
 mod:pcall(exec_function, ...)
@@ -224,13 +224,21 @@ mod:network_register(rpc_name, rpc_function)
 mod:network_send(rpc_name, recipient, ...)
 ```
 
-# Persistent tables
+# Persistent Tables
 
 ```lua
-mod:persistent_table(table_name)
+mod:persistent_table(table_name, default_table)
 ```
 
-# Custom textures
+Returns a persistent (through a mod manager reload, but not a game restart) table. After a table has been initialized under the given name, the existing table will be returned by future calls without recreation.
+
++ `table_name` *[string]* - Alias of the table in persistent table storage
+
++ `default_table` *[table]* - An existing table can be provided to seed the persistent table with initial values
+
++ Returns: *[table]*
+
+# Custom Textures
 
 ```lua
 mod:custom_textures(...)
@@ -242,7 +250,7 @@ mod:custom_atlas(material_settings_file, material_name, masked_material_name, po
 mod:inject_materials(ui_renderer_creator, ...)
 ```
 
-# Custom menus
+# Custom Menus
 
 ```lua
 mod:register_new_view(new_view_data)
