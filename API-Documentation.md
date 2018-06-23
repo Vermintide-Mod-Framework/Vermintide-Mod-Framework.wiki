@@ -1,3 +1,3 @@
-We don't yet have proper documentation, but you can use **[this API cheatsheet](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Cheatsheet)** and **[other modders' creations](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Useful-Links#mod-collections)** as useful references for the time being.
+We don't yet have proper documentation, but you can use **[this API cheatsheet](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/API-Cheatsheet)** and **[other modders' creations](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/wiki/Useful-Links#mod-collections)** as useful references for the time being.
 
 If you have other questions, feel free to bring them to our **[Vermintide Modders'](https://discord.gg/3G9cMw3)** Discord group.
