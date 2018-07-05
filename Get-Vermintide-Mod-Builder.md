@@ -12,7 +12,7 @@ The Vermintide Mod Setup folder from the previous step contains a folder to plac
 
 ## How to Get the Vermintide Mod Builder:
 
-1. Use [the link](https://drive.google.com/open?id=1G8T6CNXJuohQ0LDlEllKfykrNpqqMNeN) included in the setup folder of the last step to download VMB.
+1. Use [the link](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/releases) included in the setup folder of the last step to download VMB.
 
 2. Extract the contents of this zipped folder to the `vermintide-mod-builder` directory of the setup folder. `vmb.exe` should exist at the root of this directory, alongside `VMB Help and Source Code`.
 
