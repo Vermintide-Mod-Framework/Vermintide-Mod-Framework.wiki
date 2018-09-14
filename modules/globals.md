@@ -1,9 +1,10 @@
 # Globals
 
-These functions are added to the global environment.
+These objects are added to the global environment.
 
+<!--========================================================================-->
 ## `new_mod`
-Create and register a new VMF-based mod.
+Createw and registers a new VMF-based mod.
 
 **Parameters**
 
@@ -14,9 +15,9 @@ Create and register a new VMF-based mod.
   + `mod_script` _[string]_ Mod entrypoint path.
 
 
-<!--========================================================================-->
 
-## get_mod
+<!--========================================================================-->
+## `get_mod`
 Get a VMF-based mod instance.
 
 **Parameters**
@@ -27,4 +28,9 @@ Get a VMF-based mod instance.
 
 The mod instance, or `nil` if it doesn't exist.
 
+
 <!--========================================================================-->
+## `VT1`
++ Type: `boolean`
+
+A global flag that is `true` if the game is VT1.

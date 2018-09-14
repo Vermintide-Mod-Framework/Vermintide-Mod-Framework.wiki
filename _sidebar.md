@@ -1,19 +1,22 @@
 + Getting started
 
   + [Introduction](README.md)
+  + [Creating your first mod](first-mod.md)
 
 + Modules
 
-  + [Callbacks](modules/callbacks.md)
   + [Chat](modules/chat.md)
   + [Commands](modules/commands.md)
+  + [Events](modules/events.md)
   + [Globals](modules/globals.md)
   + [Hooks](modules/hooks.md)
+  + [Information](modules/information.md)  
   + [Localization](modules/localization.md)
   + [Logging](modules/logging.md)
   + [Mutators](modules/mutators.md)
   + [Networking](modules/networking.md)
-  + [Setings](modules/settings.md)
+  + [Settings](modules/settings.md)
+  + [Widgets](modules/widgets.md)
 
 + External documentation
 

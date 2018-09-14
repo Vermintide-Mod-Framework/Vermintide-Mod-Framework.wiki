@@ -5,18 +5,17 @@ For your mod to be treated as a mutator, it must set the `is_mutator` property t
 
 
 ## Mutator settings
-
-Mutators have some extra options available to them.
+Mutators can define extra settings by defining a `mutator_settings` table inside the `mod_data` definition.
 
 <!--========================================================================-->
-### short_title
+### `short_title`
 + Type: `string`
 + Default: `mod.name`
 
 A short title that will appear in the game browser.
 
 <!--========================================================================-->
-### difficulty_levels
+### `difficulty_levels`
 + Type `table`
 + Default: _all difficulties_
 
@@ -24,7 +23,7 @@ Difficulty levels compatible with this difficulty, according to this table:
 
 
 | Difficulty name       | Vermintide 1  | Vermintide 2  |
-| --------------------- | ------------- | ------------- |
+| -                     | -             | -             |
 | `easy`                | Easy          | N/A           |
 | `normal`              | Normal        | Recruit       |
 | `hard`                | Hard          | Veteran       |
@@ -36,38 +35,38 @@ Difficulty levels compatible with this difficulty, according to this table:
 
 
 <!--========================================================================-->
-### dice
+### `dice`
 + Type `table`
 + Default: `{ grims = 0, tomes = 0, bonus = 0 }`
 
 Extra dice that the mod awards.
 
-### incompatible_with_all
+### `incompatible_with_all`
 + Type: `boolean`
 + Default: `false`
 
-If set to `true`, this mod cannot be activate with any other mutator.
+If set to `true`, this mutator cannot be enabled alongside other mutators.
 
 
-### compatible_with_all
+### `compatible_with_all`
 + Type: `boolean`
 + Default: `false`
 
-If set to `true`, this mod will be activate with any other mutator.
+If set to `true`, this mutator can be enabled alongside 
 
-### incompatible_with
+### `incompatible_with`
 + Type: `table`
 + Default: `{}`
 
-### compatible_with
+### `compatible_with`
 + Type: `table`
 + Default: `{}`
 
-### enable_before_these
+### `enable_before_these`
 + Type: `table`
 + Default: `{}`
 
-### enable_after_these
+### `enable_after_these`
 + Type: `table`
 + Default: `{}`
 
@@ -111,11 +110,12 @@ return {
 
 Given two mutators A and B, their compatibility is checked according to the following table:
 
-| Condition                                         | Property checked          | Result    |
-| ------------------------------------------------- | ------------------------- | --------- |
-| Is A incompatible specifically with B?            | `incompatible_with`       | false     |
-| Is B incompatible specifically with A?            | `incompatible_with`       | false     |
-| Is A compatible specifically with B?              | `compatible_with`         | true      |
-| Is B compatible specifically with A?              | `compatible_with`         | true      |
-| Are any of them compatible with everything?       | `compatible_with_all`     | true      |
-| Are any of them incompatible with everything?     | `incompatible_with_all`   | false     |
+| Condition                             | Property checked         | Result   |
+| -                                     | -                        | -        |
+| Is A/B incompatible with B/A?         | `incompatible_with`      | false    |
+| Is A/B compatible with B/A?           | `compatible_with`        | true     |
+| Are any compatible with everything?   | `compatible_with_all`    | true     |
+| Are any incompatible with everything? | `incompatible_with_all`  | false    |
+| None of the other conditions apply    |                          | true     |
+
+The rule to remember is that **blacklists have priority over whitelists**.
