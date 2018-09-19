@@ -33,4 +33,4 @@ The mod instance, or `nil` if it doesn't exist.
 ## `VT1`
 + Type: `boolean`
 
-A global flag that is `true` if the game is VT1.
+A global flag that is set to `true` if the game is Vermintide 1.

@@ -2,14 +2,13 @@
 
 VMF provides some utilities to assist with mod localization.
 
-The current language code is read from the `language_id` user setting:
+The language code used to localize is set from the game launcher, and read from the `language_id` user setting:
 
 ```lua
 Application.user_setting("language_id")
 ```
 
-This language code is set from the game launcher.
-
+These are the valid language codes:
 
 | Language              | Code      |
 | --------------------- | --------- |

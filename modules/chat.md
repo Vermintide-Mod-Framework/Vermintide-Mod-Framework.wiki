@@ -1,8 +1,11 @@
 # Chat
 
-VMF provides two functions to interact with
+This module provides functions to send chat messages.
 
-Two functions are provided to send chat messages to other players. In order to process chat commands, see the [commands](modules/commands.md) section.
+
+> If you want For logging features, see [logging](modules/logging.md).
+
+> To define custom chat commands, check out the [commands](modules/commands.md) module.
 
 
 <!--========================================================================-->

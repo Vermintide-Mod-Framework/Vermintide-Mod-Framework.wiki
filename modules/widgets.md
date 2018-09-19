@@ -3,8 +3,8 @@
 You can create options for your mod, so mod's users will be able to change mod's settings themselves.
 
 Options can be defined in `mod_data.options`. It has 2 fields:
-- `widgets` - options widgets definition
-- `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time)
++ `widgets` - options widgets definition
++ `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time)
 
 All widgets (except for `group`) have both `setting_id` and `default_value` field.
 
@@ -28,21 +28,18 @@ Generic widget data specific for all widgets (with few exceptions).
 }
 ```
 
-- `setting_id` _[string]_ - Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. This string will be also used as localization_id for widget's title, if `title` is not specified, and `setting_id .. "_description"` as tooltip's localization_id, if `tooltip` is not specified.
++ `setting_id` _[string]_ - Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. This string will be also used as localization_id for widget's title, if `title` is not specified, and `setting_id .. "_description"` as tooltip's localization_id, if `tooltip` is not specified.
 
-- `type` _[string]_ - Widget's type.
-
-- `title` _[string?]_ Is used as localization_id for widget's title.
-
-- `tooltip` _[string?]_ Is used as localization_id for widget's tooltip.
-
-- `default_value` _[any]_ - If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: 'group' widget does not require `default_value`)
-
-- `sub_widgets` _[table]_ - Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
++ `type` _[string]_ Widget's type.
++ `title` _[string?]_ Is used as localization_id for widget's title.
++ `tooltip` _[string?]_ Is used as localization_id for widget's tooltip.
++ `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: 'group' widget does not require `default_value`)
++ `sub_widgets` _[table]_ Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
 
 It is advised to not specify `title` and `tooltip`, as it will add more visual clutter without any benefits, since `settig_id` is already used to localize title and tooltip. So in the next examples they will be skipped.
 
 
+<!--========================================================================-->
 ### Group
 
 This widget doesn't do anything by itself. It just groups other widgets.
@@ -76,6 +73,8 @@ Widget's setting must have `boolean` type.
 
 Child widgets will be hidden when widget's setting is set to `false`.
 
+
+<!--========================================================================-->
 ### Dropdown
 
 Widget that allows to have 2 and more options to be picked from.
@@ -98,7 +97,7 @@ Widget that allows to have 2 and more options to be picked from.
 
 Widget's setting must have `string`, `number` or `boolean` type.
 
-- `options` _[table]_ - Defines list of options that user will be able to pick from.
++ `options` _[table]_ - Defines list of options that user will be able to pick from.
 
   - `text` _[string]_ - Option's localization_id.
 
@@ -106,6 +105,8 @@ Widget's setting must have `string`, `number` or `boolean` type.
 
   - `show_widgets` _[table?]_ - Table with indices of sub_widgets that will become visible, when this option is picked. If not specified, all sub_widgets will be hidden.
 
+
+<!--========================================================================-->
 ### Keybind
 
 !> **IMPORTANT:** this description is made for keybind system that is not ready yet. I'll start working on it, once widget definition system is ready. For now, it will work only for `keybind_global = false, keybind_trigger = "pressed", keybind_type = "action_call"`
@@ -267,9 +268,9 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
   | Shift | `shift` |
 </details>
 
-- `keybind_global` _[boolean?]_ - If `true`, keybind will be triggered even when pressed in some menu / loading screen etc.
++ `keybind_global` _[boolean?]_ - If `true`, keybind will be triggered even when pressed in some menu / loading screen etc.
 
-- `keybind_trigger` _[string]_ - when specified keybind's action is triggered.
++ `keybind_trigger` _[string]_ - when specified keybind's action is triggered.
 
   | Value | Trigger |
   | --- | --- |
@@ -277,7 +278,7 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
   | `released` | Keybind is released |
   | `held` | 2 times: when keybind is pressed and when it's released |
 
-- `keybind_type` _[string]_ - specifies keybind's action.
++ `keybind_type` _[string]_ - specifies keybind's action.
 
   | Value | Behavior |
   | --- | --- |
@@ -285,11 +286,13 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
   | `view_toggle` | Opens / closes custom view with `view_name` name. |
   | `mod_toggle` | Toggles mod's state (enables / disables it). |
 
-- `action_name` _[string]_ - *(if keybind_type == "action_call")* Mod's function name to be called.
++ `action_name` _[string]_ - *(if keybind_type == "action_call")* Mod's function name to be called.
 
-- `view_name` _[string]_ - *(if keybind_type == "view_toggle")* Custom view's name to be toggled.
++ `view_name` _[string]_ - *(if keybind_type == "view_toggle")* Custom view's name to be toggled.
 
-## Numeric
+
+<!--========================================================================-->
+### Numeric
 
 Widget that allows user to set number value within certain range via widget's slider or manually.
 
@@ -313,9 +316,29 @@ Widget's setting must have `number` type.
 <!--
 # Tips
 
-- don't bind keybinds if not needed
-- checkbox + dropdown instead of complicated dropdown
-- if you have text that doesn't need to be translated, just leave "en"
-- don't forget to check values of parent widgets
++ don't bind keybinds if not needed
++ checkbox + dropdown instead of complicated dropdown
++ if you have text that doesn't need to be translated, just leave "en"
++ don't forget to check values of parent widgets
 
 -->
+
+<!--========================================================================-->
+## `VMFMod.register_new_view`
+
+**Parameters**
+
++ `new_view_data` _[table]_
+  + `view_settings` _[table]_
+    + `active` _[table]_
+      + `ingame` _[boolean]_
+      + `inn` _[boolean]_
+    + `blocked_transitions` _[table]_
+      + `ingame` _[table]_
+      + `inn` _[table]_
+  + `hotkey_action_name` _[string]_
+  + `hotkey_name` _[string]_
+  + `hotkey_transition_name` _[string]_
+  + `init_view_function` _[function]_
+  + `mod_name` _[string]_
+

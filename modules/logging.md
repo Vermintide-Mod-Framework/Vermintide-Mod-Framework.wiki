@@ -35,7 +35,6 @@ Write a message in the error output.
 
 Due to a more serious problem, the software has not been able to perform some function.
 
-
 **Parameters**
 
 + `message` _[string]_ String message.
@@ -58,7 +57,6 @@ Write a message in the info output.
 
 Confirmation that things are working as expected.
 
-
 **Parameters**
 
 + `message` _[string]_ String message.
@@ -69,7 +67,6 @@ Confirmation that things are working as expected.
 Write a message in the debug output.
 
 Detailed information, typically of interest only when diagnosing problems.
-
 
 **Parameters**
 
