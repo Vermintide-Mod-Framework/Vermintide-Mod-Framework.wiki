@@ -41,6 +41,10 @@ Difficulty levels compatible with this difficulty, according to this table:
 
 Extra dice that the mod awards.
 
+The amount of dice should be proportional to the difficulty of the mutator.
+Here's a calculator that can help you choose an adequate amount: https://anydice.com/program/11a16
+Note that no extra dice can be perfectly adequate for most mutators.
+
 ### `incompatible_with_all`
 + Type: `boolean`
 + Default: `false`
