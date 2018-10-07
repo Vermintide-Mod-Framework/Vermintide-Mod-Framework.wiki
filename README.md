@@ -2,7 +2,7 @@
   <img
     style="margin: 0 auto;"
     alt="Vermintide Mod Framework"
-    src="https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/blob/master/assets/vmf_logo_black.png?raw=true"
+    src="vmf_logo_black.png"
     width="600"
   />
 </p>
