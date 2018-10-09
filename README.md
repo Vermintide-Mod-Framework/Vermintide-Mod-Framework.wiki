@@ -25,6 +25,13 @@ Mods created for the project may utilize:
 
 Vermintide Mod Framework started as an unofficial modding toolkit made by dedicated fans of [Warhammer End Times: Vermintide](http://www.fatsharkgames.com/games/vermintide/). Since then, it has steadily  grown with the combined efforts of the community. What you see now is the culmination of the project, having been rewritten and redesigned to be a cornerstone of the official mod support.
 
+## Contributors
+
++ [ManuelBlanc](https://github.com/ManuelBlanc)
++ [Azumgi](https://github.com/Azumgi)
++ [SirAiedail](https://github.com/SirAiedail) (fixed the outgoing link icons)
++ [UnShame](https://github.com/unshame) (made the logo used as favicon.ico)
+
 ## License
 
 Except where otherwise noted, content on his site is licensed under a Creative Commons Attribution-ShareAlike 4.0 License.
