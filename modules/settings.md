@@ -4,10 +4,10 @@ VMF has a built-in settings manager, through which you can provide a way for use
 
 + **Settings are namespaced.** Two mods can define a setting with the same name.
 + **Only [JSON](http://www.json.org) serializable types can be stored.** See the table below for the equivalent types between Lua and JSON.
-+ **Settings are persistent between sessions.** Data is saved in the game's configuration file, and is persistant between sessions and mod re-installs. The file locations are:
++ **Settings are persistent between sessions.** Data is saved in the game's configuration file, and is persistent between sessions and mod re-installs. The file locations are:
     + VT1: `%AppData%\Fatshark\Warhammer End Times Vermintide\user_settings.config`
     + VT2: `%AppData%\Fatshark\Vermintide 2\user_settings.config`
-+ **Settings are not inmediately flushed.** The following events
++ **Settings are not immediately flushed.** The following events
   + The game state changes.
   + Mods are reloaded.
   + The mod options menu is closed.
@@ -31,7 +31,7 @@ Note that mixed tables *cannot* be serialized.
 
 If the game will crash before reaching any of these events, changed settings won't be saved.
 
-There are 2 ways of interacting with mod's settings.
+There are 2 ways of interacting with the mod's settings:
 - Directly
 - Via Mod Options menu
 
@@ -53,7 +53,7 @@ Retrieves the value of a setting.
 
 **Parameters**
 
-- `setting_id` _[string]_ - Setting's identifier.
+- `setting_id` _[string]_ - Setting identifier.
 
 **Returns**
 

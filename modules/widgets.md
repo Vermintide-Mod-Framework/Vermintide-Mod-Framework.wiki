@@ -2,7 +2,7 @@
 
 Vermintide Mod Framework provides a mod options menu as a centralized way of managing mod settings.
 
-Underyling values are stored using the [Settings](modules/settings.md) module, and so options can be read/written using [`mod:get`](modules/settings.md#VMFModget) and [`mod:set`](modules/settings.md#VMFModset) respectively.
+Underlying values are stored using the [Settings](modules/settings.md) module, and so options can be read/written using [`mod:get`](modules/settings.md#VMFModget) and [`mod:set`](modules/settings.md#VMFModset) respectively.
 
 !> **When manually changing a setting managed by a widget, make sure it has a valid value.** Failing to do so undefined behaviour.
 

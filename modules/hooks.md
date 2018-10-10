@@ -2,12 +2,8 @@
 
 This module provides utilities for modifying the behaviour of other functions.
 
-Regular hooks are an extensible way of modifying the behaviour of existing functions.
-
 In essence, it allows mods to [monkey patch](https://en.wikipedia.org/wiki/Monkey_patch) any function.
-
 Its purpose is to allow multiple mods to hook into the same function in a compatible way.
-
 
 !> **When a toggable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](modules/events.md#on_disabled).
 
@@ -116,13 +112,13 @@ Replace a function with a custom handler.
 
 !> **There can only be one origin hook per function.** Avoid `hook_origin` to improve compatibility with other mods.
 
-Allows you to direcrly hook a function, replacing it. The original function will never be called. This hook will not be part of the hook chain proper, instead taking the place of the original function. There is a limit of a single origin hook for any given function.
+Allows you to directly hook a function, replacing it. The original function will never be called. This hook will not be part of the hook chain proper, instead taking the place of the original function. There is a limit of a single origin hook for any given function.
 
-The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
+The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be deferred until all mods have finished loading.
 
 **Parameters**
 
-+ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is defered.
++ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is deferred.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.

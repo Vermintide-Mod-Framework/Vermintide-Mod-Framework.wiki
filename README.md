@@ -34,13 +34,12 @@ Vermintide Mod Framework started as an unofficial modding toolkit made by dedica
 
 ## License
 
-Except where otherwise noted, content on his site is licensed under a Creative Commons Attribution-ShareAlike 4.0 License.
+Except where otherwise noted, the
+<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">VMF Documentation</span>
+on this site
+(<a xmlns:cc="http://creativecommons.org/ns#" href="https://vmf-docs.verminti.de" property="cc:attributionName" rel="cc:attributionURL">https://vmf-docs.verminti.de</a>)
+is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
 <a rel="license" hr ef="http://creativecommons.org/licenses/by-sa/4.0/">
   <img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
 </a>
-<br />
-<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">
-VMF Documentation</span>
-by <a xmlns:cc="http://creativecommons.org/ns#" href="https://vmf-docs.verminti.de" property="cc:attributionName" rel="cc:attributionURL">https://vmf-docs.verminti.de</a>
-is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
