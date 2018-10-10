@@ -1,4 +1,5 @@
 # Settings
+
 VMF has a built-in settings manager, through which you can provide a way for users to configure your mod, and persist those settings between sessions.
 
 + **Settings are namespaced.** Two mods can define a setting with the same name.
@@ -14,16 +15,17 @@ VMF has a built-in settings manager, through which you can provide a way for use
 
 ### Type correspondence between Lua and JSON
 
-| JSON type | Lua type          |
-| -         | -                 |
-| `null`    | `nil`             |
-| number    | number            |
-| string    | string            |
-| boolean   | boolean           |
-| array     | array-like table  |
-| object    | map-like table*   |
+| JSON type | Lua type                          |
+| -         | -                                 |
+| `null`    | `nil`                             |
+| number    | number                            |
+| string    | string                            |
+| boolean   | boolean                           |
+| array     | array-like table                  |
+| object    | map-like table<super>*</super>    |
 
-> **TIP:** To ensure a table is stored as a map, convert all keys to strings with ([`tostring`](https://www.lua.org/manual/5.1/manual.html#pdf-tostring)). JSON object keys can _only_ be strings.
+> **TIP:** To ensure a table is stored as a map, convert all keys to strings ([`tostring`](https://www.lua.org/manual/5.1/manual.html#pdf-tostring)).
+> JSON object keys can _only_ be strings.
 
 Note that mixed tables *cannot* be serialized.
 
@@ -47,7 +49,7 @@ Assigns a value to a setting.
 
 <!--========================================================================-->
 ## `VMFMod:get`
-Retrieves the value of a setting, or `nil`.
+Retrieves the value of a setting.
 
 **Parameters**
 
@@ -55,10 +57,11 @@ Retrieves the value of a setting, or `nil`.
 
 **Returns**
 
-The value of the settings.
+The value of the setting, or `nil` if it is not set.
 
 
-!> **Storing and retrieving tables is slow** because they are cloned every time you save/access them. So try to save them only when your mod is about to be unloaded, and retrieve them when mod is loaded.
+!> **Storing and retrieving tables is slow** because they are cloned every time you save/access them.
+So try to save them only when your mod is about to be unloaded, and retrieve them when mod is loaded.
 
 > **Don't use these calls if you don't really need to.** `mod:get` and `mod:set` calls are pretty fast, but accessing local variables is much faster.
 

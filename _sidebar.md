@@ -1,9 +1,10 @@
 + Getting started
 
   + [Introduction](README.md)
-  + [Creating your first mod](first-mod.md)
+  + [Overview](overview.md)
+  + [Quickstart guide](quickstart-guide.md)
 
-+ Modules
++ Full reference
 
   + [Chat](modules/chat.md)
   + [Commands](modules/commands.md)
@@ -12,7 +13,7 @@
   + [Hooks](modules/hooks.md)
   + [Localization](modules/localization.md)
   + [Logging](modules/logging.md)
-  + [Miscelaneous](modules/miscelaneous.md)
+  + [Miscellaneous](modules/miscellaneous.md)
   + [Mutators](modules/mutators.md)
   + [Networking](modules/networking.md)
   + [Settings](modules/settings.md)

@@ -1,14 +1,16 @@
 # Networking
 
-VMF provides facilities for mods that need communicating over the network. The basis for this system are [remote procedure calls](https://en.wikipedia.org/wiki/Remote_procedure_call), which are sent over unused game channels.
+VMF provides facilities for mods that need communicating over the network.
+The basis for this system are [remote procedure calls](https://en.wikipedia.org/wiki/Remote_procedure_call), which are sent over unused game channels.
+
+> **RPC names are namespaced.** This means you don't have to worry about name clashes: only your mod can execute the RPCs it registers.
 
 
 <!--========================================================================-->
 ## `VMFMod:network_register`
-
 Register a new remote procedure call.
 
-Other peers with be able to call it through [`network_send`](#VMFModnetwork_send)
+Other peers will be able to call the RPC through [`network_send`](#VMFModnetwork_send).
 
 **Parameters**
 
@@ -18,8 +20,9 @@ Other peers with be able to call it through [`network_send`](#VMFModnetwork_send
 
 <!--========================================================================-->
 ## `VMFMod:network_send`
+Execute a remote procedure call on a peer.
 
-Execute a remote procedure call.
+The peer must have registered the RPC through [`network_register`](#VMFModnetwork_register).
 
 **Parameters**
 

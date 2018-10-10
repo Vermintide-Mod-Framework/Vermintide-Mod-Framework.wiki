@@ -7,6 +7,7 @@ For your mod to be treated as a mutator, it must set the `is_mutator` property t
 ## Mutator settings
 Mutators can define extra settings by defining a `mutator_settings` table inside the `mod_data` definition.
 
+
 <!--========================================================================-->
 ### `short_title`
 + Type: `string`
@@ -14,9 +15,10 @@ Mutators can define extra settings by defining a `mutator_settings` table inside
 
 A short title that will appear in the game browser.
 
+
 <!--========================================================================-->
 ### `difficulty_levels`
-+ Type `table`
++ Type: `table`
 + Default: _all difficulties_
 
 Difficulty levels compatible with this difficulty, according to this table:
@@ -36,7 +38,7 @@ Difficulty levels compatible with this difficulty, according to this table:
 
 <!--========================================================================-->
 ### `dice`
-+ Type `table`
++ Type: `table`
 + Default: `{ grims = 0, tomes = 0, bonus = 0 }`
 
 Extra dice that the mod awards.
@@ -45,35 +47,65 @@ The amount of dice should be proportional to the difficulty of the mutator.
 Here's a calculator that can help you choose an adequate amount: https://anydice.com/program/11a16
 Note that no extra dice can be perfectly adequate for most mutators.
 
+
+<!--========================================================================-->
 ### `incompatible_with_all`
 + Type: `boolean`
 + Default: `false`
 
+> See [compatibility checking](#compatibility-checking) for more information.
+
 If set to `true`, this mutator cannot be enabled alongside other mutators.
 
 
+<!--========================================================================-->
 ### `compatible_with_all`
 + Type: `boolean`
 + Default: `false`
 
-If set to `true`, this mutator can be enabled alongside 
+> See [compatibility checking](#compatibility-checking) for more information.
 
+If set to `true`, this mutator can be enabled alongside other mutators.
+
+
+<!--========================================================================-->
 ### `incompatible_with`
 + Type: `table`
 + Default: `{}`
 
+> See [compatibility checking](#compatibility-checking) for more information.
+
+Which mutators its incompatible with. This option is a list of strings of the internal names of the mutators.
+
+
+<!--========================================================================-->
 ### `compatible_with`
 + Type: `table`
 + Default: `{}`
 
+> See [compatibility checking](#compatibility-checking) for more information.
+
+Which mutators its compatible with. This option is a list of strings of the internal names of the mutators.
+
+
+<!--========================================================================-->
 ### `enable_before_these`
 + Type: `table`
 + Default: `{}`
 
+> See [compatibility checking](#compatibility-checking) for more information.
+
+Which mutators it must be enabled before. This option is a list of strings of the internal names of the mutators.
+
+
+<!--========================================================================-->
 ### `enable_after_these`
 + Type: `table`
 + Default: `{}`
 
+> See [compatibility checking](#compatibility-checking) for more information.
+
+Which mutators it must be enabled after. This option is a list of strings of the internal names of the mutators.
 
 ## Example
 
@@ -82,34 +114,35 @@ If set to `true`, this mutator can be enabled alongside
 return {
     -- ... other options ...
     mutator_settings = {
-        dice = {
-            grims = 0,
-            tomes = 0,
-            bonus = 0,
-        },
         short_title = "My Mutator",
         difficulty_levels = {
             "hardest",
             "survival_hardest",
-        }
+        },
+        dice = {
+            grims = 0,
+            tomes = 1,
+            bonus = 0,
+        },
         incompatible_with_all = true,
         compatible_with_all = true,
         incompatible_with = {
-            "stormvermin_mutation"
+            "stormvermin_mutation",
         },
         compatible_with = {
-            "deathwish"
+            "deathwish",
         },
         enable_before_these = {
-
+            -- Empty
         },
         enable_after_these = {
-            "deathwish"
+            "deathwish",
         },
     },
 }
 ```
 
+<!--========================================================================-->
 ## Compatibility checking
 
 Given two mutators A and B, their compatibility is checked according to the following table:

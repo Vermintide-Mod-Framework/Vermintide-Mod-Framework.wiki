@@ -1,26 +1,25 @@
 # Logging
 
-VMF provides logging facilities for mods. `print` should be avoided.
+VMF provides logging facilities for mods.
 
-
-Here are the default output channels for each level:
-
-| Level     | Default output    |
-| --------- | ----------------- |
-| Echo      | Log and chat      |
-| Error     | Log and chat      |
-| Warning   | Log and chat      |
-| Info      | None              |   
-| Debug     | None              |
-
-
-All functions receive a variable number of arguments otionally formatting its variable number of arguments following the same rules as the `printf` family of standard C functions.
+All functions receive a variable number of arguments optionally formatting its variable number of arguments following the same rules as the `printf` family of standard C functions.
 See [string.format](https://www.lua.org/manual/5.1/manual.html#pdf-string.format) in the standard Lua libraries for more information on how the formatting works.
 Whether the message is written to the log file, chat, none or both is controlled in the VMF options menu.
 
+Here's a quick summary of all the log levels:
+
+| Level     | Default output    | Intended purpose |
+| --------- | ----------------- | :- |
+| Echo      | Log and chat      | Message to the user. |
+| Error     | Log and chat      | A problem was detected, and the mod has not been able to perform some function. |
+| Warning   | Log and chat      | A problem was detected, but the the mod is still working as expected. |
+| Info      | None              | Confirmation that things are working as expected. |
+| Debug     | None              | Detailed information for diagnosing problems. |
+
+
 <!--========================================================================-->
 ## `VMFMod:echo`
-Write a message in the echo output.
+Log an echo message.
 
 A message to the user.
 
@@ -29,31 +28,34 @@ A message to the user.
 + `message` _[string]_ String message.
 + `...` _[any]_ Formatting parameters.
 
+
 <!--========================================================================-->
 ## `VMFMod:error`
-Write a message in the error output.
+Log an error message.
 
-Due to a more serious problem, the software has not been able to perform some function.
+Due to a more serious problem, the mod has not been able to perform some function.
 
 **Parameters**
 
 + `message` _[string]_ String message.
 + `...` _[any]_ Formatting parameters.
+
 
 <!--========================================================================-->
 ## `VMFMod:warning`
-Write a message in the warning output.
+Log a warning message.
 
-An indication that something unexpected happened, or indicative of some problem in the near future (e.g. ‘disk space low’). The software is still working as expected.
+An indication that something unexpected happened, or indicative of some problem in the near future (e.g. ‘disk space low’). The mod is still working as expected.
 
 **Parameters**
 
 + `message` _[string]_ String message.
 + `...` _[any]_ Formatting parameters.
 
+
 <!--========================================================================-->
 ## `VMFMod:info`
-Write a message in the info output.
+Log an info message.
 
 Confirmation that things are working as expected.
 
@@ -62,9 +64,10 @@ Confirmation that things are working as expected.
 + `message` _[string]_ String message.
 + `...` _[any]_ Formatting parameters.
 
+
 <!--========================================================================-->
 ## `VMFMod:debug`
-Write a message in the debug output.
+Log a debug message.
 
 Detailed information, typically of interest only when diagnosing problems.
 

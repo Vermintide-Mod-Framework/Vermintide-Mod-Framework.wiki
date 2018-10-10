@@ -1,23 +1,52 @@
 # Hooks
 
-This module provides utilities for hooking into other functions.
-There are three types of hooks. Please read this thoroughtly and make sure you understand it.
+This module provides utilities for modifying the behaviour of other functions.
 
-+ **Safe hooks** are executed after the hooked function is called but just before it returns. These are executed in a protected context (errors are not propagated) and should never modify any of its arguments. That is, a safe hook 
-+ **Regular hooks** form a hook chain, with the original function at the root. Whenever the hooked function is called, the first hook is called. Hooks are not required to call the next one in the chain, so your function may never be executed.
-+ ** Origin hooks** are a way of replacing the root function in a hook chain. 
+Regular hooks are an extensible way of modifying the behaviour of existing functions.
+
+In essence, it allows mods to [monkey patch](https://en.wikipedia.org/wiki/Monkey_patch) any function.
+
+Its purpose is to allow multiple mods to hook into the same function in a compatible way.
+
+
+!> **When a toggable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](modules/events.md#on_disabled).
+
+
+<!--========================================================================-->
+## Hook type comparison
+There are three types of hooks. Here's a quick overview of the differences between each. Read this carefully to choose the most suitable hook type.
+
+### Safe
++ **Executed when** the hooked function has fully executed but just before it returns.
++ **Protected context?** Yes (errors are _not_ propagated).
++ **Use when** you want to be notified of an event.
++ **Caveats:** Safe hooks should _never_ modify their arguments (eg, never do `arg.key = val`).
+
+### Regular
++ **Executed when** the hooked function is called. The first hook is called which may in turn call the next one in the chain. The original function is always at the root (last one).
++ **Protected context?** No. Errors will crash the game.
++ **Use when** you want to modify the behaviour of a function.
++ **Caveats:**: Hooks are _not_ required to call the next one in the chain, so your function may never be executed.
+
+### Origin
++ **Executed when** the hook chain reaches the end.
++ **Protected context?** No. Errors will crash the game.
++ **Use when** you want to _replace_ the original function.  The original function will never be executed.
++ **Caveats:** There can only be one origin hook per function, across all mods.
+
 
 <!--========================================================================-->
 ## `VMFMod:hook_safe`
-Adds a listener to be executed after a function is called.
+Adds a listener to be executed whenever a function is called.
 
-The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [logging](modules/logging.md#vmfmoderror)).
+The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [Logging](modules/logging.md#vmfmoderror)).
+Furthermore, the handler is executed _after_ the method has finished executing but just _before_ it returns.
 
-The handler is execute _after_ the method has finished executing but just _before_ it returns.
+The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
 
 **Parameters**
 
-+ `obj` _[table]_ Table holding the method.
++ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is defered.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.
@@ -29,17 +58,16 @@ Hook into a function, allowing to replace its behaviour.
 
 This is the core function that allows modders to alter any behaviour of Vermintide in a compatible way.
 
-!> **A hook may not be executed when the function is called.** A hooks are _not_ required to call the next one in the chain. Thus, any hook may cut the chain short by not from calling `func`. Any subsequent hooks in the chain will never be executed. If this is a dealbreaker, consider the alternative [`hook_safe`](#VMFModhook_safe) that is always executed.
+!> **A hook may not be executed when the function is called.** Hook handlers are _not_ required to call the next one in the chain. Thus, any hook may cut the chain short by not calling `func`. Any subsequent hooks in the chain will never be executed. If this is a dealbreaker, consider the alternative [`hook_safe`](#VMFModhook_safe) that is always executed.
 
-!> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#hook_safe) can suit your needs.
+!> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#VMFModhook_safe) can suit your needs.
 
-> **Hook handlers are executed even if the mod is disabled.** If your mod is toggable, it is your responsability to check if the mod is enabled or to manually [`VMFMod:hook_enable]
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
 
 **Parameters**
 
-+ `obj` _[table|string]_ Table holding the method.
++ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is deferred.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `func` _[function]_ Next function.
@@ -61,18 +89,12 @@ end)
 ```
 
 #### Example 2
-Togglable mods may have to check if they are enabled. This simple mod terminates the elf when she is downed.
+This simple mod kills the elf when she is downed.
 
 ```lua
 mod:hook(PlayerUnitHealthExtension, "_knock_down", function(func, self, unit)
-    -- (1) If the mod isn't enabled, we tail-call the function.
-    if not mod:is_enabled() then
-        return func(self, unit)
-    end
-
-    -- (2) Handle a special case: if the elf is being knocked down, then
-    --     she is instantly killed. Notice that in this case `func` will
-    --     never have been called.
+    -- If the elf is being knocked down, then she is instantly killed.
+    -- Notice that in this case `func` will never have been called.
     local unit_owner = Managers.player:owner(unit)
     local hero_name = unit_owner:profile_display_name()
 
@@ -88,20 +110,19 @@ end)
 
 <!--========================================================================-->
 ## `VMFMod:hook_origin`
-Replace a function entirely with a custom handler.
-
+Replace a function with a custom handler.
 
 !> **The same caveats of [`VMFMod:hook`](#VMFModhook) also apply here.** Before using `hook_origin`, check if [hook_safe](#hook_safe) can suit your needs.
 
 !> **There can only be one origin hook per function.** Avoid `hook_origin` to improve compatibility with other mods.
 
-
 Allows you to direcrly hook a function, replacing it. The original function will never be called. This hook will not be part of the hook chain proper, instead taking the place of the original function. There is a limit of a single origin hook for any given function.
 
+The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
 
 **Parameters**
 
-+ `obj` _[table]_ Table holding the method.
++ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is defered.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.
@@ -109,7 +130,7 @@ Allows you to direcrly hook a function, replacing it. The original function will
 
 <!--========================================================================-->
 ## `VMFMod:hook_enable`
-Re-enables all hooks belonging to this mod attached to the given function.
+Re-enables all hooks belonging to this mod that are attached to the given function.
 
 **Parameters**
 
@@ -119,7 +140,7 @@ Re-enables all hooks belonging to this mod attached to the given function.
 
 <!--========================================================================-->
 ## `VMFMod:hook_disable`
-Reenabless all hooks belonging to this mod attached to the given function.
+Disables all hooks belonging to this mod that are attached to the given function.
 
 **Parameters**
 
@@ -138,6 +159,10 @@ Disable all the belonging to this mod.
 
 
 <!--========================================================================-->
-## The `allow_rehooking` setting
-+ **Type:** _[boolean]_
-+ **Default:** `false`
+## The `allow_rehooking` setting (legacy)
++ Type: `boolean`
++ Default: `false`
+
+When this setting is set to `true`, the mod is allowed to replace a hook by hooking into it again.
+
+This setting was added for compatibility to emulate old VMF behaviour. New mods shouldn't use it.
