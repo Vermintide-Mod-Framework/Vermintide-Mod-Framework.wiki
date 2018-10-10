@@ -112,7 +112,7 @@ Callback executed when a player with the same mod leaves the game.
 
 **Parameters**
 
-+ `player` _[Player]_ Player joining the game.
++ `player` _[Player]_ Player leaving the game.
 
 
 <!--========================================================================-->
