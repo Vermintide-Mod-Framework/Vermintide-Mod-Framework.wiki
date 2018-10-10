@@ -36,8 +36,7 @@ Removes a chat command registered by this mod.
 ## `VMFMod:command_disable`
 Disables a chat command registered by this mod.
 
-Disabling is similar to remove in that in won't appear in the auto-completion list.
-But it is slightly faster to re-enable it.
+The effect of disable is the same as if the command had been removed, but it can be re-enabled later with just the name.
 
 **Parameters**
 
