@@ -56,7 +56,7 @@ Callback executed when the game state changes.
 ## `on_setting_changed`
 Callback executed when a mod setting is changed.
 
-This callback is executed whenever `mod:set` is called with it's third argument set to `true`. Eg,
+This callback is executed whenever [`mod:set`](modules/settings.md#vmfmodset) is called with it's `notify_mod` argument set to `true`. Eg,
 
 ```lua
 mod:set("foo", 42, true) --> Will trigger mod.on_setting_changed
@@ -64,11 +64,11 @@ mod:set("foo", 42, true) --> Will trigger mod.on_setting_changed
 
 This can happen if the setting has an associated [widget](guides/configuration.md).
 
-Use `mod:get(setting_name)` to get the new value.
+Use `mod:get(setting_id)` to get the new value.
 
 **Parameters**
 
-+ `setting_name` _[string]_ Name of the setting.
++ `setting_id` _[string]_ Name of the setting.
 
 
 <!--========================================================================-->
