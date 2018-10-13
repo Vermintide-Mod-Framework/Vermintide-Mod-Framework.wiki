@@ -3,14 +3,17 @@
 A mutator is a mod that alters gameplay aspects. This can be adjusting enemy parameters or creating a new game mode altogether.
 For your mod to be treated as a mutator, it must set the `is_mutator` property to `true` inside the mod data file.
 
+!> **Mutator support for Vermintide 2 is not yet implemented.** This is a planned feature that will come in a future VMF release.
 
-## Mutator settings
-Mutators can define extra settings by defining a `mutator_settings` table inside the `mod_data` definition.
+
+<!--========================================================================-->
+## Properties
+Mutators can declare a `mutator_settings` table inside [Mod data](modules/mod-data.md) with the following properties. All properties are optional.
 
 
 <!--========================================================================-->
 ### `short_title`
-+ Type: `string`
++ Type: _[string]_
 + Default: `mod.name`
 
 A short title that will appear in the game browser.
@@ -18,7 +21,7 @@ A short title that will appear in the game browser.
 
 <!--========================================================================-->
 ### `difficulty_levels`
-+ Type: `table`
++ Type: _[table]_
 + Default: _all difficulties_
 
 Difficulty levels compatible with this difficulty, according to this table:
@@ -38,7 +41,7 @@ Difficulty levels compatible with this difficulty, according to this table:
 
 <!--========================================================================-->
 ### `dice`
-+ Type: `table`
++ Type: _[table]_
 + Default: `{ grims = 0, tomes = 0, bonus = 0 }`
 
 Extra dice that the mod awards.
@@ -50,7 +53,7 @@ Note that no extra dice can be perfectly adequate for most mutators.
 
 <!--========================================================================-->
 ### `incompatible_with_all`
-+ Type: `boolean`
++ Type: _[boolean]_
 + Default: `false`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -60,7 +63,7 @@ If set to `true`, this mutator cannot be enabled alongside other mutators.
 
 <!--========================================================================-->
 ### `compatible_with_all`
-+ Type: `boolean`
++ Type: _[boolean]_
 + Default: `false`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -70,7 +73,7 @@ If set to `true`, this mutator can be enabled alongside other mutators.
 
 <!--========================================================================-->
 ### `incompatible_with`
-+ Type: `table`
++ Type: _[table]_
 + Default: `{}`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -80,7 +83,7 @@ Which mutators its incompatible with. This option is a list of strings of the in
 
 <!--========================================================================-->
 ### `compatible_with`
-+ Type: `table`
++ Type: _[table]_
 + Default: `{}`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -90,7 +93,7 @@ Which mutators its compatible with. This option is a list of strings of the inte
 
 <!--========================================================================-->
 ### `enable_before_these`
-+ Type: `table`
++ Type: _[table]_
 + Default: `{}`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -100,7 +103,7 @@ Which mutators it must be enabled before. This option is a list of strings of th
 
 <!--========================================================================-->
 ### `enable_after_these`
-+ Type: `table`
++ Type: _[table]_
 + Default: `{}`
 
 > See [compatibility checking](#compatibility-checking) for more information.
@@ -112,7 +115,7 @@ Which mutators it must be enabled after. This option is a list of strings of the
 ```lua
 -- FILE: ./scripts/mods/my_mutator/my_mutator_data.lua
 return {
-    -- ... other options ...
+    --[[ other mod data ]]
     mutator_settings = {
         short_title = "My Mutator",
         difficulty_levels = {
@@ -155,4 +158,4 @@ Given two mutators A and B, their compatibility is checked according to the foll
 | Are any incompatible with everything? | `incompatible_with_all`  | false    |
 | None of the other conditions apply    |                          | true     |
 
-The rule to remember is that **blacklists have priority over whitelists**.
+A rule of thumb is: _blacklists have priority over whitelists_.

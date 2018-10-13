@@ -9,22 +9,30 @@ Its purpose is to allow multiple mods to hook into the same function in a compat
 
 
 <!--========================================================================-->
-## Hook type comparison
+## Description
+
+
+<!--========================================================================-->
+### Hook chain
+
+
+<!--========================================================================-->
+### Hook type comparison
 There are three types of hooks. Here's a quick overview of the differences between each. Read this carefully to choose the most suitable hook type.
 
-### Safe
+#### Safe
 + **Executed when** the hooked function has fully executed but just before it returns.
 + **Protected context?** Yes (errors are _not_ propagated).
 + **Use when** you want to be notified of an event.
-+ **Caveats:** Safe hooks should _never_ modify their arguments (eg, never do `arg.key = val`).
++ **Caveats:** Think before modifying the arguments.
 
-### Regular
-+ **Executed when** the hooked function is called. The first hook is called which may in turn call the next one in the chain. The original function is always at the root (last one).
+#### Regular
++ **Executed when** the hooked function is called. The first hook is called which may in turn call the next one in the chain. The original function is always at the root (called last).
 + **Protected context?** No. Errors will crash the game.
 + **Use when** you want to modify the behaviour of a function.
-+ **Caveats:**: Hooks are _not_ required to call the next one in the chain, so your function may never be executed.
++ **Caveats:** Hooks are _not_ required to call the next one in the chain, so your function may never be executed.
 
-### Origin
+#### Origin
 + **Executed when** the hook chain reaches the end.
 + **Protected context?** No. Errors will crash the game.
 + **Use when** you want to _replace_ the original function.  The original function will never be executed.
@@ -32,10 +40,14 @@ There are three types of hooks. Here's a quick overview of the differences betwe
 
 
 <!--========================================================================-->
-## `VMFMod:hook_safe`
+## Functions
+
+
+<!--========================================================================-->
+### `VMFMod:hook_safe`
 Adds a listener to be executed whenever a function is called.
 
-The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [Logging](modules/logging.md#vmfmoderror)).
+The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [Logging](modules/logging.md#VMFModerror)).
 Furthermore, the handler is executed _after_ the method has finished executing but just _before_ it returns.
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
@@ -49,7 +61,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 
 <!--========================================================================-->
-## `VMFMod:hook`
+### `VMFMod:hook`
 Hook into a function, allowing to replace its behaviour.
 
 This is the core function that allows modders to alter any behaviour of Vermintide in a compatible way.
@@ -105,7 +117,7 @@ end)
 
 
 <!--========================================================================-->
-## `VMFMod:hook_origin`
+### `VMFMod:hook_origin`
 Replace a function with a custom handler.
 
 !> **The same caveats of [`VMFMod:hook`](#VMFModhook) also apply here.** Before using `hook_origin`, check if [hook_safe](#hook_safe) can suit your needs.
@@ -125,7 +137,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 
 <!--========================================================================-->
-## `VMFMod:hook_enable`
+### `VMFMod:hook_enable`
 Re-enables all hooks belonging to this mod that are attached to the given function.
 
 **Parameters**
@@ -135,7 +147,7 @@ Re-enables all hooks belonging to this mod that are attached to the given functi
 
 
 <!--========================================================================-->
-## `VMFMod:hook_disable`
+### `VMFMod:hook_disable`
 Disables all hooks belonging to this mod that are attached to the given function.
 
 **Parameters**
@@ -145,20 +157,10 @@ Disables all hooks belonging to this mod that are attached to the given function
 
 
 <!--========================================================================-->
-## `VMFMod:enable_all_hooks`
+### `VMFMod:enable_all_hooks`
 Enable all hooks belonging to this mod.
 
 
 <!--========================================================================-->
-## `VMFMod:disable_all_hooks`
+### `VMFMod:disable_all_hooks`
 Disable all the belonging to this mod.
-
-
-<!--========================================================================-->
-## The `allow_rehooking` setting (legacy)
-+ Type: `boolean`
-+ Default: `false`
-
-When this setting is set to `true`, the mod is allowed to replace a hook by hooking into it again.
-
-This setting was added for compatibility to emulate old VMF behaviour. New mods shouldn't use it.

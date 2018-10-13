@@ -9,36 +9,30 @@ The framework is made up of the following modules:
 
 + [Chat](modules/chat.md) — Send chat messages to other players.
 + [Commands](modules/commands.md) — Register chat commands.
++ [Debugging](modules/debugging.md) — Utilities to aid with debugging.
 + [Events](modules/events.md) — Event callbacks.
 + [Globals](modules/globals.md) — Globals defined by VMF.
 + [Hooks](modules/hooks.md) — Replace or modify virtually any function.
 + [Localization](modules/localization.md) — String localization utilities.
 + [Logging](modules/logging.md) — Basic logger.
-+ [Miscelaneous](modules/miscelaneous.md) — Things that don't fit elsewhere.
++ [Mod data](modules/mod-data.md) — Core mod information.
 + [Mutators](modules/mutators.md) — Options for mods that alter gameplay (eg, custom gamemodes).
 + [Networking](modules/networking.md) — Send and receive RPCs.
++ [Safe calls](modules/safe-calls.md) — Execute functions and files in a protected context.
 + [Settings](modules/settings.md) — Store settings between sessions.
-+ [Wigets](modules/wigets.md) — Centralized mod configuration user interface.
++ [Widgets](modules/widgets.md) — Centralized mod configuration user interface.
 
 
 <!--========================================================================-->
 ## Resources
 
+### Official
+
 + Vermintide Modders Discord: https://discord.gg/XwST7fN
-+ Steam Group: https://steamcommunity.com/groups/vtmod
-+ Official Modding Guide: http://www.vermintide.com/mods_guide/
++ Fatshark's Modding Guide: http://www.vermintide.com/mods_guide/
 + Mod Support Dev Blog: http://www.vermintide.com/news/mod-support-dev-blog/
-
-
-<!--========================================================================-->
-### Open-source mods
-Some notable modders have uploaded the source code of their mods:
-
-+ [Aussiemon](https://github.com/Aussiemon/Vermintide-JHF-Mods)
-+ [Grasmann](https://github.com/Vermintide-Mod-Framework/Grasmann-Mods)
-+ [IamLupo](http://gitlab.ludoruisch.nl/root/IamLupo-Vermitide-mods)
-+ [Prop Joe](https://github.com/Shazbot/Vermintide-Mods)
-+ [UnShame](https://github.com/Vermintide-Mod-Framework/UnShame-Mods)
++ Example Mod: https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples
++ Steam Group _[archived]_: https://steamcommunity.com/groups/vtmod
 
 
 <!--========================================================================-->
@@ -46,6 +40,27 @@ Some notable modders have uploaded the source code of their mods:
 
 + [Vermintide 1 Source](https://github.com/Aussiemon/Vermintide-1-Source-Code)
 + [Vermintide 2 Source](https://github.com/Aussiemon/Vermintide-2-Source-Code)
+
+
+<!--========================================================================-->
+### Open-source mods
+Some notable modders have graciously uploaded the source code of their mods:
+
++ Aussiemon:
+    [Vermintide 1](https://github.com/Aussiemon/Vermintide-JHF-Mods)
+  & [Vermintide 2](https://github.com/Aussiemon/Vermintide-2-JHF-Mods)
++ Grasmann
+    [Vermintide 1 & 2](https://github.com/Vermintide-Mod-Framework/Grasmann-Mods)
++ IamLupo et al.
+    [Vermintide 1](http://gitlab.ludoruisch.nl/root/IamLupo-Vermitide-mods)
+    (**IMPORTANT:** see note below)
++ Prop Joe:
+    [Vermintide 1](https://github.com/Shazbot/Vermintide-1-Mods)
+  & [Vermintide 2](https://github.com/Shazbot/Vermintide-Mods)
++ UnShame
+    [Vermintide 1 & 2](https://github.com/Vermintide-Mod-Framework/UnShame-Mods)
+
+> IamLupo's repository contains a precursor version of VMF. Although it shares the same name, it is _very_ different from the current VMF.
 
 
 <!--========================================================================-->
@@ -57,3 +72,11 @@ Autodesk Stingray (AKA the **Bitsquid** engine) is the engine that powers Vermin
 + [Bitsquid Development Blog](http://bitsquid.blogspot.com/)
 + [Bitsquid at Bitbucket](https://bitbucket.org/bitsquid/foundation/src/default/)
 
+
+<!--========================================================================-->
+### Debundling tools
+The purpose of these tools is to operate on `.bundle` files that are used by the engine.
+
++ [Vermintide Bundle Tool](https://github.com/Atvaark/VermintideBundleTool)
++ [Bundle Reader Beta Release](https://github.com/griffin02/BundleReaderBetaRelease)
++ [vermin-debundler](https://github.com/ManuelBlanc/vermin-debundler)

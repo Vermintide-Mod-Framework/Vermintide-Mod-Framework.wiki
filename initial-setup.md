@@ -1,17 +1,16 @@
-# Quickstart Guide
+# Initial setup
 
 This section contains a guide to get your fet wet with Vermintide modding.
 
 <!--========================================================================-->
-## 1. Get the Official Modding Tools
-The modding SDK can be downloaded from Steam from Library > Tools.
+## 1. Get the official modding tools
+Download the modding SDK for the game you wish to mod from Steam (Library > Tools).
 
-+ **Vermintide 1** To be able to install the Vermintide 1 SDK you need a key. Ask in the Official Discord.
-+ **Vermintude 2** Look under _Tools_. Double-click on the Vermintide 2 SDK to install.
+> **The Vermintide 1 SDK requires a key.** Ask for one in the [Official Discord](overview.md#resources).
 
 
 <!--========================================================================-->
-## 2. Download the Pre-Made Setup Folder
+## 2. Download the pre-made setup folder
 
 1. Create a folder to store your Vermintide modding resources.
 2. Download the **[latest version](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup/archive/master.zip)** of the Vermintide Mod Setup project.
@@ -28,9 +27,8 @@ The modding SDK can be downloaded from Steam from Library > Tools.
 4. Note the `mods` folder inside the VMB directory. This is where your mods will be created, so you may wish to create a shortcut for easy access.
 
 
-
 <!--========================================================================-->
-## 4. Download Vermintide's Decompiled Source Code
+## 4. Download Vermintide's decompiled source code
 
 1. With [Git](https://git-scm.com/downloads) installed on your computer, double-click the `Setup Vermintide Source Code` files in the mod setup folder of the previous steps. These files exist for both versions of the game in their respective folders.
 2. The source code should download directly from GitHub (see below) and fill the folder. If you receive a message about `Git` not being a valid command, it isn't installed properly.
@@ -39,12 +37,13 @@ The modding SDK can be downloaded from Steam from Library > Tools.
 3. To update the source code as future versions release, use the `Update Vermintide Source Code` file in the same directory.
 
 
-
 <!--========================================================================-->
-## 5. Subscribe to the Vermintide Mod Framework
+## 5. Subscribe to Vermintide Mod Framework
 
-1. Subscribe to VMF at either the [Warhammer End Times: Vermintide](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781) or [Warhammer: Vermintide 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612) Steam Workshop pages.
-2. Make sure that VMF remains the first entry in your mod load order by adjusting its position in the Vermintide launcher.
+1. Subscribe to VMF from the appropiate Steam Workshop page:
+   + **Vermintide 1** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781) or [Steam](steam://url/CommunityFilePage/1289946781).
+   + **Vermintide 2** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612) or [Steam](steam://url/CommunityFilePage/1369573612).
+2. Adjust the mod load order in the launcher so it is the first (topmost) mod.
 
 
 <!--========================================================================-->
@@ -53,7 +52,7 @@ The modding SDK can be downloaded from Steam from Library > Tools.
 1. In your mod setup folder, open the `vermintide-mod-builder` folder.
 2. Double-click the `_Create Mod` file.
 3. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two bundle files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
-4. Enter the game number for which you're making this mod. For Vermintide 2, use `2`.
+4. Enter the game number for which you're making this mod (either `1` or `2`).
 5. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
 6. If everything was installed correctly, your web browser will open and navigate to the Steam Workshop. You may need to sign-in to your Steam account to continue. If you can't find the page again, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
-7. Subscribe to your mod.
+7. Subscribe to your mod: https://steamcommunity.com/my/myworkshopfiles

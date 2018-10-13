@@ -18,7 +18,11 @@ Here's a quick summary of all the log levels:
 
 
 <!--========================================================================-->
-## `VMFMod:echo`
+## Functions
+
+
+<!--========================================================================-->
+### `VMFMod:echo`
 Log an echo message.
 
 A message to the user.
@@ -30,7 +34,7 @@ A message to the user.
 
 
 <!--========================================================================-->
-## `VMFMod:error`
+### `VMFMod:error`
 Log an error message.
 
 Due to a more serious problem, the mod has not been able to perform some function.
@@ -42,7 +46,7 @@ Due to a more serious problem, the mod has not been able to perform some functio
 
 
 <!--========================================================================-->
-## `VMFMod:warning`
+### `VMFMod:warning`
 Log a warning message.
 
 An indication that something unexpected happened, or indicative of some problem in the near future (e.g. ‘disk space low’). The mod is still working as expected.
@@ -54,7 +58,7 @@ An indication that something unexpected happened, or indicative of some problem 
 
 
 <!--========================================================================-->
-## `VMFMod:info`
+### `VMFMod:info`
 Log an info message.
 
 Confirmation that things are working as expected.
@@ -66,7 +70,7 @@ Confirmation that things are working as expected.
 
 
 <!--========================================================================-->
-## `VMFMod:debug`
+### `VMFMod:debug`
 Log a debug message.
 
 Detailed information, typically of interest only when diagnosing problems.

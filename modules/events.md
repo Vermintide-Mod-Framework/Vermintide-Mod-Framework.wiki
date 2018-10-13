@@ -1,6 +1,6 @@
 # Events
 
-Provides a callback system to notify mods of important events. To listen for an specific event, just define that method in a `VMFmod` instance.
+Provides a callback system to notify mods of important events. To listen for an specific event, just define that method in a `VMFMod` instance.
 For example:
 
 ```lua
@@ -15,12 +15,17 @@ end
 
 
 <!--========================================================================-->
-## `on_unload`
-Callback executed whenever the game unloads mods.
+## Callbacks
 
-This happens in two cases:
-+ Mods are being reloaded (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>)
-+ The game exits.
+!>**Callbacks are executed even if the mod is disabled.** If this isn't desirable, you should check [`mod:is_enabled()`](modules/mod-data.md#VMFModis_enabled).
+
+<!--========================================================================-->
+### `on_unload`
+Callback executed when mods are unloaded by the game.
+
+This happens when:
++ Mods are being reloaded, eg. <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> is pressed.
++ The game is exiting.
 
 **Parameters**
 
@@ -28,18 +33,17 @@ This happens in two cases:
 
 
 <!--========================================================================-->
-## `on_update`
+### `on_update`
 Callback executed every game tick.
-
-!> **Slow operations can impact performance.** Try not to make costly operations in this callback, since it can negatively impact FPS.
 
 **Parameters**
 
 + `dt` _[number]_ Time elapsed since the last update, in seconds.
 
+!> **Slow operations can impact performance.** Try not to make costly operations in this callback, since it can negatively impact FPS.
 
 <!--========================================================================-->
-## `on_game_state_changed`
+### `on_game_state_changed`
 Callback executed when the game state changes.
 
 **Parameters**
@@ -53,7 +57,7 @@ Callback executed when the game state changes.
 
 
 <!--========================================================================-->
-## `on_setting_changed`
+### `on_setting_changed`
 Callback executed when a mod setting is changed.
 
 This callback is executed whenever [`mod:set`](modules/settings.md#vmfmodset) is called with it's `notify_mod` argument set to `true`. Eg,
@@ -62,7 +66,7 @@ This callback is executed whenever [`mod:set`](modules/settings.md#vmfmodset) is
 mod:set("foo", 42, true) --> Will trigger mod.on_setting_changed
 ```
 
-This can happen if the setting has an associated [widget](guides/configuration.md).
+This can happen if the setting has an associated [widget](modules/widgets.md).
 
 Use `mod:get(setting_id)` to get the new value.
 
@@ -72,10 +76,10 @@ Use `mod:get(setting_id)` to get the new value.
 
 
 <!--========================================================================-->
-## `on_enabled`
+### `on_enabled`
 Callback executed when the mod is enabled.
 
-This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will have already been re-enabled. You can disable them here to counteract this behaviour.
+> This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will already have been re-enabled. You can disable them here to counteract this behaviour.
 
 **Parameters**
 
@@ -83,10 +87,10 @@ This callback is only executed for toggable mods. When this callback is executed
 
 
 <!--========================================================================-->
-## `on_disabled`
+### `on_disabled`
 Callback executed whenever the mod is disabled.
 
-This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will have already been disabled. You can re-enable them here to counteract this behaviour.
+> This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will already have been disabled. You can re-enable them here to counteract this behaviour.
 
 **Parameters**
 
@@ -94,7 +98,7 @@ This callback is only executed for toggable mods. When this callback is executed
 
 
 <!--========================================================================-->
-## `on_user_joined`
+### `on_user_joined`
 Callback executed when a player with the same mod joins the game. 
 
 !> This event will _only_ be called for mods which have registered a network call. See [Networking](modules/networking.md).
@@ -105,7 +109,7 @@ Callback executed when a player with the same mod joins the game.
 
 
 <!--========================================================================-->
-## `on_user_left`
+### `on_user_left`
 Callback executed when a player with the same mod leaves the game.
 
 !> This event will _only_ be called for mods which have registered a network call. See [Networking](modules/networking.md).
@@ -116,5 +120,5 @@ Callback executed when a player with the same mod leaves the game.
 
 
 <!--========================================================================-->
-## `on_all_mods_loaded`
-Callback executed when VMF finishes loading all mods.
+### `on_all_mods_loaded`
+Callback executed when the game finishes loading all mods.

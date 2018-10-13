@@ -2,17 +2,18 @@
 
 Vermintide Mod Framework provides a mod options menu as a centralized way of managing mod settings.
 
-Underlying values are stored using the [Settings](modules/settings.md) module, and so options can be read/written using [`mod:get`](modules/settings.md#VMFModget) and [`mod:set`](modules/settings.md#VMFModset) respectively.
+Values are stored using the [Settings](modules/settings.md) module and can be read/written using [`VMFMod:get`](modules/settings.md#VMFModget) and [`VMFMod:set`](modules/settings.md#VMFModset).
+Settings managed by a widget *must* have a valid value for the widget.
 
-!> **When manually changing a setting managed by a widget, make sure it has a valid value.** Failing to do so undefined behaviour.
-
-Options can be defined in `mod_data.options`. It has 2 fields:
+Widgets are defined inside the `mod_data` table.
 + `widgets` - options widgets definition
-+ `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time)
++ `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time).
 
-All widgets (except for `group`) have both `setting_id` and `default_value` field.
 
-When the widgets are created, all widgets with an unset setting will be initialized to `default_value`. This happens before the mod is loaded.
+All widgets (except `group`) have the `setting_id` and `default_value` fields.
+
+When the widgets are created, all widgets with an unset setting will be initialized to `default_value`.
+This happens _before_ the mod is loaded.
 
 
 <!--========================================================================-->
@@ -35,35 +36,17 @@ Generic widget data specific for all widgets (with few exceptions).
 
 + `setting_id` _[string]_ Setting's identifier which will be used to save the value currently picked in this widget as the regular setting. This string will be also used as localization_id for widget's title, if `title` is not specified, and `setting_id .. "_description"` as tooltip's localization_id, if `tooltip` is not specified.
 + `type` _[string]_ Widget type.
-+ `title` _[string?]_ Is used as localization_id for widget's title.
-+ `tooltip` _[string?]_ Is used as localization_id for widget's tooltip.
++ `title` _[string?]_ Localization id of the widget's title.
++ `tooltip` _[string?]_ Localization id of the widget's tooltip.
 + `default_value` _[any]_ If setting with `setting_id` wasn't set before, it will be set to this value. (Exception: 'group' widget does not require `default_value`)
 + `sub_widgets` _[table]_ Child widgets of current widget. They can be hidden by either collapsing parent widget or by meeting some condition in parent widget.
 
 > It is advised to not specify `title` and `tooltip`, as it will add more visual clutter without any benefits, since `setting_id` is already used to localize the title and tooltip. So in the next examples they will be skipped.
 
-
-<!--========================================================================-->
-### Group
-
-This widget doesn't do anything by itself. It just groups other widgets.
-
-```lua
-{
-  setting_id  = "setting_id",
-  type        = "group",
-  sub_widgets = { --[[...]] }
-}
-```
-
-This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
-
-Child widgets can be hidden only by widget collapsing.
-
 ### Checkbox
-+ Type: `boolean`
++ Setting type: _[boolean]_
 
-Simple togglable widget with only 2 states.
+Simple togglable widget with two states (on/off).
 
 ```lua
 {
@@ -81,7 +64,7 @@ Child widgets will be hidden when widget's setting is set to `false`.
 
 <!--========================================================================-->
 ### Dropdown
-+ Type: `string`, `number` or `boolean`
++ Setting type: _[boolean|number|string]_
 
 Widget that allows to have 2 and more options to be picked from.
 
@@ -110,12 +93,33 @@ Widget that allows to have 2 and more options to be picked from.
 
 
 <!--========================================================================-->
+### Group
+
+This widget doesn't do anything by itself. It just groups other widgets.
+
+```lua
+{
+  setting_id  = "setting_id",
+  type        = "group",
+  sub_widgets = { --[[...]] }
+}
+```
+
+This is the only widget that doesn't do anything with its setting. It's needed only for widget identifying.
+
+Child widgets can be hidden only by widget collapsing.
+
+
+<!--========================================================================-->
 ### Keybind
-+ Type: `keybind table`
++ Setting type: _[table]_ (keybind data)
 
 Allow the user to bind keys to actions.
 
 !> **Do not ship a mod with pre-binded keybinds unless it's absolutely necessary.** You should let users define their own keybinds.
+
+!> **There are no checks for duplicated keybinds.**
+
 
 ```lua
 {
@@ -127,7 +131,6 @@ Allow the user to bind keys to actions.
 }
 ```
 
-Widget that allows user to define custom keybinds of any type. Note, there are no checks for duplicating keybinds.
 
 ```lua
 {
@@ -146,30 +149,22 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
 
 **Options**
 
-+ `keybind_global` _[boolean?]_ - If `true`, keybind will be triggered even when pressed in some menu / loading screen etc.
-+ `keybind_trigger` _[string]_ - when specified keybind's action is triggered.
-
-  | Value       | Trigger                                                   |
-  | -           | -                                                         |
-  | `pressed`   | Keybind is pressed                                        |
-  | `released`  | Keybind is released                                       |
-  | `held`      | 2 times: when keybind is pressed and when it's released   |
-
-+ `keybind_type` _[string]_ - specifies keybind's action.
-
-  | Value           | Behavior |
-  | -               | - |
-  | `action_call`   | Calls function, specified as mod.`action_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call. |
-  | `view_toggle`   | Opens / closes custom view with `view_name` name. |
-  | `mod_toggle`    | Toggles mod's state (enables / disables it). |
-
-+ `action_name` _[string]_ - *(if keybind_type == "action_call")* Mod's function name to be called.
-+ `view_name` _[string]_ - *(if keybind_type == "view_toggle")* Custom view's name to be toggled.
++ `keybind_global` _[boolean?]_ If `true`, keybind will be triggered even when pressed in some menu / loading screen etc.
++ `keybind_trigger` _[string]_ when specified keybind's action is triggered.
+  + `pressed` Keybind is pressed.
+  + `released` Keybind is released.
+  + `held` 2 times: when keybind is pressed and when it's released.
++ `keybind_type` _[string]_ specifies keybind's action.
+  + `action_call` Calls function, specified as mod.`action_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
+  + `view_toggle` Opens / closes custom view with `view_name` name.
+  + `mod_toggle` Toggles mod's state (enables / disables it).
++ `action_name` _[string]_ Mod's function name to be called (`keybind_type` is `"action_call"`).
++ `view_name` _[string]_ Custom view's name to be toggled (`keybind_type` is `"view_toggle"`).
 
 
 <!--========================================================================-->
 ### Numeric
-+ Type: `number`
++ Setting type: _[number]_
 
 Allow the user to select a number in a valid range.
 
@@ -194,8 +189,27 @@ Widget that allows user to set number value within certain range via widget's sl
 
 
 <!--========================================================================-->
+## Example
+
+```lua
+-- FILE: ./scripts/mods/my_mod/my_mod_data.lua
+return {
+  --[[ other mod data ]]
+  options = {
+    widgets = {
+      {
+        setting_id    = "foobar",
+        type          = "checkbox",
+        default_value = false,
+      },
+    },
+  },
+}
+```
+
+
+<!--========================================================================-->
 ## Keys
-The following tables
 
 ### Main keys
 
@@ -323,7 +337,7 @@ The following tables
 | Mouse Wheel Left                | `mouse wheel left`        |
 | Mouse Wheel Right               | `mouse wheel right`       |
 
-#### Modifiers
+### Modifiers
 
 | Key Name                        | Value                     |
 | -                               | -                         |

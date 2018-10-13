@@ -5,9 +5,11 @@ The basis for this system are [remote procedure calls](https://en.wikipedia.org/
 
 > **RPC names are namespaced.** This means you don't have to worry about name clashes: only your mod can execute the RPCs it registers.
 
+<!--========================================================================-->
+## Functions
 
 <!--========================================================================-->
-## `VMFMod:network_register`
+### `VMFMod:network_register`
 Register a new remote procedure call.
 
 Other peers will be able to call the RPC through [`network_send`](#VMFModnetwork_send).
@@ -19,7 +21,7 @@ Other peers will be able to call the RPC through [`network_send`](#VMFModnetwork
 
 
 <!--========================================================================-->
-## `VMFMod:network_send`
+### `VMFMod:network_send`
 Execute a remote procedure call on a peer.
 
 The peer must have registered the RPC through [`network_register`](#VMFModnetwork_register).
@@ -31,5 +33,5 @@ The peer must have registered the RPC through [`network_register`](#VMFModnetwor
   + `"all"`: Executed locally and on all remote peers.
   + `"local"`: Executed only locally.
   + `"others"`: Executed on all remote peers.
-  + A `peer_id`: Executed only for that peer. Cannot be own id.
+  + A valid `peer_id`: Executed only for that peer. Cannot be own id.
 + `...` _[any]_ Data to send. Must be CSON serializable.

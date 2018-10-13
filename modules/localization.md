@@ -12,18 +12,24 @@ These are the valid locale codes:
 
 | Language              | Code      |
 | -                     | -         |
+| Chinese (VT2 only)    | `pl`      |
 | English               | `en`      |
 | French                | `fr`      |
 | German                | `de`      |
-| Spanish               | `es`      |
-| Russian               | `ru`      |
-| Portuguese (Brazil)   | `br-pt`   |
 | Italian               | `it`      |
+| Polish                | `pl`      |
+| Portuguese (Brazil)   | `br-pt`   |
+| Russian               | `ru`      |
+| Spanish               | `es`      |
 | Polish                | `pl`      |
 
 
 <!--========================================================================-->
-## `VMFMod:localize`
+## Functions
+
+
+<!--========================================================================-->
+### `VMFMod:localize`
 Returns a localized version of a string, with optional formatting.
 
 The formatting follows the same rules as the `printf` family of standard C functions.
