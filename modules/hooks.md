@@ -9,15 +9,7 @@ Its purpose is to allow multiple mods to hook into the same function in a compat
 
 
 <!--========================================================================-->
-## Description
-
-
-<!--========================================================================-->
-### Hook chain
-
-
-<!--========================================================================-->
-### Hook type comparison
+## Hook types
 There are three types of hooks. Here's a quick overview of the differences between each. Read this carefully to choose the most suitable hook type.
 
 #### Safe
@@ -54,7 +46,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 **Parameters**
 
-+ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is defered.
++ `obj` _[string | table]_ Table holding the method. When this argument is a string, the hooking is defered.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.
@@ -75,7 +67,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 **Parameters**
 
-+ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is deferred.
++ `obj` _[string | table]_ Table holding the method. When this argument is a string, the hooking is deferred.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `func` _[function]_ Next function.
@@ -130,7 +122,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 
 **Parameters**
 
-+ `obj` _[string|table]_ Table holding the method. When this argument is a string, the hooking is deferred.
++ `obj` _[string | table]_ Table holding the method. When this argument is a string, the hooking is deferred.
 + `method` _[string]_ Name of the method.
 + `handler` _[function]_ Hook handler.
   + `...` _[any]_ Function arguments.

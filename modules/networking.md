@@ -5,6 +5,7 @@ The basis for this system are [remote procedure calls](https://en.wikipedia.org/
 
 > **RPC names are namespaced.** This means you don't have to worry about name clashes: only your mod can execute the RPCs it registers.
 
+
 <!--========================================================================-->
 ## Functions
 
@@ -29,7 +30,7 @@ The peer must have registered the RPC through [`network_register`](#VMFModnetwor
 **Parameters**
 
 + `rpc_name` _[string]_ Name of the RPC.
-+ `recipient` _[string|peer_id]_ RPC recipient. Valid values:
++ `recipient` _[string | peer_id]_ RPC recipient. Valid values:
   + `"all"`: Executed locally and on all remote peers.
   + `"local"`: Executed only locally.
   + `"others"`: Executed on all remote peers.

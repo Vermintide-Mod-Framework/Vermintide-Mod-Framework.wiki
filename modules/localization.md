@@ -12,7 +12,7 @@ These are the valid locale codes:
 
 | Language              | Code      |
 | -                     | -         |
-| Chinese (VT2 only)    | `pl`      |
+| Chinese (VT2 only)    | `zh`      |
 | English               | `en`      |
 | French                | `fr`      |
 | German                | `de`      |

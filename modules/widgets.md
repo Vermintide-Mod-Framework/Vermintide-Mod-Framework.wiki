@@ -64,7 +64,7 @@ Child widgets will be hidden when widget's setting is set to `false`.
 
 <!--========================================================================-->
 ### Dropdown
-+ Setting type: _[boolean|number|string]_
++ Setting type: _[boolean | number | string]_
 
 Widget that allows to have 2 and more options to be picked from.
 
