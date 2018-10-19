@@ -26,26 +26,29 @@ The persistent table, default table or a new empty table.
 
 <!--========================================================================-->
 ### `VMFMod:dump`
-Dumps a table to the console.
+Dumps a table to the game log. It can be effectively used with developer console to examine some table's contents in real time.
 
 **Arguments**
 
 + `dumped_object` _[table]_ Table to inspect.
 + `dumped_object_name` _[string?]_ Optional string with the table name.
-+ `max_depth` _[number]_ 
++ `max_depth` _[number]_ How many levels of nested tables will be dumped.
+
+!> **This method dumps tables recursively and doesn't check for already scanned tables.**
 
 <!--========================================================================-->
 ### `VMFMod:dump_to_file`
 + **Alias:** `VMFMod:dtf`
 
-Dumps a table to a file.
+Dumps a table to a JSON file.
 
 **Arguments**
 
 + `dumped_object` _[table]_ Table to inspect.
-+ `object_name` _[string?]_
-+ `max_depth` _[number]_
++ `object_name` _[string]_ Name of the file without the extension.
++ `max_depth` _[number]_ How many levels of nested tables will be dumped.
 
+!> **This method is currently broken in Vermintide 2, because writing to files was stripped.**
 
 <!--========================================================================-->
 ### `VMFMod:keybind`
