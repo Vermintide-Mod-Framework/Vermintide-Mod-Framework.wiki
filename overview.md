@@ -31,7 +31,7 @@ The framework is made up of the following modules:
 + Vermintide Modders Discord: https://discord.gg/XwST7fN
 + Fatshark's Modding Guide: http://www.vermintide.com/mods_guide/
 + Mod Support Dev Blog: http://www.vermintide.com/news/mod-support-dev-blog/
-+ Example Mod: https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples
++ Example Mods: https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples
 + Steam Group _[archived]_: https://steamcommunity.com/groups/vtmod
 
 
@@ -64,11 +64,11 @@ Some notable modders have graciously uploaded the source code of their mods:
 
 
 <!--========================================================================-->
-### Stingray
-Autodesk Stingray (AKA the **Bitsquid** engine) is the engine that powers Vermintide 1 and 2.
+### Bitsquid
+Bitsquid is the engine that powers Vermintide 1 and 2. It's fork of Autodesk Stingray engine.
 
-+ Compiled HTML guide @ `C:\Program Files (x86)\Steam\steamapps\common\Vermintide 2 SDK`
-+ [Stingray Lua reference](https://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_ns_stingray_html)
++ Bitsquid documentation can be found in the root of Vermintide SDK folder for both games as compiled HTML help file `vermintide.chm`
++ [Stingray Lua API](https://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_ns_stingray_html) (Can differ a little from Bitsquid Lua API)
 + [Bitsquid Development Blog](http://bitsquid.blogspot.com/)
 + [Bitsquid at Bitbucket](https://bitbucket.org/bitsquid/foundation/src/default/)
 
