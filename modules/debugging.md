@@ -42,13 +42,13 @@ Dumps a table to the game log. It can be effectively used with developer console
 
 Dumps a table to a JSON file.
 
+!> **This method is currently broken in Vermintide 2, because writing to files was stripped.**
+
 **Arguments**
 
 + `dumped_object` _[table]_ Table to inspect.
 + `object_name` _[string]_ Name of the file without the extension.
 + `max_depth` _[number]_ How many levels of nested tables will be dumped.
-
-!> **This method is currently broken in Vermintide 2, because writing to files was stripped.**
 
 <!--========================================================================-->
 ### `VMFMod:keybind`
