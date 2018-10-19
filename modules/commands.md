@@ -87,27 +87,22 @@ This example adds a `/delayed` command that sends chat messages after a short de
 
 ```lua
 -- FILE: ./scripts/mods/my_mod/my_mod.lua
-local _delayed_phrases = {}
+local _reminders = {}
 
 -- The help string can have multiple lines.
-local CMD_DELAYED_HELP = [[
+local CMD_REMINDER_HELP = [[
 Send a chat message after a delay.
 Usage: /delayed <delay> <message>
 ]]
 
-mod:command("delayed", CMD_DELAYED_HELP, function(delay_str, ...)
-    local delay = tonumber(delay_str)
-    if delay == nil then
-        mod:error("The delay isn't a number: '%s'", delay_str)
-        return
-    end
-
+mod:command("reminder", CMD_REMINDER_HELP, function(...)
     local phrase = table.concat({...}, " ")
     if phrase == "" then
+        mod:error("No phrase provided.")
         return
     end
 
-    _delayed_phrases[phrase] = delay
+    table.insert(_reminders, delay)
 end)
 
 -- AUXILIARY METHOD: Sends chat messages that are due.
@@ -116,6 +111,7 @@ function mod.update(dt)
         t = t - dt -- Decrement the timer
 
         if t < 0 then
+            if VT1 then
             Managers.chat:send_chat_message(1, phrase)
             _delayed_phrases[phrase] = nil
         else

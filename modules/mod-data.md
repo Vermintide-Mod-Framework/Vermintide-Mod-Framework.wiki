@@ -11,14 +11,14 @@ The mod data is defined when the mod is created with [`new_mod`](modules/globals
 + Type: _[string]_
 + Default: `mod_name`
 
-Readable mod name. This is the name that will be displayed to the user.
+The mod name that is be displayed to the user.
 
 <!--========================================================================-->
 ### `description`
 + Type: _[string]_
 + Default: `nil`
 
-Mod description.
+The mod description that is be displayed to the user.
 
 
 <!--========================================================================-->
@@ -36,7 +36,7 @@ Is this mod toggable on and off?
 
 Is this mod a mutator?
 
-Mutators are always [toggable](#is_togglable)
+Mutators are always [toggable](#is_togglable).
 
 
 <!--========================================================================-->
@@ -44,9 +44,7 @@ Mutators are always [toggable](#is_togglable)
 + Type: _[table]_
 + Default: `{}`
 
-Mod name.
-
-See [Mutaros](modules/mutators.md#mutator-settings)
+Extra mutator settings. See [Mutators](modules/mutators.md#mutator-settings)
 
 
 <!--========================================================================-->
@@ -54,9 +52,7 @@ See [Mutaros](modules/mutators.md#mutator-settings)
 + Type: _[table]_
 + Default: `{}`
 
-Mod name.
-
-See [Widgets](modules/widgets.md)
+Mod widget options definitions. See [Widgets](modules/widgets.md)
 
 
 <!--========================================================================-->
@@ -69,8 +65,8 @@ When this setting is set to `true`, the mod is allowed to replace a hook by hook
 
 <!--========================================================================-->
 ## Accessor functions
-
 Some methods are provided to get the mod data from other files.
+
 
 <!--========================================================================-->
 ### `VMFMod:get_name`
@@ -106,20 +102,18 @@ Universal function for retrieving any internal mod data.
 
 !> **Returned table values are read-only.** The behaviour of VMF when a value is modified is undefined.
 
-Possible entry names:
-`name`,
-[`readable_name`](#name),
-[`description`](#description),
-[`is_togglable`](#is_togglable),
-`is_enabled`,
-[`is_mutator`](#is_mutator),
-[`mutator_config`](#mutator_config),
-[`allow_rehooking`](#allow_rehooking).
-
-
 **Parameters**
 
-+ `key` _[string]_ Data entry name.
++ `key` _[string]_ Data entry name. One of the following:
+  + `"name"`,
+  + [`"readable_name"`](#name),
+  + [`"description"`](#description),
+  + [`"is_togglable"`](#is_togglable),
+  + `"is_enabled"`,
+  + [`"is_mutator"`](#is_mutator),
+  + [`"mutator_config"`](#mutator_config),
+  + [`"allow_rehooking"`](#allow_rehooking).
+
 
 **Returns**
 

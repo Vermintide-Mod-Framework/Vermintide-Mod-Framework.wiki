@@ -1,23 +1,22 @@
 # Events
 
 Provides a callback system to notify mods of important events. To listen for an specific event, just define that method in a `VMFMod` instance.
-For example:
 
-```lua
-local mod = get_mod("my_mod")
-
-mod.on_game_state_changed = function(status, state_name)
-    if status == "enter" and state_name == "StateInGame" then
-        mod:chat_broadcast("Attention everyone, we are now entering the Rat Zone.")
-    end
-end
-```
-
+!>**Callbacks are executed even if the mod is disabled.** If this isn't desirable, you should check [`mod:is_enabled()`](modules/mod-data.md#VMFModis_enabled).
 
 <!--========================================================================-->
 ## Callbacks
 
-!>**Callbacks are executed even if the mod is disabled.** If this isn't desirable, you should check [`mod:is_enabled()`](modules/mod-data.md#VMFModis_enabled).
+<!--========================================================================-->
+### `update`
+Callback executed every game tick.
+
+**Parameters**
+
++ `dt` _[number]_ Time elapsed since the last update, in seconds.
+
+!> **Doing slow operations can incur a performance penalty.**
+
 
 <!--========================================================================-->
 ### `on_unload`
@@ -31,16 +30,6 @@ This happens when:
 
 + `exit_game` _[boolean]_ True if the game is exiting.
 
-
-<!--========================================================================-->
-### `on_update`
-Callback executed every game tick.
-
-**Parameters**
-
-+ `dt` _[number]_ Time elapsed since the last update, in seconds.
-
-!> **Slow operations can impact performance.** Try not to make costly operations in this callback, since it can negatively impact FPS.
 
 <!--========================================================================-->
 ### `on_game_state_changed`
@@ -122,3 +111,16 @@ Callback executed when a player with the same mod leaves the game.
 <!--========================================================================-->
 ### `on_all_mods_loaded`
 Callback executed when the game finishes loading all mods.
+
+
+## Example
+
+```lua
+local mod = get_mod("my_mod")
+
+mod.on_game_state_changed = function(status, state_name)
+    if status == "enter" and state_name == "StateInGame" then
+        mod:chat_broadcast("Attention everyone, we are now entering the Rat Zone.")
+    end
+end
+```

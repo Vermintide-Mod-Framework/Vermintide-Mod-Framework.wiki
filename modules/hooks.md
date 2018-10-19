@@ -62,6 +62,7 @@ This is the core function that allows modders to alter any behaviour of Verminti
 
 !> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#VMFModhook_safe) can suit your needs.
 
+> **Each function can only hook into a function once.** This is controlled by the [`allow_rehooking`](modules/mod-data.md#allow_rehooking) key in the mod's data definition.
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
 
@@ -72,40 +73,6 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
 + `handler` _[function]_ Hook handler.
   + `func` _[function]_ Next function.
   + `...` _[any]_ Function arguments.
-
-#### Example 1
-Hooking into a function allows modifying both the input and the output. Here's a simple example illustrating a common pattern:
-
-```lua
-mod:hook(math, "cos", function(func, angle)
-    -- (1) Arguments to the function are modified.
-    angle = angle - math.pi
-    local val = func(angle)
-
-    -- (2) Return values are modified.
-    val = -val
-    return val
-end)
-```
-
-#### Example 2
-This simple mod kills the elf when she is downed.
-
-```lua
-mod:hook(PlayerUnitHealthExtension, "_knock_down", function(func, self, unit)
-    -- If the elf is being knocked down, then she is instantly killed.
-    -- Notice that in this case `func` will never have been called.
-    local unit_owner = Managers.player:owner(unit)
-    local hero_name = unit_owner:profile_display_name()
-
-    if hero_name == "wood_elf" then
-        self:die(unit)
-        return
-    end
-    
-    return func(self, unit)
-end)
-```
 
 
 <!--========================================================================-->
@@ -156,3 +123,42 @@ Enable all hooks belonging to this mod.
 <!--========================================================================-->
 ### `VMFMod:disable_all_hooks`
 Disable all the belonging to this mod.
+
+
+<!--========================================================================-->
+## Examples
+
+### Simple hook pattern
+This example illustrates a common pattern when hooking into functions.
+
+```lua
+mod:hook(math, "cos", function(func, angle)
+    -- (1) Arguments to the function are modified.
+    angle = angle - math.pi
+    local val = func(angle)
+
+    -- (2) Return values are modified.
+    val = -val
+    return val
+end)
+```
+
+### Kill all downed elves
+**Vermintide 1 only.** This simple mod kills the elf when she is downed.
+
+```lua
+mod:hook(PlayerUnitHealthExtension, "_knock_down", function(func, self, unit)
+    local unit_owner = Managers.player:owner(unit)
+    local hero_name = unit_owner:profile_display_name()
+
+    -- If the elf is being knocked down, then she is instantly killed.
+    -- Notice that in this case `func` will never be called.
+    if hero_name == "wood_elf" then
+        self:die(unit)
+        return
+    end
+
+    -- Tail-call the original function
+    return func(self, unit)
+end)
+```

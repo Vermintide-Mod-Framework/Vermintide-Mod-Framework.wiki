@@ -1,6 +1,6 @@
 # Debugging
 
-Here are the things that didn't fit elsewhere.
+VMF provides some methods to assist with the debugging of mods.
 
 <!--========================================================================-->
 ## Functions

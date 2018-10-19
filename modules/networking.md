@@ -9,11 +9,10 @@ The basis for this system are [remote procedure calls](https://en.wikipedia.org/
 <!--========================================================================-->
 ## Functions
 
+
 <!--========================================================================-->
 ### `VMFMod:network_register`
 Register a new remote procedure call.
-
-Other peers will be able to call the RPC through [`network_send`](#VMFModnetwork_send).
 
 **Parameters**
 
@@ -24,8 +23,6 @@ Other peers will be able to call the RPC through [`network_send`](#VMFModnetwork
 <!--========================================================================-->
 ### `VMFMod:network_send`
 Execute a remote procedure call on a peer.
-
-The peer must have registered the RPC through [`network_register`](#VMFModnetwork_register).
 
 **Parameters**
 

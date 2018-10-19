@@ -4,13 +4,16 @@ VMF has a built-in settings manager, through which you can provide a way for use
 
 + **Settings are namespaced.** Two mods can define a setting with the same name and they will be independent of each other.
 + **Only [JSON](http://www.json.org) serializable types can be stored.** See the table below for the equivalent types between Lua and JSON.
+  Notably, JSON object keys can _only_ be strings.
 + **Data is stored in the game's configuration file.** Stored settings will persist between sessions and mod re-installs. The file locations are:
     + VT1: `%AppData%\Fatshark\Warhammer End Times Vermintide\user_settings.config`
     + VT2: `%AppData%\Fatshark\Vermintide 2\user_settings.config`
-+ **Settings are not immediately flushed.** The following events
++ **Settings are not immediately flushed when changed.** The following events trigger a settings flush.
   + The game state changes.
   + Mods are reloaded.
   + The mod options menu is closed.
++ **Storing and retrieving tables is slow.** Tables are cloned every time they are accessed. So try to save them only when your mod is about to be unloaded, and retrieve them when mod is loaded.
+
 
 
 ### Type correspondence
@@ -24,24 +27,12 @@ VMF has a built-in settings manager, through which you can provide a way for use
 | array     | array-like table                  |
 | object    | map-like table<super>*</super>    |
 
-> **TIP:** To ensure a table is stored as a map, convert all keys to strings ([`tostring`](https://www.lua.org/manual/5.1/manual.html#pdf-tostring)).
->
-> JSON object keys can _only_ be strings (http://www.json.org).
-
-Note that mixed tables *cannot* be serialized.
-
-If the game will crash before reaching any of these events, changed settings won't be saved.
-
-There are 2 ways of interacting with mod settings:
-} Directly
-} Via Mod Options menu
+> **TIP:** To ensure a table is stored as a JSON object, make sure all keys are strings ([`tostring`](https://www.lua.org/manual/5.1/manual.html#pdf-tostring)).
 
 
 <!--========================================================================-->
 ## Functions
 
-!> **Storing and retrieving tables is slow.** Tables are cloned every time they are accessed.
-So try to save them only when your mod is about to be unloaded, and retrieve them when mod is loaded.
 
 <!--========================================================================-->
 ### `VMFMod:set`
