@@ -23,7 +23,7 @@ If you're looking to install VMF to be able to run mods, you can find it in the 
 + Vermintide 1 — https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781
 + Vermintide 2 — https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612
 
-Currently there isn't here on how to contribute to VMF itself.
+Currently there are no contributing guidelines for VMF.
 
 
 <!--========================================================================-->
