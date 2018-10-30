@@ -126,7 +126,7 @@ Allow the user to bind keys to actions.
   -- ...
   keybind_global = false,
   keybind_trigger = "pressed",
-  keybind_type = "action_call"`
+  keybind_type = "function_call"`
   -- ...
 }
 ```
@@ -139,8 +139,8 @@ Allow the user to bind keys to actions.
   default_value   = { --[[...]] },
   keybind_global  = true,       -- optional
   keybind_trigger = "pressed/released/held",
-  keybind_type    = "action_call/view_toggle/mod_toggle",
-  action_name     = "whatever", -- required, if (keybind_type == "action_call")
+  keybind_type    = "function_call/view_toggle/mod_toggle",
+  function_name   = "whatever", -- required, if (keybind_type == "function_call")
   view_name       = "whatever"  -- required, if (keybind_type == "view_toggle")
 }
 ```
@@ -152,13 +152,12 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
 + `keybind_global` _[boolean?]_ If `true`, keybind will be triggered even when pressed in some menu / loading screen etc.
 + `keybind_trigger` _[string]_ when specified keybind's action is triggered.
   + `pressed` Keybind is pressed.
-  + `released` Keybind is released.
   + `held` 2 times: when keybind is pressed and when it's released.
 + `keybind_type` _[string]_ specifies keybind's action.
-  + `action_call` Calls function, specified as mod.`action_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
+  + `function_call` Calls function, specified as mod.`function_name`. If `keybind_trigger` is `held`, calls it 2 times and passes `true` as the first parameter on the first call.
   + `view_toggle` Opens / closes custom view with `view_name` name.
   + `mod_toggle` Toggles mod's state (enables / disables it).
-+ `action_name` _[string]_ Mod's function name to be called (`keybind_type` is `"action_call"`).
++ `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
 + `view_name` _[string]_ Custom view's name to be toggled (`keybind_type` is `"view_toggle"`).
 
 
