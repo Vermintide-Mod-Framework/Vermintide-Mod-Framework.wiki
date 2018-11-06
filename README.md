@@ -32,6 +32,8 @@ If you're interested to contributing to VMF itself, open a pull request in GitHu
 <!--========================================================================-->
 ## Copyright
 
++ This site is **not** affiliated with Games Workshop or Fatshark.
+
 + Vermintide Mod Framework is licensed under a [MIT License](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/blob/master/LICENSE).
 
 + Except where otherwise noted, the
