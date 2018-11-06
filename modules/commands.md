@@ -6,6 +6,7 @@ Chat commands are instructions prefixed by `'/'` that the user can execute by ty
 
 !> **When a toggable mod is disabled, all of its commands are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](modules/events.md#on_disabled).
 
+
 <!--========================================================================-->
 ## Functions
 
@@ -23,7 +24,7 @@ It is recommended that you [localize](modules/localization.md) the command descr
 **Parameters**
 
 + `command_name` _[string]_ Command name, without the leading `/`.
-  Should contain only `[a-z, A-Z, 0-9, _]` characters.
+  Should contain only alphanumeric characters and underscores.
 + `command_description` _[string]_ Short command description. Can include newlines (`'\n'`).
 + `command_function` _[function]_ Command handler.
   + `...` _[string]_ Command arguments.
@@ -42,7 +43,7 @@ Removes a chat command registered by this mod.
 ### `VMFMod:command_disable`
 Disables a chat command registered by this mod.
 
-The effect of disable is the same as if the command had been removed, but it can be re-enabled later with just the name.
+The effect of disabling a command is the same as if the command had been removed, but it can be re-enabled later with just the name.
 
 **Parameters**
 

@@ -9,8 +9,10 @@ VMF provides some methods to assist with the debugging of mods.
 ### `VMFMod:persistent_table`
 Create a table that will persist between mod reloads.
 
-This function will create a table (or will use the one passed as the `default_table` argument) and then return this table on the first call. After that, it will just pass already created table without recreating it. It will continue returning already created table even after mods reloading.
-Note that the table name is specific to the mod. Two different mods can have a table with the same name.
+The first time this function is called in a session, it will create a table or return the one received as default.
+Subsequent calls within the same session will return the same table, even after a mod reload.
+The information in the table is **not** stored when the game is closed.
+Persistent tables are namespaced. Two different mods can have a table with the same name.
 
 !> **The default value is NOT copied.**
 

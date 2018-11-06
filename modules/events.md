@@ -11,19 +11,20 @@ Provides a callback system to notify mods of important events. To listen for an 
 ### `update`
 Callback executed every game tick.
 
+!> **Doing slow operations every tick can incur a performance penalty.**
+
 **Parameters**
 
 + `dt` _[number]_ Time elapsed since the last update, in seconds.
-
-!> **Doing slow operations can incur a performance penalty.**
 
 
 <!--========================================================================-->
 ### `on_unload`
 Callback executed when mods are unloaded by the game.
 
-This happens when:
-+ Mods are being reloaded, eg. <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> is pressed.
+This happens when either:
+
++ Mods are being reloaded, eg. <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd> has been pressed.
 + The game is exiting.
 
 **Parameters**

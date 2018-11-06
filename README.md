@@ -6,9 +6,9 @@ VMF started as an unofficial modding toolkit made by dedicated fans of [Warhamme
 
 <!--========================================================================-->
 ## How to use
-If you want to get started making your own mods, see the [Initial setup guide](initial-setup.md) for a quick overview on the steps needed to get your feet wet with modding.
+To get started making a mod, see the [Initial setup guide](initial-setup.md) for a quick guide to get you started.
 
-If you're looking to install VMF to be able to run mods, you can find it in the Steam Workshop:
+To run VMF-based mods, install the appropriate version from the Steam Workshop:
 
 + Vermintide 1 — https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781
 + Vermintide 2 — https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612
@@ -17,16 +17,14 @@ If you're interested to contributing to VMF itself, open a pull request in GitHu
 
 
 <!--========================================================================-->
-
 ## Documentation contributors
-
 *Add your name here* – contribute to the documentation project!
 
 + [ManuelBlanc](https://github.com/manuelblanc)
 + [Azumgi](https://github.com/azumgi)
-+ [SirAiedail](https://github.com/siraiedail) (fixed the outgoing link icons)
-+ [Aussiemon](https://github.com/aussiemon) (made the main logo)
-+ [UnShame](https://github.com/unshame) (made the logo used as favicon.ico)
++ [SirAiedail](https://github.com/siraiedail) (icon fix)
++ [Aussiemon](https://github.com/aussiemon) (original setup guide, main logo)
++ [UnShame](https://github.com/unshame) (favicon logo)
 
 
 <!--========================================================================-->
