@@ -17,17 +17,6 @@ If you're interested to contributing to VMF itself, open a pull request in GitHu
 
 
 <!--========================================================================-->
-## Documentation contributors
-*Add your name here* – contribute to the documentation project!
-
-+ [ManuelBlanc](https://github.com/manuelblanc)
-+ [Azumgi](https://github.com/azumgi)
-+ [SirAiedail](https://github.com/siraiedail) (icon fix)
-+ [Aussiemon](https://github.com/aussiemon) (original setup guide, main logo)
-+ [UnShame](https://github.com/unshame) (favicon logo)
-
-
-<!--========================================================================-->
 ## Copyright
 
 + This site is **not** affiliated with Games Workshop or Fatshark.
