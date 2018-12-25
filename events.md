@@ -2,7 +2,7 @@
 
 Provides a callback system to notify mods of important events. To listen for an specific event, just define that method in a `VMFMod` instance.
 
-!>**Callbacks are executed even if the mod is disabled.** If this isn't desirable, you should check [`mod:is_enabled()`](modules/mod-data.md#VMFModis_enabled).
+!>**Callbacks are executed even if the mod is disabled.** If this isn't desirable, you should check [`mod:is_enabled()`](mod-data.md#VMFModis_enabled).
 
 <!--========================================================================-->
 ## Callbacks
@@ -50,13 +50,13 @@ Callback executed when the game state changes.
 ### `on_setting_changed`
 Callback executed when a mod setting is changed.
 
-This callback is executed whenever [`mod:set`](modules/settings.md#vmfmodset) is called with it's `notify_mod` argument set to `true`. Eg,
+This callback is executed whenever [`mod:set`](settings.md#vmfmodset) is called with it's `notify_mod` argument set to `true`. Eg,
 
 ```lua
 mod:set("foo", 42, true) --> Will trigger mod.on_setting_changed
 ```
 
-This can happen if the setting has an associated [widget](modules/widgets.md).
+This can happen if the setting has an associated [widget](widgets.md).
 
 Use `mod:get(setting_id)` to get the new value.
 
@@ -91,7 +91,7 @@ Callback executed whenever the mod is disabled.
 ### `on_user_joined`
 Callback executed when a player with the same mod joins the game. 
 
-!> This event will _only_ be called for mods which have registered a network call. See [Networking](modules/networking.md).
+!> This event will _only_ be called for mods which have registered a network call. See [Networking](networking.md).
 
 **Parameters**
 
@@ -102,7 +102,7 @@ Callback executed when a player with the same mod joins the game.
 ### `on_user_left`
 Callback executed when a player with the same mod leaves the game.
 
-!> This event will _only_ be called for mods which have registered a network call. See [Networking](modules/networking.md).
+!> This event will _only_ be called for mods which have registered a network call. See [Networking](networking.md).
 
 **Parameters**
 

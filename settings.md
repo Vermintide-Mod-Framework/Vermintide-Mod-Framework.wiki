@@ -42,7 +42,7 @@ Assigns a value to a setting.
 
 + `setting_id` _[string]_ Setting identifier.
 + `setting_value` _[any]_ Saved data.
-+ `notify_mod` _[boolean?]_ If `true`, the [`mod.on_setting_changed`](modules/events.md#on_setting_changed) event will be triggered.
++ `notify_mod` _[boolean?]_ If `true`, the [`mod.on_setting_changed`](events.md#on_setting_changed) event will be triggered.
 
 
 <!--========================================================================-->
@@ -57,4 +57,4 @@ Retrieves the value of a setting.
 
 The value of the setting, or `nil` if it is not set.
 
-> **Don't use these calls if you don't really need to.** `mod:get` and `mod:set` calls are pretty fast, but accessing local variables is much faster. The [`mod.on_setting_changed`](modules/events.md#on_setting_changed) callback can be used to listen for setting changes.
+> **Don't use these calls if you don't really need to.** `mod:get` and `mod:set` calls are pretty fast, but accessing local variables is much faster. The [`mod.on_setting_changed`](events.md#on_setting_changed) callback can be used to listen for setting changes.

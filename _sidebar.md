@@ -6,20 +6,20 @@
 
 + **Reference manual**
 
-  + [Chat](modules/chat)
-  + [Commands](modules/commands)
-  + [Debugging](modules/debugging)
-  + [Events](modules/events)
-  + [Globals](modules/globals)
-  + [Hooks](modules/hooks)
-  + [Localization](modules/localization)
-  + [Logging](modules/logging)
-  + [Mod data](modules/mod-data)
-  + [Mutators](modules/mutators)
-  + [Networking](modules/networking)
-  + [Safe calls](modules/safe-calls)
-  + [Settings](modules/settings)
-  + [Widgets](modules/widgets)
+  + [Chat](chat)
+  + [Commands](commands)
+  + [Debugging](debugging)
+  + [Events](events)
+  + [Globals](globals)
+  + [Hooks](hooks)
+  + [Localization](localization)
+  + [Logging](logging)
+  + [Mod data](mod-data)
+  + [Mutators](mutators)
+  + [Networking](networking)
+  + [Safe calls](safe-calls)
+  + [Settings](settings)
+  + [Widgets](widgets)
 
 + **External documentation**
 

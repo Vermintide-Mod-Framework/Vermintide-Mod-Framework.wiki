@@ -6,8 +6,8 @@ Recipients do not need VMF to display the messages.
 
 If you want to…
 
-+ Show a message to the local player, use [`VMFMod:echo`](modules/logging.md#VMFModecho).
-+ Do general purpose logging, see [Logging](modules/logging.md).
++ Show a message to the local player, use [`VMFMod:echo`](logging.md#VMFModecho).
++ Do general purpose logging, see [Logging](logging.md).
 + Send a chat message _as_ the local player:
     ```lua
     -- Vermintide 1

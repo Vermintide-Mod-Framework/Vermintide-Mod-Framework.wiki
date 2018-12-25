@@ -4,7 +4,7 @@ This module makes it easy to create custom chat commands.
 
 Chat commands are instructions prefixed by `'/'` that the user can execute by typing into the chat window.
 
-!> **When a toggable mod is disabled, all of its commands are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](modules/events.md#on_disabled).
+!> **When a toggable mod is disabled, all of its commands are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
 
 
 <!--========================================================================-->
@@ -19,7 +19,7 @@ The `command_function` handler will receive the rest of the phrase as arguments,
 
 Note that other players won't receive the message.
 
-It is recommended that you [localize](modules/localization.md) the command description.
+It is recommended that you [localize](localization.md) the command description.
 
 **Parameters**
 

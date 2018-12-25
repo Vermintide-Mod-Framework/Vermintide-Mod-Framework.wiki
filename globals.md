@@ -15,8 +15,8 @@ Creates and registers a new VMF-based mod.
 
 + `mod_name` _[string]_ System mod name. Should be globally unique.
 + `mod_resources` _[table]_ Mod resources locations, with their `.lua` extensions stripped.
-  + `mod_data` _[string?]_ Mod definition file path. See [Mod data](modules/mod-data.md).
-  + `mod_localization` _[string?]_ Mod localization file path. See [Localization](modules/localization.md).
+  + `mod_data` _[string?]_ Mod definition file path. See [Mod data](mod-data.md).
+  + `mod_localization` _[string?]_ Mod localization file path. See [Localization](localization.md).
   + `mod_script` _[string]_ Mod entrypoint file path.
 
 

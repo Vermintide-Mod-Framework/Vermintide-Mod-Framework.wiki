@@ -1,6 +1,6 @@
 # Mod data
 
-The mod data is defined when the mod is created with [`new_mod`](modules/globals.md#new_mod). It cannot be changed afterwards. The mod data file is a Lua script that returns a table.
+The mod data is defined when the mod is created with [`new_mod`](globals.md#new_mod). It cannot be changed afterwards. The mod data file is a Lua script that returns a table.
 
 
 <!--========================================================================-->
@@ -44,7 +44,7 @@ Mutators are always [toggable](#is_togglable).
 + Type: _[table]_
 + Default: `{}`
 
-Extra mutator settings. See [Mutators](modules/mutators.md#mutator-settings)
+Extra mutator settings. See [Mutators](mutators.md#mutator-settings)
 
 
 <!--========================================================================-->
@@ -52,7 +52,7 @@ Extra mutator settings. See [Mutators](modules/mutators.md#mutator-settings)
 + Type: _[table]_
 + Default: `{}`
 
-Mod widget options definitions. See [Widgets](modules/widgets.md)
+Mod widget options definitions. See [Widgets](widgets.md)
 
 
 <!--========================================================================-->

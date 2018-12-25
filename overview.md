@@ -7,20 +7,20 @@ This page contains an overview of the contents of this documentation and main mo
 ## VMF modules
 The framework is made up of the following modules:
 
-+ [Chat](modules/chat.md) — Send chat messages to other players.
-+ [Commands](modules/commands.md) — Register chat commands.
-+ [Debugging](modules/debugging.md) — Utilities to aid with debugging.
-+ [Events](modules/events.md) — Event callbacks.
-+ [Globals](modules/globals.md) — Globals defined by VMF.
-+ [Hooks](modules/hooks.md) — Replace or modify virtually any function.
-+ [Localization](modules/localization.md) — String localization utilities.
-+ [Logging](modules/logging.md) — Basic logger.
-+ [Mod data](modules/mod-data.md) — Core mod information.
-+ [Mutators](modules/mutators.md) — Options for mods that alter gameplay (eg, custom gamemodes).
-+ [Networking](modules/networking.md) — Send and receive RPCs.
-+ [Safe calls](modules/safe-calls.md) — Execute functions and files in a protected context.
-+ [Settings](modules/settings.md) — Store settings between sessions.
-+ [Widgets](modules/widgets.md) — Centralized mod configuration user interface.
++ [Chat](chat.md) — Send chat messages to other players.
++ [Commands](commands.md) — Register chat commands.
++ [Debugging](debugging.md) — Utilities to aid with debugging.
++ [Events](events.md) — Event callbacks.
++ [Globals](globals.md) — Globals defined by VMF.
++ [Hooks](hooks.md) — Replace or modify virtually any function.
++ [Localization](localization.md) — String localization utilities.
++ [Logging](logging.md) — Basic logger.
++ [Mod data](mod-data.md) — Core mod information.
++ [Mutators](mutators.md) — Options for mods that alter gameplay (eg, custom gamemodes).
++ [Networking](networking.md) — Send and receive RPCs.
++ [Safe calls](safe-calls.md) — Execute functions and files in a protected context.
++ [Settings](settings.md) — Store settings between sessions.
++ [Widgets](widgets.md) — Centralized mod configuration user interface.
 
 
 <!--========================================================================-->

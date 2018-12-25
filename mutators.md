@@ -8,7 +8,7 @@ For your mod to be treated as a mutator, it must set the `is_mutator` property t
 
 <!--========================================================================-->
 ## Properties
-Mutators can declare a `mutator_settings` table inside [Mod data](modules/mod-data.md) with the following properties. All properties are optional.
+Mutators can declare a `mutator_settings` table inside [Mod data](mod-data.md) with the following properties. All properties are optional.
 
 
 <!--========================================================================-->

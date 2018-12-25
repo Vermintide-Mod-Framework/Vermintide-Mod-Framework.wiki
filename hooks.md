@@ -5,7 +5,7 @@ This module provides utilities for modifying the behaviour of other functions.
 In essence, it allows mods to [monkey patch](https://en.wikipedia.org/wiki/Monkey_patch) any function.
 Its purpose is to allow multiple mods to hook into the same function in a compatible way.
 
-!> **When a toggable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](modules/events.md#on_disabled).
+!> **When a toggable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
 
 
 <!--========================================================================-->
@@ -39,7 +39,7 @@ There are three types of hooks. Here's a quick overview of the differences betwe
 ### `VMFMod:hook_safe`
 Adds a listener to be executed whenever a function is called.
 
-The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [Logging](modules/logging.md#VMFModerror)).
+The handler is executed in _protected mode_: any errors are not propagated, but they are logged as an error (see [Logging](logging.md#VMFModerror)).
 Furthermore, the handler is executed _after_ the method has finished executing but just _before_ it returns.
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
@@ -62,7 +62,7 @@ This is the core function that allows modders to alter any behaviour of Verminti
 
 !> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#VMFModhook_safe) can suit your needs.
 
-> **Each function can only hook into a function once.** This is controlled by the [`allow_rehooking`](modules/mod-data.md#allow_rehooking) key in the mod's data definition.
+> **Each function can only hook into a function once.** This is controlled by the [`allow_rehooking`](mod-data.md#allow_rehooking) key in the mod's data definition.
 
 The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
 

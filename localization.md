@@ -47,7 +47,7 @@ A formatted localized string, or a string containing an error message. If the `t
 
 <!--========================================================================-->
 ## Mod localization file
-The localization file is defined when the mod is created with [`new_mod`](modules/globals.md#new_mod). It cannot be changed afterwards. The localization file is a Lua script that returns a table of localization definitions:
+The localization file is defined when the mod is created with [`new_mod`](globals.md#new_mod). It cannot be changed afterwards. The localization file is a Lua script that returns a table of localization definitions:
 
 ```lua
 return {

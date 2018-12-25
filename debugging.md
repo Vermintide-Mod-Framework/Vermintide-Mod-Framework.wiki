@@ -62,7 +62,7 @@ Bind a key without the need for a widget.
 
 + `setting_name` _[string]_ Name of a keybind setting.
 + `action_name` _[string]_ Name of a function defined in the `mod` instance.
-+ `keys` _[table]_ Keybind table. See the [Keybind widget](modules/widgets.md#keybind).
++ `keys` _[table]_ Keybind table. See the [Keybind widget](widgets.md#keybind).
 
 For example:
 
