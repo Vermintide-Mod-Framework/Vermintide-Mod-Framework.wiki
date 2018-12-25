@@ -1,7 +1,7 @@
 + **Getting started**
 
   + [Introduction](README.md)
-  + [Overview](overview.md)
+  + [Overview](overview)
   + [Initial setup](initial-setup.md)
 
 + **Reference manual**
