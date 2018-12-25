@@ -1,25 +1,25 @@
 + **Getting started**
 
-  + [Introduction](README.md)
+  + [Introduction](README)
   + [Overview](overview)
-  + [Initial setup](initial-setup.md)
+  + [Initial setup](initial-setup)
 
 + **Reference manual**
 
-  + [Chat](modules/chat.md)
-  + [Commands](modules/commands.md)
-  + [Debugging](modules/debugging.md)
-  + [Events](modules/events.md)
-  + [Globals](modules/globals.md)
-  + [Hooks](modules/hooks.md)
-  + [Localization](modules/localization.md)
-  + [Logging](modules/logging.md)
-  + [Mod data](modules/mod-data.md)
-  + [Mutators](modules/mutators.md)
-  + [Networking](modules/networking.md)
-  + [Safe calls](modules/safe-calls.md)
-  + [Settings](modules/settings.md)
-  + [Widgets](modules/widgets.md)
+  + [Chat](modules/chat)
+  + [Commands](modules/commands)
+  + [Debugging](modules/debugging)
+  + [Events](modules/events)
+  + [Globals](modules/globals)
+  + [Hooks](modules/hooks)
+  + [Localization](modules/localization)
+  + [Logging](modules/logging)
+  + [Mod data](modules/mod-data)
+  + [Mutators](modules/mutators)
+  + [Networking](modules/networking)
+  + [Safe calls](modules/safe-calls)
+  + [Settings](modules/settings)
+  + [Widgets](modules/widgets)
 
 + **External documentation**
 
