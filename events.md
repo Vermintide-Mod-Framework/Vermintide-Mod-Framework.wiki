@@ -42,7 +42,7 @@ Callback executed when the game state changes.
 + `state_name` _[string]_ New state being entered. Usually one of the following:
   + `"StateSplashScreen"`: Initial loading and splash screens.
   + `"StateLoading"`: Loading screen.
-  + `"StateInGame"`: Inside a level or the inn/keep.
+  + `"StateIngame"`: Inside a level or the inn/keep.
   + `"StateDemoEnd"`: Special state after a `GameModeDemo` ends. 
 
 
