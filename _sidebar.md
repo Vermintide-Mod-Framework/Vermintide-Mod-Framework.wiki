@@ -17,6 +17,7 @@
   + [Mod data](mod-data)
   + [Mutators](mutators)
   + [Networking](networking)
+  + [Packages](packages)
   + [Safe calls](safe-calls)
   + [Settings](settings)
   + [Widgets](widgets)
