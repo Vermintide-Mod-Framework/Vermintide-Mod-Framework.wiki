@@ -25,5 +25,5 @@
 + **External documentation**
 
   + [Vermintide 1 Source](https://github.com/Aussiemon/Vermintide-1-Source-Code)
-  + [Vermintide 2 Source](https://github.com/Aussiemon/Vermintide-1-Source-Code)
+  + [Vermintide 2 Source](https://github.com/Aussiemon/Vermintide-2-Source-Code)
   + [Stingray Lua reference](https://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_ns_stingray_html)
