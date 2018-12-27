@@ -1,5 +1,7 @@
 # Packages
 
+> This feature was implemented recently and is only available in the beta release.
+
 VMF provides facilities for mods to load and unload additional resource packages dynamically.
 This is usefull to keep memory consumption low by only keeping assets loaded while they are in use.
 
