@@ -21,7 +21,7 @@ If you want to…
 
 <!--========================================================================-->
 ### `VMFMod:chat_broadcast`
-Send a chat message to all players in a lobby.
+Send a system chat message to all players in a lobby.
 
 **Parameters**
 
@@ -30,7 +30,7 @@ Send a chat message to all players in a lobby.
 
 <!--========================================================================-->
 ### `VMFMod:chat_whisper`
-Send a chat message to a specific player.
+Send a system chat message to a specific player.
 
 Only the host can use this method, and they can only whisper to other players.
 
