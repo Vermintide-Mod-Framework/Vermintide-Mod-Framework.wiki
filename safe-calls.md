@@ -2,25 +2,15 @@
 
 Execute functions and files in a protected context.
 
-> **Some errors are fatal even when inside a protected context.** 
+Any errors that occur inside a protected context will *not* be propagated. An [error](logging.md#vmfmoderror) will be logged and the stack trace will be dumped to the log file. Note that some errors related to the Stingray engine are fatal even inside a protected context.
 
 
 <!--========================================================================-->
 ## Functions
 
-
 <!--========================================================================-->
 ### `VMFMod:pcall`
 Execute a function in a protected context.
-
-A common idiom is to pass an anonymous function:
-
-```lua
-mod:pcall(function()
-    -- Do risky things in here
-    local a = 1 + nil
-end)
-```
 
 **Parameters**
 
@@ -36,7 +26,7 @@ end)
 ### `VMFMod:dofile`
 Safely executes a file.
 
-This is similar to calling `loadfile` and then `pcall` on the loaded chunk.
+The first argument to the executed file chunk will be the file path.
 
 **Parameters**
 
@@ -45,4 +35,3 @@ This is similar to calling `loadfile` and then `pcall` on the loaded chunk.
 **Returns**
 
 + `...` _[any]_ Values returned by the file.
-
