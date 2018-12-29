@@ -58,7 +58,7 @@ mod:set("foo", 42, true) --> Will trigger mod.on_setting_changed
 
 This can happen if the setting has an associated [widget](widgets.md).
 
-Use `mod:get(setting_id)` to get the new value.
+Use [`mod:get(setting_id)`](settings.md#vmfmodset) inside the callback to get the new value.
 
 **Parameters**
 
@@ -69,7 +69,7 @@ Use `mod:get(setting_id)` to get the new value.
 ### `on_enabled`
 Callback executed when the mod is enabled.
 
-> This callback is only executed for toggable mods. When this callback is executed, all hooks and chat commands will already have been re-enabled. You can disable them here to counteract this behaviour.
+> This callback is only executed for togglable mods. When this callback is executed, all hooks and chat commands will already have been re-enabled. You can disable them here to counteract this behaviour.
 
 **Parameters**
 
