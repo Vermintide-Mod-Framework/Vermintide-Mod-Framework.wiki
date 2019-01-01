@@ -30,8 +30,6 @@ The persistent table if it exists, otherwise the default table. If this is nil, 
 ### `VMFMod:dump`
 Dumps a table to the game log. It can be effectively used with the developer console to examine some table's contents in real time.
 
-!> **There are no checks for cycles.** If the table contains a cycle, the game will hang.
-
 **Parameters**
 
 + `dumped_object` _[table]_ Table to inspect.
