@@ -10,7 +10,7 @@ Any errors that occur inside a protected context will *not* be propagated. An [e
 
 <!--========================================================================-->
 ### `VMFMod:pcall`
-Execute a function in a protected context.
+Executes a function in a protected context, displays error in the chat and logs full error information in case of failure.
 
 **Parameters**
 
@@ -19,6 +19,7 @@ Execute a function in a protected context.
 
 **Returns**
 
++ `success` _[boolean]_ Indicator of whether the function execution was successful.
 + `...` _[any]_ Return values of the function.
 
 
