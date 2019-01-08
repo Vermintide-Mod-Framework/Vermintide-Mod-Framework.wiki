@@ -1,10 +1,11 @@
 # Initial setup
 
-This section contains a guide to get your fet wet with Vermintide modding.
+This section contains a guide to get your feet wet with Vermintide modding.
 
 <!--========================================================================-->
 ## 1. Get the official modding tools
-Download the modding SDK for the game you wish to mod from Steam (Library > Tools).
+Download the modding SDK for the game you wish to mod from Steam (Library > Tools) and make yourself familiar with its contents.
+Both the documentation for Bitsquid, the game's engine, and instructions to Vermintide modding are bundled with the SDK.
 
 > **The Vermintide 1 SDK requires a key.** Ask for one in the [Official Discord](overview.md#resources).
 
@@ -40,7 +41,7 @@ Download the modding SDK for the game you wish to mod from Steam (Library > Tool
 <!--========================================================================-->
 ## 5. Subscribe to Vermintide Mod Framework
 
-1. Subscribe to VMF from the appropiate Steam Workshop page:
+1. Subscribe to VMF from the appropriate Steam Workshop page:
    + **Vermintide 1** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781) or [Steam](steam://url/CommunityFilePage/1289946781).
    + **Vermintide 2** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612) or [Steam](steam://url/CommunityFilePage/1369573612).
 2. Adjust the mod load order in the launcher so it is the first (topmost) mod.
