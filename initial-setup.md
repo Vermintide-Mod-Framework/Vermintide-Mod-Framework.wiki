@@ -60,7 +60,7 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 
 
 <!--========================================================================-->
-## 6. Developing Mods
+## 7. Developing Mods
 
 Some quality of life options exist to make developing mods easier.
 
