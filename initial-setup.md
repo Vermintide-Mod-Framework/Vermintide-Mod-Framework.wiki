@@ -57,3 +57,12 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 5. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
 6. If everything was installed correctly, your web browser will open and navigate to the Steam Workshop. You may need to sign-in to your Steam account to continue. If you can't find the page again, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
 7. Subscribe to your mod: https://steamcommunity.com/my/myworkshopfiles
+
+
+<!--========================================================================-->
+## 6. Developing Mods
+
+Some quality of life options exist to make developing mods easier.
+
+1. With the Vermintide Mod Builder you can automatically build your mods using `vmb.exe watch [mod_name]`. [More in the documentation](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/wiki)
+2. You are able to reload mods in-game, if Developer Mode is enabled, using `Ctrl + Shift + R`. See the readme in the SDK folder for more information.
