@@ -21,7 +21,6 @@ These are the valid locale codes:
 | Portuguese (Brazil)   | `br-pt`   |
 | Russian               | `ru`      |
 | Spanish               | `es`      |
-| Polish                | `pl`      |
 
 
 <!--========================================================================-->
