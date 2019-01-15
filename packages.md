@@ -1,49 +1,65 @@
 # Packages
 
-> This feature was implemented recently and is only available in the beta release.
-
-!> **VMF package manager is available only for Vermintide 2.** Vermintide 1 mods can't have more than 1 resource package. 
+!> **This documentation is for a VMF feature in development.** This feature can only be used from the VMF Beta and is considered unstable: it may change before it is released.
 
 VMF provides facilities for mods to load and unload additional resource packages dynamically.
 This is useful to keep memory consumption low by only keeping assets loaded while they are in use.
 
-A package is defined by a `.package` file in your mod's `resource_packages` directory (sub-directories are optional, but highly recommended).
-Every mod has the main package, that is required for the mod to be loaded and can have any number of additional packages to arbitrarily group assets.
+!> **VMF package manager is available only for Vermintide 2.** Mods made for Vermintide 1 can only define one resource package. 
 
-For documentation on how to define `.package` files read [the official Stingray docs](https://help.autodesk.com/view/Stingray/ENU/?guid=__stingray_help_managing_content_loading_unloading_defining_packages_html). You can also check out [official VMF mod example](https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples/tree/master/package_management_example) showing how to work with packages.
+A package is defined by a `.package` file in your mod's `resource_packages` directory (sub-directories are optional, but highly recommended).
+Every mod has a main package, that is required for the mod to be loaded and can have any number of additional packages to arbitrarily group assets.
+
+For documentation on how to define `.package` files read [the official Stingray docs](https://help.autodesk.com/view/Stingray/ENU/?guid=__stingray_help_managing_content_loading_unloading_defining_packages_html). 
+
 
 <!--========================================================================-->
 ## Functions
 
-
 <!--========================================================================-->
 ### `VMFMod:load_package`
-Load a package.
+Load a package into memory, making its contents available for use.
 
-> **Packages should be loaded asynchronously.** Loading a package synchronously will freeze the game until the data is fully loaded. Therefore it is recommended to always load packages asynchronously.
+By default, `load_package` operates in an asynchronous mode: loading will be performed in another thread.
+Loading a package synchronously will pause the main thread until the data is fully loaded into memory. Therefore it is recommended to always load packages asynchronously.
 
 **Parameters**
 
-+ `package_name` _[string]_ Name of the package.
-+ `callback` _[function?]_ Callback function to call when the package has been loaded.
-+ `sync` _[boolean?]_ If this is true, the package will be loaded synchronously. I.e. code execution will be paused at the moment of calling `load_package` until the package is fully loaded.
++ `package_path` _[string]_ Path to a `.package` file.
++ `callback` _[function?]_ Callback function executed when the package has been loaded.
+  + `package_name` _[string]_ The callback receives the name of the package as its only argument.
++ `sync` _[boolean?]_ When true, the package will be loaded synchronously.
+
 
 <!--========================================================================-->
 ### `VMFMod:unload_package`
-Unload a package.
+Unload a package from memory.
+
+Note that `unload_package` can be called for packages in the `"loading"` state.
 
 **Parameters**
 
-+ `package_name` _[string]_ Name of the package.
++ `package_path` _[string]_ Path to a `.package` file.
+
 
 <!--========================================================================-->
 ### `VMFMod:package_status`
-Returns current status of the package.
+Returns current status of a package.
 
 **Parameters**
 
-+ `package_name` _[string]_ Name of the package.
++ `package_path` _[string]_ Path to a `.package` file.
 
 **Returns**
 
-+ _[string?]_ `"loading"` if the package is currently being loaded, `"loaded"` if the package is fully loaded, or `nil` if the package was not attempted to be loaded.
+The current status of a package as a _[string?]_. Valid values:
+
++ `nil` The package is unloaded and is not being loaded.
++ `"loading"` The package is currently being loaded. The callback has not yet been executed.
++ `"loaded"` The package is loaded into memory and its contents can be safely used.
+
+
+<!--========================================================================-->
+## Examples
+
+See the following link for an example mod with multiple packages: https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples/tree/master/package_management_example
