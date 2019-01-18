@@ -25,7 +25,7 @@ It is recommended that you [localize](localization.md) the command description.
 
 + `command_name` _[string]_ Command name, without the leading `/`.
   Should contain only alphanumeric characters and underscores.
-+ `command_description` _[string]_ Short command description. Can include newlines (`'\n'`).
++ `command_description` _[string?]_ Short command description. Can include newlines (`'\n'`).
 + `command_function` _[function]_ Command handler.
   + `...` _[string]_ Command arguments.
 
@@ -112,7 +112,6 @@ function mod.update(dt)
         t = t - dt -- Decrement the timer
 
         if t < 0 then
-            if VT1 then
             Managers.chat:send_chat_message(1, phrase)
             _delayed_phrases[phrase] = nil
         else
