@@ -5,7 +5,7 @@
 VMF provides facilities for mods to load and unload additional resource packages dynamically.
 This is useful to keep memory consumption low by only keeping assets loaded while they are in use.
 
-!> **VMF package manager is available only for Vermintide 2.** Mods made for Vermintide 1 can only define one resource package. 
+!> **VMF package manager is available only for Vermintide 2.** Mods made for Vermintide 1 can define only one resource package. 
 
 A package is defined by a `.package` file in your mod's `resource_packages` directory (sub-directories are optional, but highly recommended).
 Every mod has a main package, that is required for the mod to be loaded and can have any number of additional packages to arbitrarily group assets.
