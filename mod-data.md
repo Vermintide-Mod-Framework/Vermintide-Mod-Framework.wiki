@@ -112,8 +112,10 @@ Universal function for retrieving any internal mod data.
   + `"is_enabled"`,
   + [`"is_mutator"`](#is_mutator),
   + [`"mutator_config"`](#mutator_config),
-  + [`"allow_rehooking"`](#allow_rehooking).
-
+  + [`"allow_rehooking"`](#allow_rehooking),
+  + `"mod_handle"`,
+  + `"workshop_id"`,
+  + `"workshop_name"`.
 
 **Returns**
 
