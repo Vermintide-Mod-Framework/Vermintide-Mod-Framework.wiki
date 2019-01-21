@@ -138,7 +138,7 @@ Allow the user to bind keys to actions.
   type            = "keybind",
   default_value   = { --[[...]] },
   keybind_global  = true,       -- optional
-  keybind_trigger = "pressed/released/held",
+  keybind_trigger = "pressed/held",
   keybind_type    = "function_call/view_toggle/mod_toggle",
   function_name   = "whatever", -- required, if (keybind_type == "function_call")
   view_name       = "whatever"  -- required, if (keybind_type == "view_toggle")
