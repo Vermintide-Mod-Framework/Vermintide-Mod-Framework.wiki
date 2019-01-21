@@ -39,7 +39,7 @@ Note that `unload_package` can be called for packages in the `"loading"` state.
 
 **Parameters**
 
-+ `package_path` _[string]_ Path to a `.package` file.
++ `package_name` _[string]_ Path to a `.package` file.
 
 
 <!--========================================================================-->
@@ -48,7 +48,7 @@ Returns current status of a package.
 
 **Parameters**
 
-+ `package_path` _[string]_ Path to a `.package` file.
++ `package_name` _[string]_ Path to a `.package` file.
 
 **Returns**
 
