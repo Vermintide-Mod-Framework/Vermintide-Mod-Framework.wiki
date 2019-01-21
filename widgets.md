@@ -123,17 +123,6 @@ Allow the user to bind keys to actions.
 
 ```lua
 {
-  -- ...
-  keybind_global = false,
-  keybind_trigger = "pressed",
-  keybind_type = "function_call"`
-  -- ...
-}
-```
-
-
-```lua
-{
   setting_id      = "setting_id",
   type            = "keybind",
   default_value   = { --[[...]] },
