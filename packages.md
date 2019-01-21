@@ -25,7 +25,7 @@ Loading a package synchronously will pause the main thread until the data is ful
 
 **Parameters**
 
-+ `package_path` _[string]_ Path to a `.package` file.
++ `package_name` _[string]_ Path to a `.package` file.
 + `callback` _[function?]_ Callback function executed when the package has been loaded.
   + `package_name` _[string]_ The callback receives the name of the package as its only argument.
 + `sync` _[boolean?]_ When true, the package will be loaded synchronously.
