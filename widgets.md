@@ -5,16 +5,36 @@ Vermintide Mod Framework provides a mod options menu as a centralized way of man
 Values are stored using the [Settings](settings.md) module and can be read/written using [`VMFMod:get`](settings.md#VMFModget) and [`VMFMod:set`](settings.md#VMFModset).
 Settings managed by a widget *must* have a valid value for the widget.
 
-Widgets are defined inside the `mod_data` table.
+Widgets are defined inside the `options` property of the `mod_data` table.
 + `widgets` - options widgets definition
 + `collapsed_widgets` - list of `setting_id`s of widgets that should be collapsed by default (used only when mod is initialized for the first time).
-
 
 All widgets (except `group`) have the `setting_id` and `default_value` fields.
 
 When the widgets are created, all widgets with an unset setting will be initialized to `default_value`.
 This happens _before_ the mod is loaded.
 
+<!--========================================================================-->
+## Starting Point
+
+Define `options` and `widgets`.
+
+```lua
+--[[ _data.lua ]]
+return {
+  name = "",
+      . . .
+  options = {
+    widgets = {
+
+      {
+        --[[ Widget Settings ]]
+      },
+
+    }
+  }
+}
+```
 
 <!--========================================================================-->
 ## Widget types
