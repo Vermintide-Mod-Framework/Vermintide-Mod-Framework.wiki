@@ -61,6 +61,7 @@ Some notable modders have graciously uploaded the source code of their mods:
     [Vermintide 1 & 2](https://github.com/Vermintide-Mod-Framework/UnShame-Mods)
 + Visulth [Vermintide 2](https://github.com/Visulth/VT2_Mods)
 + Pixaal [Vermintide 2](https://github.com/pixaal-vt/Vermintide-Mods)
++ SirAiedail [Vermintide 2](https://gitlab.com/users/lschwiderski/projects) (separate repos per mod)
 
 > IamLupo's repository contains a precursor version of VMF. Although it shares the same name, it is _very_ different from the current VMF.
 
