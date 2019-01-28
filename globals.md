@@ -11,14 +11,22 @@ These objects are added to the global environment.
 ### `new_mod`
 Creates and registers a new VMF-based mod.
 
+Mod resources can be specified as either a table, a function or a string.
++ _[table]_: used as-is for the given field.
++ _[function]_: executed. Return value used.
++ _[string]_: interpreted as a file path that is executed. Return value used.
+
 **Parameters**
 
-+ `mod_name` _[string]_ System mod name. Should be globally unique.
-+ `mod_resources` _[table]_ Mod resources locations, with their `.lua` extensions stripped.
-  + `mod_data` _[string?]_ Mod definition file path. See [Mod data](mod-data.md).
-  + `mod_localization` _[string?]_ Mod localization file path. See [Localization](localization.md).
-  + `mod_script` _[string]_ Mod entrypoint file path.
++ `mod_name` _[string]_ System mod name. Must be globally unique.
++ `mod_resources` _[table]_ Mod resources definitions.
+  + `mod_data` _[function|nil|string|table]_ See [Mod data](mod-data.md).
+  + `mod_localization` _[function|nil|string|table]_ See [Localization](localization.md).
+  + `mod_script` _[function|string]_ Main mod script.
 
+**Returns**
+
+The newly created mod object.
 
 <!--========================================================================-->
 ### `get_mod`
