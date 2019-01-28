@@ -170,8 +170,8 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
 + `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
 + `view_name` _[string]_ Custom view's name to be toggled (`keybind_type` is `"view_toggle"`).
 + `transition_data` _[table]_ Transition data used for view toggling (`keybind_type` is `"view_toggle"`).
-  + `open_view_transition_name` _[string?]_ View transition name which is used to open view. Only transitions registered for this view can be used.
-  + `close_view_transition_name` _[string?]_ View transition name which is used to close view.
+  + `open_view_transition_name` _[string?]_ Transition name which is used to open view. Only transitions registered for this view can be used.
+  + `close_view_transition_name` _[string?]_ Transition name which is used to close view.
   + `open_view_transition_params` _[any?]_ Parameter to be passed to open view transition and to 'on_enter' view method.
   + `open_view_transition_params` _[any?]_ Parameter to be passed to close view transition and to 'on_exit' view method.
   + `transition_fade` _[boolean?]_ If screen should be faded to black for a moment when opening view and when closing it.
