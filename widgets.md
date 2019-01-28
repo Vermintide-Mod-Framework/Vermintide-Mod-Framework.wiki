@@ -149,12 +149,13 @@ Allow the user to bind keys to actions.
   keybind_global  = true,       -- optional
   keybind_trigger = "pressed/held",
   keybind_type    = "function_call/view_toggle/mod_toggle",
-  function_name   = "whatever", -- required, if (keybind_type == "function_call")
-  view_name       = "whatever"  -- required, if (keybind_type == "view_toggle")
+  function_name   = "whatever",   -- required, if (keybind_type == "function_call")
+  view_name       = "whatever"    -- required, if (keybind_type == "view_toggle")
+  transition_data = { --[[...]] } -- required, if (keybind_type == "view_toggle")
 }
 ```
 
-Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybind is not specified. Specified keybind has to have at least `[1]` element. Elements `[2]`, `[3]` and `[4]` are optional. All 4 elements should have `string` type.
+Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybind is not specified. Specified keybind has to have at least `[1]` element. Elements `[2]`, `[3]` and `[4]` are optional. All 4 elements should have a `string` type.
 
 **Options**
 
@@ -168,6 +169,12 @@ Widget's setting must be a `table` with 0-4 elements. 0 elements means the keybi
   + `mod_toggle` Toggles mod's state (enables / disables it).
 + `function_name` _[string]_ Mod's function name to be called (`keybind_type` is `"function_call"`).
 + `view_name` _[string]_ Custom view's name to be toggled (`keybind_type` is `"view_toggle"`).
++ `transition_data` _[table]_ Transition data used for view toggling (`keybind_type` is `"view_toggle"`).
+  + `open_view_transition_name` _[string?]_ View transition name which is used to open view. Only transitions registered for this view can be used.
+  + `close_view_transition_name` _[string?]_ View transition name which is used to close view.
+  + `open_view_transition_params` _[any?]_ Parameter to be passed to open view transition and to 'on_enter' view method.
+  + `open_view_transition_params` _[any?]_ Parameter to be passed to close view transition and to 'on_exit' view method.
+  + `transition_fade` _[boolean?]_ If screen should be faded to black for a moment when opening view and when closing it.
 
 
 <!--========================================================================-->
