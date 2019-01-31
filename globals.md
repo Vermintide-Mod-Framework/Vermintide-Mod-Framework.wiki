@@ -20,9 +20,9 @@ Mod resources can be specified as either a table, a function or a string.
 
 + `mod_name` _[string]_ System mod name. Must be globally unique.
 + `mod_resources` _[table]_ Mod resources definitions.
-  + `mod_data` _[function|nil|string|table]_ See [Mod data](mod-data.md).
-  + `mod_localization` _[function|nil|string|table]_ See [Localization](localization.md).
-  + `mod_script` _[function|string]_ Main mod script.
+  + `mod_data` _[function | nil | string | table]_ See [Mod data](mod-data.md).
+  + `mod_localization` _[function | nil | string | table]_ See [Localization](localization.md).
+  + `mod_script` _[function | nil | string]_ Main mod script.
 
 **Returns**
 
