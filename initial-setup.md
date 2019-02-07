@@ -24,8 +24,7 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 
 1. Use [the link](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/releases) included in the setup folder of the last step to download VMB.
 2. Extract the contents of this zipped folder to the `vermintide-mod-builder` directory of the setup folder. `vmb.exe` should exist at the root of this directory, alongside `VMB Help and Source Code`.
-3. Double-click `vmb.exe`. It'll silently discover your mod tools and workshop folders, then create a configuration file named `.vmbrc`.
-4. Note the `mods` folder inside the VMB directory. This is where your mods will be created, so you may wish to create a shortcut for easy access.
+3. Note the `mods` folder inside the VMB directory. This is where your mods will be created, so you may wish to create a shortcut for easy access.
 
 
 <!--========================================================================-->
@@ -51,13 +50,16 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 ## 6. Build Your First Mod
 
 1. In your mod setup folder, open the `vermintide-mod-builder` folder.
-2. Double-click the `_Create Mod` file.
-3. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two bundle files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
-4. Enter the game number for which you're making this mod (either `1` or `2`).
-5. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
-6. If everything was installed correctly, your web browser will open and navigate to the Steam Workshop. You may need to sign-in to your Steam account to continue. If you can't find the page again, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
-7. Subscribe to your mod: https://steamcommunity.com/my/myworkshopfiles
+2. Make sure the Steam Application is open.
+3. Double-click the `_Create Mod` file.
+4. Enter the name of your new mod. Let's use your Steam name plus 'TestMod' (e.g. 'GabenTestMod') for now. If two bundle files are located at the exact same place with the exact same names, the last loaded file will replace the first. Keep this in mind, and make your mod name unique.
+5. Enter the game number for which you're making this mod (either `1` or `2`).
+6. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
+7. If everything was installed correctly, your steam client will open to you're mod's page.
+8. Subscribe to your mod.
+9. When using the `_Create Mod` file, vmb will silently discover your mod tools and workshop folders, then create a configuration file named `.vmbrc`. Check to make sure there is a `.vmbrc` file in your mod setup folder.
 
+PS: If you can't find your mod page again or accidently exited it, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
 
 <!--========================================================================-->
 ## 7. Developing Mods
