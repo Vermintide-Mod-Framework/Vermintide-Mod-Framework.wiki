@@ -32,13 +32,8 @@ Due to limitations in the game's engine, synchronous loading only works for smal
 
 + `package_path` _[string]_ Path to a `.package` file.
 + `callback` _[function?]_ Callback function executed when the package has been loaded.
+  + `package_path` _[string]_ Path of the `.package` file that finished loading.
 + `sync` _[boolean?]_ When true, the package will be loaded synchronously.
-
-**Callback**
-
-The callback receives the following parameters when executed:
-
-+ `package_path` _[string]_ `package_path` of the package that finished loading.
 
 
 <!--========================================================================-->
@@ -62,7 +57,7 @@ Returns the current status of a package.
 
 **Returns**
 
-The current status of a package as a _[string?]_. Pssible values:
+The current status of a package as a _[string?]_. Valid values:
 
 + `nil` The package is unloaded and is not being loaded.
 + `"loading"` The package is currently being loaded. The callback has not yet been executed.
@@ -70,6 +65,6 @@ The current status of a package as a _[string?]_. Pssible values:
 
 
 <!--========================================================================-->
-## Examples
+## Example
 
 See the following link for an example mod with multiple packages: https://github.com/Vermintide-Mod-Framework/VMF-Mods-Examples/tree/master/package_management_example
