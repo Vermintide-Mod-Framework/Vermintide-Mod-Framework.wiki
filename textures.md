@@ -4,10 +4,10 @@ VMF provides support for injecting custom textures into Vermintide's UI.
 
 
 <!--========================================================================-->
-## Atlas and none-atlas textures
+## Atlas and non-atlas textures
 Textures can be stored standalone, or packed together inside a single bigger image (the atlas). Packing multiple textures together can be more efficient than loading/unloading smaller textures. To be able to draw a texture inside an atlas, the game needs to know its internal coordinates. This information is stored inside an atlas settings table.
 
-**EXAMPLE**: Here's an extract of the `gui_icons_atlas`, used throught the interface:
+**EXAMPLE**: Here's an extract of the `gui_icons_atlas`, used throughout the interface:
 
 ```lua
 -- FILE: scripts/ui/atlas_settings/gui_icons_atlas.lua
@@ -23,7 +23,7 @@ return {
 Where the fields are:
 
 + `size` _[table]_ Size of the sub-texture, in pixels.
-+ `uv00` _[table]_ Top-left corner, as a percentages of the total width and height respectively.
++ `uv00` _[table]_ Top-left corner, as a percentage of the total width and height respectively.
 + `uv11` _[table]_ Bottom-right corner, as percentages of the total width and height respectively.
 
 
