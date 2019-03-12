@@ -36,5 +36,5 @@ Only the host can use this method, and they can only whisper to other players.
 
 **Parameters**
 
-+ `peer_id` _[string]_ Opaque peer id. Cannot the host's id.
++ `peer_id` _[string]_ Opaque peer id. Cannot be the host's id.
 + `message` _[string]_ Chat message.
