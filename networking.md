@@ -19,7 +19,7 @@ Register a new remote procedure call.
 + `rpc_name` _[string]_ Name of the RPC.
 + `rpc_function` _[function]_ RPC handler.
   + `sender` _[peer_id]_ RPC sender is always the first argument in `rpc_function`
-  + `...` _[any]_ Other data to recieved.
+  + `...` _[any]_ Other data recieved.
 
 <!--========================================================================-->
 ### `VMFMod:network_send`
