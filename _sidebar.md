@@ -22,6 +22,10 @@
   + [Settings](settings)
   + [Widgets](widgets)
 
++ **Other**
+  + [End-Users guide](user-guide)
+  + [Custom GUI textures](textures)
+
 + **External documentation**
 
   + [Vermintide Mod Builder](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/wiki)
