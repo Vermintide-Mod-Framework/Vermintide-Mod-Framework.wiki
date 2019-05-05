@@ -120,7 +120,7 @@ Callback executed when the game finishes loading all mods.
 local mod = get_mod("my_mod")
 
 mod.on_game_state_changed = function(status, state_name)
-    if status == "enter" and state_name == "StateInGame" then
+    if status == "enter" and state_name == "StateIngame" then
         mod:chat_broadcast("Attention everyone, we are now entering the Rat Zone.")
     end
 end
