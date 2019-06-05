@@ -3,6 +3,7 @@
   + [Introduction](README)
   + [Overview](overview)
   + [Initial setup](initial-setup)
+  + [End-user guide](user-guide)
 
 + **Reference manual**
 
@@ -20,11 +21,8 @@
   + [Packages](packages)
   + [Safe calls](safe-calls)
   + [Settings](settings)
+  + [Textures](textures)
   + [Widgets](widgets)
-
-+ **Other**
-  + [End-Users guide](user-guide)
-  + [Custom GUI textures](textures)
 
 + **External documentation**
 
