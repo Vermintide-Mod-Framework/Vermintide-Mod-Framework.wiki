@@ -22,9 +22,7 @@ Load a package into memory, making its contents available for use.
 
 By default, `load_package` operates asynchronously. The function returns immediately without waiting for the operation to finish and instead makes sure the provided callback is called once the package has been fully loaded.
 
-While not recommended, in cases where execution cannot continue without the required resources, a package may be loaded synchronously by providing `true` for the third parameter. However, this will block the main thread, freezing the game until the package is fully loaded. 
-
-Due to limitations in the game's engine, synchronous loading only works for small packages. The engine runs an internal timer that monitors the main update loop. If a package takes too long to load it will cause the update loop to stall for longer than 15 seconds, the game will shut down immediately.
+While not recommended, in cases where execution cannot continue without the required resources, a package may be loaded synchronously by providing `true` for the third parameter. This will block the main thread, freezing the game until the package is fully loaded. Note that this may trigger the watchdog timer (set at 15 seconds) and cause the game to shut down.
 
 > Even a small package only containing a single image file is enough to stall the game long enough in certain situations, e.g. during loading screens, where the engine is already busy loading other packages, for it to shut down.
 
