@@ -50,7 +50,7 @@ local mod_data = {
     atlases = {
       {
         "scripts/mods/my_mod/atlas_settings/my_atlas",
-        "materials/mods/my_mod/my_atlas",
+        "materials/mods/my_mod/my_texture",
       },
     },
   },
