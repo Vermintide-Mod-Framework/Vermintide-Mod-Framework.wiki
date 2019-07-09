@@ -49,8 +49,8 @@ local mod_data = {
   custom_gui_textures = {
     atlases = {
       {
+        "scripts/mods/my_mod/atlas_settings/my_atlas",
         "materials/mods/my_mod/my_atlas",
-        "my_atlas",
       },
     },
   },
