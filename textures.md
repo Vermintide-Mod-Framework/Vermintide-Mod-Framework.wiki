@@ -129,14 +129,12 @@ Normally you want to include a texture inside `atlases` or here, but not in both
 ### `ui_renderer_injections`
 + Type: _[table]_ A list of texture injections.
   + `injection_settings` _[table]_ Texture injection settings. Keys are numbers.
-    + `[1]` _[string]_ (`ui_renderer_creator`) A file in which a `UIRenderer` is created.
+    + `[1]` _[string]_ (ui_renderer_creator) A file in which a `UIRenderer` is created.
     + `[...]` _[string]_ (new_injected_material) Material names to be injected.
 
-A list of texture injections to be performed by VMF. To be able to use a custom texture in an existing Gui, 
+A list of texture injections to be performed by VMF. To be able to use a custom texture in a Gui, the material in which it resides must be included when the Gui is created. VMF provides the renderer injection as a facility to add materials to Guis created inside `UIRenderer` in the game's code. To identify a UI renderer, the `ui_renderer_creator` property specifies the basename (without the extension) of the file creating the renderer. For example, to inject into the renderer IngameUI that's defined in the `"scripts/ui/views/ingame_ui.lua"` file, you'd specify `"ingame_ui"`.
 
- Base name without extension of the file in which a `UIRenderer` is created. Example: `"scripts/ui/views/ingame_ui.lua" -> "ingame_ui"`.
-
-You can find out when UI renderers are created by enabling the `Log UI Renderers Creation Info` option in VMF's settings. Here's an example output taken from the log when this option is enabled:
+You can find out when UI renderers are created from where by enabling the `Log UI Renderers Creation Info` option in VMF's settings. Here's an example output taken from the log when this option is enabled:
 
 ```log
 UI_RENDERER CREATED BY:
