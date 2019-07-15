@@ -1,13 +1,75 @@
 # Custom GUI textures
 
-VMF provides support for injecting custom textures into Vermintide's UI. Registering textures using these methods is required to be able to use them within the existing UI widgets.
+VMF provides support for injecting custom textures into Vermintide's UI system.
 
 
 <!--========================================================================-->
-## Atlas textures
-A texture is called an "atlas" when multiple small images, such as icons, are bundled together into a single larger image. This saves the overhead of storing and loading each image file individually and is therefore the preferred method for icons or other small textures.
+## Importing textures
+To include a texture in your mod package, you must include at least three files:
 
-In order for the game to know about the different textures stored within a single atlas image, a special Lua file containing the atlas definitions has to be created as well. Such an atlas definition looks like this:
++ A material (set) definition. Defines the shader and various maps it uses.
++ A texture definition. Defines the format of the compiled texture.
++ The texture you want to import. Must be in a valid format like PNG, DDS or TGA.
+
+Additionally, you must instruct the compiler to include them by adding the materials into a resource package.
+
+#### Material
+```sjson
+// FILE: ./materials/my_mod/my_texture.material
+my_texture = {
+    material_contexts = {
+        surface_material = ""
+    }
+
+    shader = "gui:DIFFUSE_MAP"
+
+    textures = {
+        diffuse_map = "textures/my_mod/my_texture"
+    }
+}
+```
+
+#### Texture
+```sjson
+// FILE: ./textures/my_mod/my_texture.texture
+common = {
+    input = {
+        filename = "textures/my_mod/my_texture"
+    }
+    output = {
+        format = "DXT5"
+        apply_processing = true
+        enable_cut_alpha_threshold = true
+        cut_alpha_threshold = 0.5
+        mipmap_filter = "kaiser"
+        mipmap_filter_wrap_mode = "mirror"
+        mipmap_keep_original = false
+        mipmap_num_largest_steps_to_discard = 0
+        mipmap_num_smallest_steps_to_discard = 0
+        srgb = true
+        streamable = true
+    }
+}
+```
+
+#### Resource package
+For the mod compiler to include your materials, you must include them in a resource package. Eg,
+
+```sjson
+// FILE: ./resource_packages/my_mod/my_mod.package
+
+// ...
+material = [
+    "materials/my_mod/*"
+]
+// ...
+```
+
+
+<!--========================================================================-->
+## Texture atlases
+When adding multiple textures, you have two options on how to store them.
+Textures can be stored standalone, or packed together inside a single bigger image (called the atlas). Packing multiple textures together can be more efficient than loading/unloading smaller textures. To be able to draw a texture inside an atlas, the game needs to know its internal coordinates. This information is stored inside an atlas settings table, which looks like this:
 
 ```lua
 return {
@@ -29,155 +91,107 @@ return {
 }
 ```
 
-Each entry in the table corresponds to a single image in the atlas texture.
-The key (e.g. `icon_01`) is the identifier used to choose that particular texture in an UI widget. It is important that this name is unique across all textures defined by the game or other mods.
-The settings table defines the actual texture:
+The keys are a globally unique (among ALL textures) identifier of the sub-texture, and the values are tables which have the following schema:
 
 + `size` _[table]_ Size of the texture, in pixels.
-+ `uv00` _[table]_ Top left UV coordinate within the atlas image, as a percentage of the total width and height respectively.
-+ `uv11` _[table]_ Bottom right UV coordinate within the atlas image, as percentages of the total width and height respectively.
++ `uv00` _[table]_ Top-left UV coordinate within the atlas image, as percentages of the total width and height respectively.
++ `uv11` _[table]_ Bottom-right UV coordinate within the atlas image, as percentages of the total width and height respectively.
 
-> It is important to note that the definition file has to `return` the table, as opposed to atlases of the base game, which write their settings into global tables.
-
-Atlas textures are registered with VMF within the [`mod_data`](mod-data.md) table like this:
-
-```lua
--- scripts/mods/my_mod/my_mod_data.lua
-local mod_data = {
-  name = "My Cool Mod",
-  -- ...
-  custom_gui_textures = {
-    atlases = {
-      {
-        "scripts/mods/my_mod/atlas_settings/my_atlas",
-        "my_texture",
-      },
-    },
-  },
-}
-```
-
-The field `custom_gui_textures` is a table that holds all settings related to custom GUI textures. Its `atlases` field expects a list of tables, each defining an atlas material:
-
-+ Type: _[table]_ Atlas material definitions. Fields have to be specified in list (or array) syntax.
-    + `[1] = material_settings_file` _[string]_ Path to a Lua file that `return`s an atlas definition (without the file extension).
-    + `[2] = material_name` _[string?]_ Name of the regular material.
-    + `[3] = masked_material_name` _[string?]_ Name of the masked material.
-    + `[4] = point_sample_material_name` _[string?]_ Name of the point-sample material.
-    + `[5] = masked_point_sample_material_name` _[string?]_ Name of the masked point-sample material.
-    + `[6] = saturated_material_name` _[string?]_ Name of the saturated material.
-
-All material names are optional. To only specify a later material without defining the previous ones, you must pad with `nil`s. In most cases you will want to use the regular material, as shown in the example above.
 
 <!--========================================================================-->
-### Regular textures
-Full-sized textures, such as background images, do not need any Lua definitions. They can be registered as is in `mod_data.custom_gui_textures.textures` like this:
+## Properties
 
-```lua
--- scripts/mods/my_mod/my_mod_data.lua
-local mod_data = {
-  name = "My Cool Mod",
-  -- ...
-  custom_gui_textures = {
-    textures = {
-      "materials/mods/my_mod/my_bg_texture",
-    },
-  },
-}
-```
+<!--========================================================================-->
+### `atlases`
++ Type: _[table]_ A list of atlas material definitions.
+  + `atlas_settings` [table] An atlas material definition. Keys are numbers.
+    + `[1]` _[string]_ (material_settings_file) Path to a Lua file that `return`s an atlas definition (without the file extension).
+    + `[2]` _[string?]_ (`material_name`) Name of the regular material.
+    + `[3]` _[string?]_ (`masked_material_name`) Name of the masked material.
+    + `[4]` _[string?]_ (`point_sample_material_name`) Name of the point-sample material.
+    + `[5]` _[string?]_ (`masked_point_sample_material_name`) Name of the masked point-sample material.
+    + `[6]` _[string?]_ (`saturated_material_name`) Name of the saturated material.
 
-In this case the table simply receives a list of strings, each pointing to a single material file:
+A list of atlas material settings definitions. Atlas textures must be registered here so the game knows how to draw textures contained in it. All material names are optional. To only specify a later material without defining the previous ones, you must pad the table with `nil`s.
 
+> **The `material_settings_file` must return a settings table**. This is in contrast with Vermintide's atlases, which are defined as globals.
+
+
+<!--========================================================================-->
+### `textures`
 + Type: _[table]_ A list of non-atlas textures.
   + `texture_name` _[string]_ Path to a material file, excluding the file extension.
 
-The material's name (as defined in the `.material` file) is used as key to reference this texture in UI widgets. As with the atlases, these names have to be unique across both the base game and all mods.
+A list of non-atlas textures. The textures must be the only texture contained in a material.
 
-> It is not necessary to register atlas textures in this table.
+Normally you want to include a texture inside `atlases` or here, but not in both.
+
 
 <!--========================================================================-->
-### Renderer injections
-Even after registering a texture with VMF using one of the above methods, they are still not known to the game's UI. For this, they have to be injected into the renderer class that handles the part of the UI that your texture is to be used in (e.g. the HUD or the  chat window). In the `ui_renderer_injections` table, you define which materials to inject into a renderer:
+### `ui_renderer_injections`
++ Type: _[table]_ A list of texture injections.
+  + `injection_settings` _[table]_ Texture injection settings. Keys are numbers.
+    + `[1]` _[string]_ (`ui_renderer_creator`) A file in which a `UIRenderer` is created.
+    + `[...] = new_injected_material` _[string]_ Material names to be injected.
 
-```lua
-return {
-    name = "My Cool Mod",
-    -- ...
-    custom_gui_textures = {
-        ui_renderer_injections = {
-            {
-                "ingame_ui",
-                "materials/mods/my_mod/my_bg_texture",
-                "materials/mods/my_mod/my_atlas"
-            },
-        },
-    },
-}
-```
+A list of texture injections to be performed by VMF. To be able to use a custom texture in an existing Gui, 
 
-The syntax of this setting is similar to the `atlases` table: It expects a list of tables, and each table defines the renderer to inject into and an arbitrary amount of materials to inject.
+ Base name without extension of the file in which a `UIRenderer` is created. Example: `"scripts/ui/views/ingame_ui.lua" -> "ingame_ui"`.
 
-+ Type: _[table]_ Texture injection settings.
-  + `[1] = ui_renderer_creator` _[string]_  Base name without extension of the file in which a `UIRenderer` is created. Example: `"scripts/ui/views/ingame_ui.lua" -> "ingame_ui"`.
-  + `[...] = new_injected_material` _[string]_ Materials to inject.
-
-Injections can be debugged by turning on the `Log UI Renderers Creation Info` option within VMF's settings. This will make VMF log information like this every time a UI renderer is created:
+You can find out when UI renderers are created by enabling the `Log UI Renderers Creation Info` option in VMF's settings. Here's an example output taken from the log when this option is enabled:
 
 ```log
-[MOD][VMF][INFO] UI_RENDERER CREATED BY:
-[MOD][VMF][INFO]    chat_manager
-[MOD][VMF][INFO] UI_RENDERER MATERIALS:
-[MOD][VMF][INFO]    [1]: material:
-[MOD][VMF][INFO]    [2]: materials/ui/ui_1080p_chat:
-[MOD][VMF][INFO]    [3]: material:
-[MOD][VMF][INFO]    [4]: materials/fonts/gw_fonts:
-[MOD][VMF][INFO]    [5]: material:
-[MOD][VMF][INFO]    [6]: materials/twitch_chat/twitch_emotes:
-[MOD][VMF][INFO]    [7]: material:
-[MOD][VMF][INFO]    [8]: materials/twitch_chat/extra_emotes:
+UI_RENDERER CREATED BY:
+  chat_manager
+UI_RENDERER MATERIALS:
+  [1]: material:
+  [2]: materials/ui/ui_1080p_chat:
+  [3]: material:
+  [4]: materials/fonts/gw_fonts:
+  [5]: material:
+  [6]: materials/twitch_chat/twitch_emotes:
+  [7]: material:
+  [8]: materials/twitch_chat/extra_emotes:
 ```
 
 <!--========================================================================-->
-## Full Example
-Here is a full example of the `mod_data.custom_gui_textures` field:
+## Example
 
 ```lua
--- scripts/mods/my_mod/my_mod_data.lua
+-- FILE: ./scripts/mods/my_mod/my_mod_data.lua
 return {
-    name = "My Cool Mod",
-    -- ...
+    --[[ other mod data ]]
     custom_gui_textures = {
         atlases = {
             -- Typical atlas material.
             {
                 "scripts/mods/my_mod/atlas_settings/emoji_set_atlas",
-                "materials/mods/my_mod/emoji_set",
+                "materials/my_mod/emoji_set",
             },
             -- Atlas with regular + point sample material.
             {
                 "scripts/mods/my_mod/atlas_settings/custom_career_icons_atlas",
-                "materials/mods/my_mod/custom_career_icons",
+                "materials/my_mod/custom_career_icons",
                 nil,
-                "materials/mods/my_mod/custom_career_icons_masked",
+                "materials/my_mod/custom_career_icons_point_sample",
             },
         },
 
-        -- Other textures
+        -- Standalone textures (NOT in an atlas)
         textures = {
             "custom_background",
         },
 
+        -- Injections
         ui_renderer_injections = {
             {
                 "ingame_ui",
-                "materials/mods/my_mod/custom_background",
-                "materials/mods/my_mod/custom_career_icons",
-                "materials/mods/my_mod/custom_career_icons_masked",
+                "materials/my_mod/custom_career_icons_atlas",
+                "materials/my_mod/custom_background",
             },
             {
                 "chat_manager",
-                "materials/mods/my_mod/emoji_set_01",
-                "materials/mods/my_mod/emoji_set_02",
+                "materials/my_mod/emoji_set_atlas",
             },
         },
     },
