@@ -53,8 +53,6 @@ common = {
 ```
 
 #### Resource package
-For the mod compiler to include your materials, you must include them in a resource package. Eg,
-
 ```sjson
 // FILE: ./resource_packages/my_mod/my_mod.package
 
@@ -104,13 +102,13 @@ The keys are a globally unique (among ALL textures) identifier of the sub-textur
 <!--========================================================================-->
 ### `atlases`
 + Type: _[table]_ A list of atlas material definitions.
-  + `atlas_settings` [table] An atlas material definition. Keys are numbers.
+  + `atlas_settings` _[table]_ An atlas material definition. Keys are numbers.
     + `[1]` _[string]_ (material_settings_file) Path to a Lua file that `return`s an atlas definition (without the file extension).
-    + `[2]` _[string?]_ (`material_name`) Name of the regular material.
-    + `[3]` _[string?]_ (`masked_material_name`) Name of the masked material.
-    + `[4]` _[string?]_ (`point_sample_material_name`) Name of the point-sample material.
-    + `[5]` _[string?]_ (`masked_point_sample_material_name`) Name of the masked point-sample material.
-    + `[6]` _[string?]_ (`saturated_material_name`) Name of the saturated material.
+    + `[2]` _[string?]_ (material_name) Name of the regular material.
+    + `[3]` _[string?]_ (masked_material_name) Name of the masked material.
+    + `[4]` _[string?]_ (point_sample_material_name) Name of the point-sample material.
+    + `[5]` _[string?]_ (masked_point_sample_material_name) Name of the masked point-sample material.
+    + `[6]` _[string?]_ (saturated_material_name) Name of the saturated material.
 
 A list of atlas material settings definitions. Atlas textures must be registered here so the game knows how to draw textures contained in it. All material names are optional. To only specify a later material without defining the previous ones, you must pad the table with `nil`s.
 
@@ -132,7 +130,7 @@ Normally you want to include a texture inside `atlases` or here, but not in both
 + Type: _[table]_ A list of texture injections.
   + `injection_settings` _[table]_ Texture injection settings. Keys are numbers.
     + `[1]` _[string]_ (`ui_renderer_creator`) A file in which a `UIRenderer` is created.
-    + `[...] = new_injected_material` _[string]_ Material names to be injected.
+    + `[...]` _[string]_ (new_injected_material) Material names to be injected.
 
 A list of texture injections to be performed by VMF. To be able to use a custom texture in an existing Gui, 
 
@@ -156,7 +154,6 @@ UI_RENDERER MATERIALS:
 
 <!--========================================================================-->
 ## Example
-
 ```lua
 -- FILE: ./scripts/mods/my_mod/my_mod_data.lua
 return {
