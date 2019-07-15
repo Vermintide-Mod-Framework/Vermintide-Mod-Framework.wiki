@@ -163,14 +163,14 @@ return {
             -- Typical atlas material.
             {
                 "scripts/mods/my_mod/atlas_settings/emoji_set_atlas",
-                "materials/my_mod/emoji_set",
+                "emoji_set",
             },
             -- Atlas with regular + point sample material.
             {
                 "scripts/mods/my_mod/atlas_settings/custom_career_icons_atlas",
-                "materials/my_mod/custom_career_icons",
+                "custom_career_icons",
                 nil,
-                "materials/my_mod/custom_career_icons_point_sample",
+                "custom_career_icons_point_sample",
             },
         },
 
@@ -183,12 +183,12 @@ return {
         ui_renderer_injections = {
             {
                 "ingame_ui",
-                "materials/my_mod/custom_career_icons_atlas",
-                "materials/my_mod/custom_background",
+                "materials/mods/my_mod/custom_career_icons_atlas",
+                "materials/mods/my_mod/custom_background",
             },
             {
                 "chat_manager",
-                "materials/my_mod/emoji_set_atlas",
+                "materials/mods/my_mod/emoji_set_atlas",
             },
         },
     },
