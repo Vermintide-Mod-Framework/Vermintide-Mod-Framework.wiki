@@ -13,25 +13,6 @@ To install mods, head over to the corresponding game's workshop page, navigate t
 Once it's installed, open the game and go to the launcher. Make sure the mod is enabled and that it's below any other mod it depends on. Launch the game and enjoy!
 
 
-#### How to enable the Warhammer: End Times - Vermintide Workshop
-
-> This Subject only applies to Vermintide 1.
-
-The Vermintide 1 workshop is still in an open-beta phase. It's unlikely to change, but it requires some steps to enable it.
-
-!> **Before changing any file, make sure you make a backup!** If something stops working, a backup allows you to restore
-
-1. Join the public **VT-mod alpha** Steam group: https://steamcommunity.com/groups/vtmod
-2. The VT1 workshop should now be visible to you. Subscribe to some mods: https://steamcommunity.com/app/235540/workshop/
-3. Open the launcher configuration file located at `%AppData%/Fatshark\Warhammer End Times Vermintide/launcher.config`. To do so, open the Run Program dialog (<kbd>Windows</kbd> + <kbd>R</kbd>) and paste that location. You can also paste it into the address bar of any Windows File Explorer.
-4. Inside that file, change the following line (add it if it isn't there):
-   ```
-   ModsEnabled = true
-   ```
-5. [TEMPORARY] If you either old-VMF or QoL installed, the workshop version of VMF will refuse to launch. To disable QoL,  head over to where the `vermintide.exe` executable is located (default install location: `C:\Program Files (x86)\Steam\steamapps\common\Warhammer End Times Vermintide\binaries`) and locate a file named `mod`. Change its name to whatever else, eg. `mod.disabled`.
-5. Open the game (with the launcher). The mods tab should be enabled. Open it and make sure they are enabled and the order is correct.
-
-
 #### Why can't I use this mod in the official realm? What is the _Sanctioned Status_?
 
 > This subject only applies to Vermintide 2.
@@ -54,7 +35,7 @@ The launcher can crash when trying to enable or disable a mod that has been remo
 Game logs are stored inside the Windows AppData folder: `%AppData%\Fatshark\Vermintide 2\console_logs`. For example, if your Windows username is `john` they would be located at:
 
 ```
-C:\Users\mbc\AppData\Roaming\Fatshark\Vermintide 2\console_logs
+C:\Users\your_user\AppData\Roaming\Fatshark\Vermintide 2\console_logs
 ```
 
 Note that the `AppData` folder is a _hidden_ file by default, and is not shown.
@@ -79,9 +60,27 @@ The third component (`FailLevelCommand`) is the internal name of a mod which may
 [Lua] Init VMF mod 'FailLevelCommand' [workshop_name: 'Fail/Win/Restart Level Command', workshop_id: 1392894077]
 ```
 
-If there are no matches, then either the problem is more deeply rooted or another thing confused the game. Better post a log in that case in the Vermintide Modders Discord.
+If there are no matches, then either the problem is more deeply rooted or another thing confused the game. Better post a log in that case in the [Vermintide Modders Discord](/#/overview?id=resources).
+
+
+#### How to enable the Warhammer: End Times - Vermintide Workshop
+
+> This Subject only applies to Vermintide 1.
+
+The Vermintide 1 workshop is still in an open-beta phase. It's unlikely to change, but it requires some steps to enable it.
+
+!> **Before changing any file, make sure you make a backup!** If something stops working, a backup allows you to restore
+
+1. Join the public **VT-mod alpha** Steam group: https://steamcommunity.com/groups/vtmod
+2. The VT1 workshop should now be visible to you. Subscribe to some mods: https://steamcommunity.com/app/235540/workshop/
+3. Open the launcher configuration file located at `%AppData%/Fatshark\Warhammer End Times Vermintide/launcher.config`. To do so, open the Run Program dialog (<kbd>Windows</kbd> + <kbd>R</kbd>) and paste that location. You can also paste it into the address bar of any Windows File Explorer.
+4. Inside that file, change the following line (add it if it isn't there):
+   ```
+   ModsEnabled = true
+   ```
+5. [TEMPORARY] If you either old-VMF or QoL installed, the workshop version of VMF will refuse to launch. To disable QoL,  head over to where the `vermintide.exe` executable is located (default install location: `C:\Program Files (x86)\Steam\steamapps\common\Warhammer End Times Vermintide\binaries`) and locate a file named `mod`. Change its name to whatever else, eg. `mod.disabled`.
+5. Open the game (with the launcher). The mods tab should be enabled. Open it and make sure they are enabled and the order is correct.
 
 
 #### Help! My question isn't answered here! What do?
 Join the Vermintide Modders Discord (https://discord.gg/GAQMw4W) and post your question in the `#using-mods` channel.
-
