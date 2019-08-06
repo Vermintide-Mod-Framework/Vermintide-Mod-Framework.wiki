@@ -13,7 +13,7 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 <!--========================================================================-->
 ## 2. Download the pre-made setup folder
 
-1. Create a folder to store your Vermintide modding resources.
+1. Create a new folder to store your Vermintide modding resources somewhere on your system, e.g. in your `Documents`.
 2. Download the **[latest version](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Setup/archive/master.zip)** of the Vermintide Mod Setup project.
 3. Unzip the contents into the folder from Step 1.
 4. If you don't already have **[Git](https://git-scm.com/downloads)** installed on your computer, download and install with default settings. A link is provided in the mod setup folder.
