@@ -74,7 +74,25 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
   + `func` _[function]_ Next function.
   + `...` _[any]_ Function arguments.
 
+### Things you can do with `func`
+To run the next (or original) function `func` you can do this by just returning it.
+```lua
+mod:hook(obj, "method", function(func, self, t, dt, ...)
+  return func(self, self, t, dt, ...)
+end)
+```
 
+You can also get results from the next (or original) function `func` aswell
+```lua
+mod:hook(obj, "method", function(func, self, t, dt, ...)
+  local result = func(self, self, t, dt, ...)
+  if result then
+    mod:echo("Yay!")
+  else
+    mod:echo("Nay!")
+  end
+end)
+```
 <!--========================================================================-->
 ### `VMFMod:hook_origin`
 Replace a function with a custom handler.
