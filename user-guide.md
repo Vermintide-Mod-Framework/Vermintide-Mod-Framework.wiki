@@ -32,23 +32,27 @@ The launcher can crash when trying to enable or disable a mod that has been remo
 
 
 #### Where can I find the game logs?
-Game logs are stored inside the Windows AppData folder: `%AppData%\Fatshark\Vermintide 2\console_logs`. For example, if your Windows username is `john` they would be located at:
+Game logs are stored inside Window's AppData folder: `%AppData%\Fatshark\Vermintide 2\console_logs`. For example, if your Windows username is `john` they would be located at:
 
 ```
-C:\Users\your_user\AppData\Roaming\Fatshark\Vermintide 2\console_logs
+C:\Users\john\AppData\Roaming\Fatshark\Vermintide 2\console_logs
 ```
 
-Note that the `AppData` folder is a _hidden_ file by default, and is not shown.
+Note that the `AppData` folder is a _hidden_ file by default, so it might not show up if you try to navigate there manually.
 
-You can quickly access this location by entering it by clicking on the Windows Explorer address bar or pressing <kbd>Windows</kbd> + <kbd>R</kbd> and entering this path: `%AppData%\Fatshark\Vermintide 2\console_logs`.
+You can quickly access this location via the `Run` dialog:
+1. Press <kbd>Windows</kbd> + <kbd>R</kbd>.
+2. Copy & paste`%AppData%\Fatshark\Vermintide 2\console_logs` into the dialog.
+3. Press `OK`.
+4. The file explorer will open at the correct location.
 
+To determine the correct log file, check the `Date modified `shown in the file explorer. You should find one that closely matches with the time of the crash.
 
 #### I think a mod is crashing me! How do I find out which one is to blame?
 
-1. Press Windows Key + R to open up the Run Program dialog.
-2. Copy and paste this `%AppData%\Fatshark\Vermintide 2\console_logs` to open the logs directory.
+1. Find the log files, as explained [above](https://vmf-docs.verminti.de/#/user-guide?id=where-can-i-find-the-game-logs).
 3. Order by _Date modified_ and open the latest (most recent) one with a text editor (Notepad will do).
-4. Search for `scripts/mods/`. You should get a match on something similar to this:
+4. Search for `scripts/mods/`. You should get a match on something similar to this near the end of the file:
 
 ```
 scripts/mods/FailLevelCommand/FailLevelCommand.lua:16
@@ -60,7 +64,7 @@ The third component (`FailLevelCommand`) is the internal name of a mod which may
 [Lua] Init VMF mod 'FailLevelCommand' [workshop_name: 'Fail/Win/Restart Level Command', workshop_id: 1392894077]
 ```
 
-If there are no matches, then either the problem is more deeply rooted or another thing confused the game. Better post a log in that case in the [Vermintide Modders Discord](/#/overview?id=resources).
+If there are no matches, then either the problem is more deeply rooted or another thing confused the game. In that case, report your issue in the [Vermintide Modders Discord](/#/overview?id=resources).
 
 
 #### How to enable the Warhammer: End Times - Vermintide Workshop
