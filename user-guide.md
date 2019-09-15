@@ -79,7 +79,7 @@ The Vermintide 1 workshop is still in an open-beta phase. It's unlikely to chang
    ```
    ModsEnabled = true
    ```
-5. _[OPTIONAL]_ If you have either QoL or (old) VMF installed, the workshop version of VMF will refuse to launch. To disable QoL, head over to where the `vermintide.exe` executable is located (default install location: `C:\Program Files (x86)\Steam\steamapps\common\Warhammer End Times Vermintide\binaries`) and locate a file named `mod`. Change its name to whatever else, eg. `mod.disabled`.
+5. _[OPTIONAL]_ If you have either QoL or (old) VMF installed, the workshop version of VMF will refuse to launch. To disable QoL, head over to where the `vermintide.exe` executable is located (default install location: `C:\Program Files (x86)\Steam\steamapps\common\Warhammer End Times Vermintide\binaries`) and locate a file named `dinput8.dll`. Change its name to whatever else, eg. `dinput8.dll.disabled`.
 5. Open the game (with the launcher). The mods tab should be enabled. Open it and make sure they are enabled and the load order is correct.
 
 ----
