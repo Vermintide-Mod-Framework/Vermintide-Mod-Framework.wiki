@@ -27,16 +27,17 @@ A short title that will appear in the game browser.
 Difficulty levels compatible with this difficulty, according to this table:
 
 
-| Difficulty name       | Vermintide 1  | Vermintide 2  |
-| -                     | -             | -             |
-| `easy`                | Easy          | N/A           |
-| `normal`              | Normal        | Recruit       |
-| `hard`                | Hard          | Veteran       |
-| `harder`              | Nightmare     | Champion      |
-| `hardest`             | Cataclysm     | Legend        |
-| `survival_hard`       | Veteran       | N/A           |
-| `survival_harder`     | Champion      | N/A           |
-| `survival_hardest`    | Heroic        | N/A           |
+| Difficulty name       | Vermintide 1  | Vermintide 2      |
+| -                     | -             | -                 |
+| `easy`                | Easy          | N/A               |
+| `normal`              | Normal        | Recruit           |
+| `hard`                | Hard          | Veteran           |
+| `harder`              | Nightmare     | Champion          |
+| `hardest`             | Cataclysm     | Legend            |
+| `cataclysm`           | N/A           | Catacylsm (WoM)   |
+| `survival_hard`       | Veteran       | N/A               |
+| `survival_harder`     | Champion      | N/A               |
+| `survival_hardest`    | Heroic        | N/A               |
 
 
 <!--========================================================================-->
