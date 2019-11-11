@@ -93,7 +93,9 @@ Returns the mod description defined in its `mod_data`, or its internal name othe
 ### `VMFMod:is_enabled`
 + **Return type:** _[boolean]_
 
-Returns `true` if the mod is currently is enabled. This will always return `true` for non-togglable mods.
+Returns `true` if the mod is currently is enabled or is non-toggleable mods.
+
+!> **This function will return `true` when the mod is being loaded, even if the mod is disabled.** This behaviour may change in a future release of VMF, so to guarantee forward compatibility avoid calling `VMFMod:is_enabled` until the mod script finishes executing.
 
 
 <!--========================================================================-->
