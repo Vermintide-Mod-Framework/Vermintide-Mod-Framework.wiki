@@ -2,8 +2,13 @@
 
   + [Introduction](README)
   + [Overview](overview)
+
++ **Guides**
+
   + [Initial setup](initial-setup)
   + [End-user guide](user-guide)
+  + [Steam workshop](steam-workshop)
+  + [Sanctioning](sanctioning)
 
 + **Reference manual**
 
