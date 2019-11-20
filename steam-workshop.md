@@ -26,10 +26,9 @@ The workshop config file contains all the data needed to upload a mod to the wor
 Here are some tips:
 
 + **Good titles are descriptive but not too long.** Titles over ~25 characters (depending on the exact text width) are truncated when the mod appears in frontpage carousel.
-+ **
-+ **The first line of the description will appear in collections.**
++ **The first line of the description will appear in collections.** Adding a short one-line description can be helpful for people to know what your mod is about.
 + **Private mods will be accessible to collaborators.** This can be used to make private betas of mods.
-+ **Setting the `published_id` to `0L` will make Steam assign it a new id.** This can be useful when forking mods, or to make a beta version of a mod.
++ **Setting the `published_id` to `0L` will make Steam assign it a new id.** This can be useful when forking mods, or to make another branch of a mod (eg, for unsanctioned betas).
 
 
 <!--========================================================================-->
@@ -71,3 +70,5 @@ Workshop files are located in the following location:
 
 + **VT1** `C:\Program Files (x86)\Steam\steamapps\workshop\content\235540`
 + **VT2** `C:\Program Files (x86)\Steam\steamapps\workshop\content\552500`
+
+!> **VT1 mods MUST ONLY have a bundle file in them.** Any other file will cause an engine crash with an obtuse error message.
