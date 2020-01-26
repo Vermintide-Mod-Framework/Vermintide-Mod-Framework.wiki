@@ -52,7 +52,7 @@ Extra mutator settings. See [Mutators](mutators.md#mutator-settings)
 + Type: _[table]_
 + Default: `{}`
 
-Mod widget options definitions. See [Widgets](widgets.md)
+Mod widget options definitions. See [Widgets](widgets)
 
 
 <!--========================================================================-->
