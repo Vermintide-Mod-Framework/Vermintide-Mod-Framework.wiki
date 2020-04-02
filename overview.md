@@ -77,6 +77,7 @@ Bitsquid is the engine that powers Vermintide 1 and 2. It's fork of Autodesk Sti
 + [Stingray Lua API](https://help.autodesk.com/view/Stingray/ENU/?guid=__lua_ref_ns_stingray_html) (Can differ a little from Bitsquid Lua API)
 + [Bitsquid Development Blog](http://bitsquid.blogspot.com/)
 + [Bitsquid at Bitbucket](https://bitbucket.org/bitsquid/foundation/src/default/)
++ [Stingray Engine Code Walkthrough](https://www.youtube.com/playlist?list=PLUxuJBZBzEdxzVpoBQY9agA8JUgNkeYSV)
 
 
 <!--========================================================================-->
