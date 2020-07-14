@@ -7,7 +7,9 @@ This section contains a guide to get your feet wet with Vermintide modding.
 Download the modding SDK for the game you wish to mod from Steam (Library > Tools) and make yourself familiar with its contents.
 Both the documentation for Bitsquid, the game's engine, and instructions to Vermintide modding are bundled with the SDK.
 
-> **The Vermintide 1 SDK requires a key.** Ask for one in the [Official Discord](overview.md#resources).
+> **The Vermintide 1 SDK requires a key.** Ask for one in the [Vermintide Modder's Discord](overview.md#resources).
+
+> **If modding for Vermintide 2, switch to the latest beta branch in Steam.** You can do so right-clicking the _Warhammer: Vermintide 2 SDK_ > Properties... > Betas and selecting latest from the dropdown menu.
 
 
 <!--========================================================================-->
@@ -47,7 +49,7 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 
 
 <!--========================================================================-->
-## 6. Build Your First Mod
+## 6. Build your first mod
 
 1. In your mod setup folder, open the `vermintide-mod-builder` folder.
 2. Make sure the Steam Application is open.
@@ -61,10 +63,21 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 
 PS: If you can't find your mod page again or accidently exited it, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
 
+
 <!--========================================================================-->
-## 7. Developing Mods
+## 7. Developing mods
 
 Some quality of life options exist to make developing mods easier.
 
-1. With the Vermintide Mod Builder you can automatically build your mods using `vmb.exe watch [mod_name]`. [More in the documentation](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/wiki)
-2. You are able to reload mods in-game, if Developer Mode is enabled, using `Ctrl + Shift + R`. See the readme in the SDK folder for more information.
+1. Vermintide Mod Builder can automatically rebuild your mods whenever they are changed using the `vmb.exe watch [mod_name]` command. Refer to the [VMB documentation](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Builder/wiki) for more info.
+2. Mods can be reloaded in-game by pressing `Ctrl + Shift + R` if Developer Mode is enabled. To enable it, edit your `user_settings.config` file:
+
+   ```c
+   mod_settings = {
+     developer_mode = true  // Enables mod reloading via Ctrl+Shift+R.
+     log_level      = 1     // Sets the ModManager's log level. Levels are: error=1, warning=2, info=3, spew=4
+     disable_pcalls = false // Don't execute mod callbacks in a protected context. Has no effect if using VMF.
+   }
+   ```
+
+3. Join the community at the [Vermintide Modder's Discord](overview.md#resources)!
