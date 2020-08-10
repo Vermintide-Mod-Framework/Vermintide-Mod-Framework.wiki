@@ -4,8 +4,9 @@ This module provides utilities for modifying the behaviour of other functions.
 
 In essence, it allows mods to [monkey patch](https://en.wikipedia.org/wiki/Monkey_patch) any function.
 Its purpose is to allow multiple mods to hook into the same function in a compatible way.
+Also see [advice](https://en.wikipedia.org/wiki/Advice_(programming)) on Wikipedia.
 
-!> **When a toggable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
+!> **When a toggleable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
 
 
 <!--========================================================================-->
@@ -62,9 +63,9 @@ This is the core function that allows modders to alter any behaviour of Verminti
 
 !> **Handlers are NOT executed in protected mode.** Any uncaught error inside a hook handler will **crash the game**. Before using `hook`, check if [hook_safe](#VMFModhook_safe) can suit your needs.
 
-> **Each function can only hook into a function once.** This is controlled by the [`allow_rehooking`](mod-data.md#allow_rehooking) key in the mod's data definition.
+> **Each mod can only hook into a function once.** Hooking into the same function twice wil lhave no effect, unless the mod specifically tags itself to [`allow_rehooking`](mod-data.md#allow_rehooking).
 
-The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until all mods have finished loading.
+The first argument, `obj` can be a table or a string. If it is a string, it is interpreted as a path to an object, and its evaluation will be defered until the game enters `StateIngame` for the first time.
 
 **Parameters**
 
@@ -81,6 +82,7 @@ mod:hook(obj, "method", function(func, self, t, dt, ...)
   return func(self, self, t, dt, ...)
 end)
 ```
+
 You can also get results from the next function as well
 ```lua
 mod:hook(obj, "method", function(func, self, t, dt, ...)
@@ -92,13 +94,15 @@ mod:hook(obj, "method", function(func, self, t, dt, ...)
   end
 end)
 ```
+
+
 <!--========================================================================-->
 ### `VMFMod:hook_origin`
 Replace a function with a custom handler.
 
 !> **The same caveats of [`VMFMod:hook`](#VMFModhook) also apply here.** Before using `hook_origin`, check if [hook_safe](#hook_safe) can suit your needs.
 
-!> **There can only be one origin hook per function.** Avoid `hook_origin` to improve compatibility with other mods.
+!> **There can only be one origin hook per function.** Avoid `hook_origin` whenever possible to improve compatibility with other mods.
 
 Allows you to directly hook a function, replacing it. The original function will never be called. This hook will not be part of the hook chain proper, instead taking the place of the original function. There is a limit of a single origin hook for any given function.
 
