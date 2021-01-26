@@ -27,7 +27,7 @@
   + [Settings](settings)
   + [Textures](textures)
   + [Views](views)
-  + [Widgets](widgets)
+  + [Widgets (Mod Options)](widgets)
 
 + **External documentation**
 
