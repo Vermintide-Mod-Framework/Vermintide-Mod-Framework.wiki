@@ -18,18 +18,21 @@ There are three types of hooks. Here's a quick overview of the differences betwe
 + **Protected context?** Yes (errors are _not_ propagated).
 + **Use when** you want to be notified of an event.
 + **Caveats:** Think before modifying the arguments.
++ **Order of execution:** mod load order.
 
 #### Regular
 + **Executed when** the hooked function is called. The first hook is called which may in turn call the next one in the chain. The original function is always at the root (called last).
 + **Protected context?** No. Errors will crash the game.
 + **Use when** you want to modify the behaviour of a function.
 + **Caveats:** Hooks are _not_ required to call the next one in the chain, so your function may never be executed.
++ **Order of execution:** reverse mod load order.
 
 #### Origin
 + **Executed when** the hook chain reaches the end.
 + **Protected context?** No. Errors will crash the game.
 + **Use when** you want to _replace_ the original function.  The original function will never be executed.
 + **Caveats:** There can only be one origin hook per function, across all mods.
++ **Order of execution:** N/A.
 
 
 <!--========================================================================-->
