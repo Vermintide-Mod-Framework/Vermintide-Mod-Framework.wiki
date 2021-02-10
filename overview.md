@@ -87,3 +87,4 @@ The purpose of these tools is to operate on `.bundle` files that are used by the
 + [Vermintide Bundle Tool](https://github.com/Atvaark/VermintideBundleTool)
 + [Bundle Reader Beta Release](https://github.com/griffin02/BundleReaderBetaRelease)
 + [vermin-debundler](https://github.com/ManuelBlanc/vermin-debundler)
++ [VT2 Bundle Unpacker](https://gitlab.com/lschwiderski/vt2_bundle_unpacker)
