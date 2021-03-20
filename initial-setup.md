@@ -9,8 +9,6 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 
 > **The Vermintide 1 SDK requires a key.** Ask for one in the [Vermintide Modder's Discord](overview.md#resources).
 
-> **If modding for Vermintide 2, switch to the latest beta branch in Steam.** You can do so right-clicking the _Warhammer: Vermintide 2 SDK_ > Properties... > Betas and selecting latest from the dropdown menu.
-
 
 <!--========================================================================-->
 ## 2. Download the pre-made setup folder
@@ -59,9 +57,10 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 6. If prompted, enter `y` to agree to the **[Warhammer: Vermintide 2 EULA](https://store.steampowered.com/eula/552500_eula_0)**.
 7. If everything was installed correctly, your steam client will open to you're mod's page.
 8. Subscribe to your mod.
-9. When using the `_Create Mod` file, vmb will silently discover your mod tools and workshop folders, then create a configuration file named `.vmbrc`. Check to make sure there is a `.vmbrc` file in your mod setup folder.
+9. When using the `_Create Mod` file, vmb will silently discover your mod tools and workshop folders, and create a configuration file named `.vmbrc`. Check to make sure there is a `.vmbrc` file in your mod setup folder.
+10. Double-click the `_Build Mod` file to build your mod for the first time.
 
-PS: If you can't find your mod page again or accidently exited it, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
+PS: If you can't find your mod page again or accidentally exited it, navigate to your Steam profile and select 'Workshop Items' from the sidebar on the right, then the name of your mod.
 
 
 <!--========================================================================-->
