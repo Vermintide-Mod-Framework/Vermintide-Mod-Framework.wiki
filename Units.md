@@ -136,7 +136,8 @@ end)
 - Make sure it is enabled in the launcher
 - In game `/testModel` 
 - Take a couple steps forward and turn around
-![](./readmeImages/final.png)
+
+![First Cube](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/final.png)
 
 - **Note:** Reloading mods while the model is rendered will cause a crash
 
@@ -191,7 +192,7 @@ common = {
   }
 } 
 ```
-- Copy the png files from my textures folder into yours
+- Copy the png files from my textures folder into yours. You can use [these](https://github.com/Craven73/Vermintide-Mods/tree/master/ExampleCustomUnit/textures) or add your own
 - In the material folder, create a new filed named `textured.material`
 - Paste this in that file
 ```
@@ -260,4 +261,6 @@ variables = {
 ```
 - Reading through this you will see this enable the color and normal map
 - Change the material in your unit file to use this new textured material `Material = "materials/textured"`
-![](./readmeImages/textured.png)
+
+
+![Textured Cube](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/textured.png)
