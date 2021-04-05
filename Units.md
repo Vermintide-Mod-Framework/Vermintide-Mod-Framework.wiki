@@ -1,23 +1,4 @@
-# Example Custom Unit
-
-This documentation would not have been possible without [raindish](https://steamcommunity.com/id/raindish/) paving the way and figuring this all out.
-
-For any questions please join the modding [discord](https://discord.gg/EJ8uNxzyV8)
-
 ## Preparing Workspace
-- In order to compile units and textures you need to be on the latest branch of the verm sdk in steam. Right click on the SDK in steam, select properties, on the window that pops up select betas, and then select latest in the dropdown. ![](./readmeImages/beta.PNG)
-
-- Create your new mod as you normally would. Once you create the new mod you will need to move some files over from the SDK. Replace the core file in your mod with the one in the sdk and put the preprocessor config in the root of your mod.
-![](./readmeImages/sdkFiles.png)
-
-- At this point your mod should fail to build and you will need to remove some files out of the core folder. The files you need to remover are as follow, but it will tell you if you try and build it.
-```
-stingray_renderer/shader_libraries/gui.shader_source
-stingray_renderer/shader_libraries/terrain.shader_source
-stingray_renderer/shader_import/no_uvs.material
-stingray_renderer/shader_import/no_uvs_transparent.material
-```
-
 - Create three new folders in the root of the mod `units`, `materials`, and `textures`
 
 - Add the following lines to your `<mod-name>.package` file
@@ -39,7 +20,7 @@ texture = [
 * Open up blender
 * Export the cube model as an .fbx file and save it in the units folder
 * Take note of the renderables name and the material name as they will be used in the unit file
-![](./readmeImages/blender.PNG)
+![Blend Screenshot](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/blender.PNG)
 
 ## Create Material File 
  - In the material folder you created create a file called `yellow.material`, and paste the following text in it
