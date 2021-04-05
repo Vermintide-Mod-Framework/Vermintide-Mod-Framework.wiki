@@ -2,6 +2,8 @@
 - Create three new folders in the root of the mod `units`, `materials`, and `textures`
 
 - Add the following lines to your `<mod-name>.package` file
+
+#### Resource
 ```sjson
 unit = [
   "units/*"
