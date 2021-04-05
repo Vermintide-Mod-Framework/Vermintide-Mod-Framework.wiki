@@ -2,7 +2,7 @@
 - Create three new folders in the root of the mod `units`, `materials`, and `textures`
 
 - Add the following lines to your `<mod-name>.package` file
-```
+```sjson
 unit = [
   "units/*"
 ]
@@ -25,7 +25,7 @@ texture = [
 
 ## Create Material File 
  - In the material folder you created create a file called `yellow.material`, and paste the following text in it
- ```
+ ```sjson
 parent_material = "core/stingray_renderer/shader_import/standard"
 textures = {
 }
@@ -88,7 +88,7 @@ variables = {
 ## Create Unit File
  - In the units folder, create a file named `<name-of-fbx.unit>`
  - Place the following lines of text in that file note that the material and renderable names are the same as in blender. 
- ```
+ ```sjson
 materials = {
 	Material = "materials/yellow"
 }
@@ -145,7 +145,7 @@ end)
 
 - Create a file named `<name-of-fbx.physics>` in your units folder
 - Add the following lines to it
-```
+```sjson
 actors = [
 	{
 		enabled = true
@@ -171,7 +171,7 @@ actors = [
 - In the textures folder create 2 files `wood_basecolor.texture` and `wood_normal.texture` 
 - Paste the following lines in both the files
 - Change the `filename` in `wood_normal.texture` 
-```
+```sjson
 common = {
   input = {
     filename = "textures/wood_basecolor"
@@ -195,7 +195,7 @@ common = {
 - Copy the png files from my textures folder into yours. You can use [these](https://github.com/Craven73/Vermintide-Mods/tree/master/ExampleCustomUnit/textures) or add your own
 - In the material folder, create a new filed named `textured.material`
 - Paste this in that file
-```
+```sjson
 parent_material = "core/stingray_renderer/shader_import/standard"
 textures = {
     color_map = "textures/wood_basecolor"
