@@ -5,7 +5,7 @@
 
 - Add the following lines to your `<mod-name>.package` file
 
-#### Resource
+#### <mod-name>.package
 ```sjson
 unit = [
   "units/*"
@@ -29,6 +29,8 @@ texture = [
 
 ## Create Material File 
  - In the material folder you created create a file called `yellow.material`, and paste the following text in it
+
+#### yellow.material
  ```sjson
 parent_material = "core/stingray_renderer/shader_import/standard"
 textures = {
@@ -90,8 +92,10 @@ variables = {
  ```
 - Note: there are many possible options for this, but this is just supposed to be a simple example
 ## Create Unit File
- - In the units folder, create a file named `<name-of-fbx.unit>`
- - Place the following lines of text in that file note that the material and renderable names are the same as in blender. 
+ - In the units folder, create a file named `<name-of-fbx>.unit`
+ - Place the following lines of text in that file note that the material and renderable names are the same as in blender.
+
+#### <name-of-fbx>.unit 
  ```sjson
 materials = {
 	Material = "materials/yellow"
@@ -112,6 +116,8 @@ renderables = {
 
 ## Spawn your model
 - Add the following lines of code to you mod 
+
+#### <mod-name>.lua
 ```lua
 local unit_path = "units/Cube"
 
@@ -147,8 +153,10 @@ end)
 
 ## Adding Physics
 
-- Create a file named `<name-of-fbx.physics>` in your units folder
+- Create a file named `<name-of-fbx>.physics` in your units folder
 - Add the following lines to it
+
+#### <name-of-fbx>.physics
 ```sjson
 actors = [
 	{
@@ -175,6 +183,8 @@ actors = [
 - In the textures folder create 2 files `wood_basecolor.texture` and `wood_normal.texture` 
 - Paste the following lines in both the files
 - Change the `filename` in `wood_normal.texture` 
+
+#### wood_basecolor.texture
 ```sjson
 common = {
   input = {
@@ -199,6 +209,8 @@ common = {
 - Copy the png files from my textures folder into yours. You can use [these](https://github.com/Craven73/Vermintide-Mods/tree/master/ExampleCustomUnit/textures) or add your own
 - In the material folder, create a new filed named `textured.material`
 - Paste this in that file
+
+#### textured.material
 ```sjson
 parent_material = "core/stingray_renderer/shader_import/standard"
 textures = {
