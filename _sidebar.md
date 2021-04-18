@@ -1,15 +1,18 @@
-+ **Getting started**
++ **Welcome**
 
   + [Introduction](README)
   + [Overview](overview)
+  + [End-user guide](user-guide)
 
-+ **Guides**
++ **Modding Guides**
 
   + [Initial setup](initial-setup)
-  + [End-user guide](user-guide)
   + [Steam workshop](steam-workshop)
+  + **Custom Resources**
+    + [Units](units) 
+    + [Fonts](custom-fonts)
 
-+ **Reference manual**
++ **VMF API Reference**
 
   + [Chat](chat)
   + [Commands](commands)
@@ -28,8 +31,6 @@
   + [Views](views)
   + [Widgets (Mod Options)](widgets)
   + [Textures](textures)
-  + [Units](units)
-  + [Fonts](custom-fonts)
 
 
 + **External documentation**
