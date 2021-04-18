@@ -1,3 +1,5 @@
+# Using custom fonts
+
 ## Prerequisites
 - An .otf or .ttf font file
 - The Slug demo executable provided at [sluglibrary.com](https://sluglibrary.com/) ([archive](https://web.archive.org/web/20201108011212/http://sluglibrary.com/))
