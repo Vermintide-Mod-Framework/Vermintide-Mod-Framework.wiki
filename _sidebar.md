@@ -25,10 +25,12 @@
   + [Packages](packages)
   + [Safe calls](safe-calls)
   + [Settings](settings)
-  + [Textures](textures)
-  + [Units](units)
   + [Views](views)
   + [Widgets (Mod Options)](widgets)
+  + [Textures](textures)
+  + [Units](units)
+  + [Fonts](custom-fonts)
+
 
 + **External documentation**
 
