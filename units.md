@@ -147,7 +147,7 @@ end)
 - In game `/testModel` 
 - Take a couple steps forward and turn around
 
-![First Cube](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/final.png)
+![The cube rendering in game](https://i.imgur.com/uk8pQ8m.jpg)
 
 - **Note:** Reloading mods while the model is rendered will cause a crash
 
@@ -279,4 +279,4 @@ variables = {
 - Change the material in your unit file to use this new textured material `Material = "materials/textured"`
 
 
-![Textured Cube](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/textured.png)
+![The cube rendering in game with the wood texture](https://i.imgur.com/mWrDWdF.jpg)
