@@ -25,7 +25,7 @@ texture = [
 * Export the cube model as an .fbx file and save it in the units folder
 * Take note of the renderables name and the material name as they will be used in the unit file
 
-![Blend Screenshot](https://github.com/Craven73/Vermintide-Mods/blob/master/ExampleCustomUnit/readmeImages/blender.PNG)
+![Screenshot of Blender highlighting the Object and Material nodes](https://i.imgur.com/WliuRgn.png)
 
 ## Create Material File 
  - In the material folder you created create a file called `yellow.material`, and paste the following text in it
