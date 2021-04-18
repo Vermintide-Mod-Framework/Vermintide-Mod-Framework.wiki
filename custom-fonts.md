@@ -14,7 +14,7 @@ Using the `slugfont.exe` found in the `SlugDemo\Fonts` directory of the Slug dem
 
 ```
 slug = [
-  "path/to/MyFont.slug"
+  "path/to/MyFont"
 ]
 ```
 2. Use the path to your slug file as the font_material argument to UIRenderer.draw_text, e.g.
