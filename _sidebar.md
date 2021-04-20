@@ -9,6 +9,7 @@
   + [Initial setup](initial-setup)
   + [Steam workshop](steam-workshop)
   + **Custom Resources**
+    + [Textures](textures)
     + [Units](units) 
     + [Fonts](custom-fonts)
 
@@ -30,7 +31,6 @@
   + [Settings](settings)
   + [Views](views)
   + [Widgets (Mod Options)](widgets)
-  + [Textures](textures)
 
 
 + **External documentation**
