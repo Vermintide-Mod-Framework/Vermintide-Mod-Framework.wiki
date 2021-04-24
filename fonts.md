@@ -1,4 +1,4 @@
-# Using custom fonts
+# Custom fonts
 
 ## Prerequisites
 - An .otf or .ttf font file
