@@ -34,7 +34,7 @@ Difficulty levels compatible with this difficulty, according to this table:
 | `hard`                | Hard          | Veteran           |
 | `harder`              | Nightmare     | Champion          |
 | `hardest`             | Cataclysm     | Legend            |
-| `cataclysm`           | N/A           | Catacylsm (WoM)   |
+| `cataclysm`           | N/A           | Cataclysm (WoM)   |
 | `survival_hard`       | Veteran       | N/A               |
 | `survival_harder`     | Champion      | N/A               |
 | `survival_hardest`    | Heroic        | N/A               |
