@@ -64,7 +64,15 @@ PS: If you can't find your mod page again or accidentally exited it, navigate to
 
 
 <!--========================================================================-->
-## 7. Developing mods
+## 7. Start coding
+
+You will now find Lua files in the folder `scripts/mods/<mod_name>`. The file named `<mod_name>.lua` is the main entry point for your mod's logic.
+Open it in a text editor of your choice and start hacking away.
+
+Whenever you want to test your changes in-game, run `_Build Mod` as described above, then restart the game.
+
+<!--========================================================================-->
+## Option: Developer's QoL
 
 Some quality of life options exist to make developing mods easier.
 
