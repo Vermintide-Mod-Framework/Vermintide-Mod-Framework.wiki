@@ -72,7 +72,7 @@ Open it in a text editor of your choice and start hacking away.
 Whenever you want to test your changes in-game, run `_Build Mod` as described above, then restart the game.
 
 <!--========================================================================-->
-## Option: Developer's QoL
+## Optional: Developer's QoL
 
 Some quality of life options exist to make developing mods easier.
 
