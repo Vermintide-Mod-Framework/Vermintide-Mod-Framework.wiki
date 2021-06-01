@@ -4,7 +4,7 @@ This module provides utilities for modifying the behaviour of other functions.
 
 In essence, it allows mods to [monkey patch](https://en.wikipedia.org/wiki/Monkey_patch) any function.
 Its purpose is to allow multiple mods to hook into the same function in a compatible way.
-Also see [advice](https://en.wikipedia.org/wiki/Advice_(programming)) on Wikipedia.
+Also see [advice](https://en.wikipedia.org/wiki/Advice_%28programming%29) on Wikipedia.
 
 !> **When a toggleable mod is disabled, all of its hooks are disabled.** If this isn't desirable, you can re-enable them inside [`on_disabled`](events.md#on_disabled).
 
