@@ -66,7 +66,8 @@ Some notable modders have graciously uploaded the source code of their mods:
 + ManuelBlanc [Vermintide 1 & 2](https://github.com/ManuelBlanc/vermintide-mods)
 + RwAoNrDdOsM [Vermintide 2](https://github.com/RwAoNrDdOsM?tab=repositories) (separate repos per mod)
 + level3rat [Vermintide 2](https://github.com/level3rat/Vermintide-2-Mods)
-+ raindish [Vermintide 2](http://github.com/danreeves/vermintide-2-mods)
++ raindish [Vermintide 2](https://github.com/danreeves/vermintide-2-mods)
++ SkacikPL [Vermintide 2](https://github.com/SkacikPL/Vermintide-2-mods)
 > IamLupo's repository contains a precursor version of VMF. Although it shares the same name, it is _very_ different from the current VMF.
 
 
