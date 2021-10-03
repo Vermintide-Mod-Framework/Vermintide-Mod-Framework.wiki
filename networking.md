@@ -12,18 +12,18 @@ The basis for this system are [remote procedure calls](https://en.wikipedia.org/
 
 <!--========================================================================-->
 ### `VMFMod:network_register`
-Register a new remote procedure call.
+Register a hnadler for a remote procedure call (RPC).
 
 **Parameters**
 
 + `rpc_name` _[string]_ Name of the RPC.
 + `rpc_function` _[function]_ RPC handler.
   + `sender` _[peer_id]_ RPC sender is always the first parameter in `rpc_function`.
-  + `...` _[any]_ Other data recieved.
+  + `...` _[any]_ Other data received.
 
 <!--========================================================================-->
 ### `VMFMod:network_send`
-Execute a remote procedure call on a peer.
+Execute a remote procedure call (RPC) on a set of peers.
 
 **Parameters**
 
@@ -34,3 +34,25 @@ Execute a remote procedure call on a peer.
   + `"others"`: Executed on all remote peers.
   + A valid `peer_id`: Executed only for that peer. Cannot be own id.
 + `...` _[any]_ Data to send. Must be CSON serializable.
+
+
+<!--========================================================================-->
+## Examples
+
+### Changing an enemies scale
+
+```lua
+-- Register a handler. Clients must have the mod installed.
+mod:network_register("rpc_scale_unit", function(sender, unit_id, scale)
+	local unit = Managers.state.unit_storage:unit(unit_id)
+	if ALIVE[unit] then
+		Unit.set_local_scale(unit, 0, Vector3(scale, scale, scale))
+	end
+end)
+
+-- Define a helper function that calls the RPC after processing arguments.
+function mod.scale_unit_networked(unit, scale)
+	local unit_id = Managers.state.unit_storage:go_id(unit)
+	mod:network_send("all", unit_id, scale)
+end
+```
