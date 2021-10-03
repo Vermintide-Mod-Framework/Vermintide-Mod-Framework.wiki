@@ -78,25 +78,7 @@ The first argument, `obj` can be a table or a string. If it is a string, it is i
   + `func` _[function]_ Next function.
   + `...` _[any]_ Function arguments.
 
-If the next (or original) function `func` returns value(s) you can do a few things with it.
-To run the next function you can do this by just returning it.
-```lua
-mod:hook(obj, "method", function(func, self, t, dt, ...)
-  return func(self, self, t, dt, ...)
-end)
-```
-
-You can also get results from the next function as well
-```lua
-mod:hook(obj, "method", function(func, self, t, dt, ...)
-  local result = func(self, self, t, dt, ...)
-  if result then
-    mod:echo("Yay!")
-  else
-    mod:echo("Nay!")
-  end
-end)
-```
+See the [Examples](#Examples) below for more information.
 
 
 <!--========================================================================-->
@@ -153,7 +135,7 @@ Disable all the belonging to this mod.
 ## Examples
 
 ### Simple hook pattern
-This example illustrates a common pattern when hooking into functions.
+Hooking into a function allows modifying arguments and the output before it is returned.
 
 ```lua
 mod:hook(math, "cos", function(func, angle)
@@ -168,21 +150,23 @@ end)
 ```
 
 ### Kill all downed elves
-**Vermintide 1 only.** This simple mod kills the elf when she is downed.
+**Vermintide 1 only.** This simple hook kills the elf whenever she is downed.
 
 ```lua
-mod:hook(PlayerUnitHealthExtension, "_knock_down", function(func, self, unit)
+mod:hook(PlayerUnitHealthExtension, "_knock_down", function(func, self, unit, ...)
     local unit_owner = Managers.player:owner(unit)
     local hero_name = unit_owner:profile_display_name()
 
     -- If the elf is being knocked down, then she is instantly killed.
-    -- Notice that in this case `func` will never be called.
+    -- Notice that in this case `func` will never be called, so later hooks
+    -- and the original function won't execute.
     if hero_name == "wood_elf" then
         self:die(unit)
         return
     end
 
-    -- Tail-call the original function
-    return func(self, unit)
+    -- Tail-call the original function. Passing along a vararg with remaining
+    -- arguments makes the mod more robust to API changes in the game.
+    return func(self, unit, ...)
 end)
 ```
