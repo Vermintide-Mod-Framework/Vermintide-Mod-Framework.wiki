@@ -64,3 +64,6 @@ Window.set_cursor("cursors/my_mod/my_cursor") -- Path to the .mouse_cursor file 
 -- In order to reset the mouse cursor to the games default one
 Window.set_cursor("gui/cursors/mouse_cursor")
 ```
+
+#### See also
+[Stingray Docs: Window.set_cursor](https://help.autodesk.com/cloudhelp/ENU/Stingray-Help/lua_ref/obj_stingray_Window.html#sig_stingray_Window_set__cursor)
