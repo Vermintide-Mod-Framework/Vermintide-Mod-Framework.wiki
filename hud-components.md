@@ -18,7 +18,7 @@ Register a component with Vermintide 2's HUD.
   + `visibility_groups` _[table]_ (required) Array of visibility group names for the component to be included in. "alive" is most common.
   + `use_hud_scale` _[boolean]_ (optional) Set to 'true' if the component should scale with the rest of the HUD.
   + `validation_function` _[function]_ (optional) Function called by IngameHud to determine whether to create the component. Return 'true' from this function to enable the component. Exclude this parameter to always enable the component.
-    + `context` _[table]_ The current ui context.
+    + `ingame_ui_context` _[table]_ The current ui context.
     + `is_in_inn` _[boolean]_ True if the user is in the keep.
 
 **Returns**
@@ -35,8 +35,7 @@ ExampleComponent = class(ExampleComponent)
 
 -- Executed when the component is created; provided IngameHud and the current ui context
 function ExampleComponent:init(parent, ingame_ui_context)
-  self.parent = parent
-  self.ingame_ui_context = ingame_ui_context
+  Imgui.open_imgui()
 end
 
 -- Executed every frame; provided time since last updated, the current time, and the local player
@@ -45,13 +44,17 @@ function ExampleComponent:update(dt, t, player)
 
   Imgui.begin_window("Example Component")
   
-  local input = Keyboard.any_pressed()
+  self.input = Keyboard.any_pressed() or self.input
 
-  if input then
-    Imgui.text(Keyboard.button_name(input))
+  if self.input then
+    Imgui.text(Keyboard.button_name(self.input))
   end
 
   Imgui.end_window()
+end
+
+function ExampleComponent:destroy()
+  Imgui.close_imgui()
 end
 ```
 
@@ -67,7 +70,7 @@ mod:register_hud_component({
   visibility_groups = {
     "alive"
   },
-  validation_function = function (ingame_ui_context, is_in_inn)
+  validation_function = function (ingame_ui_context, is_in_inn)  -- Only enable the component if we're in the keep
     return is_in_inn
   end
 })
