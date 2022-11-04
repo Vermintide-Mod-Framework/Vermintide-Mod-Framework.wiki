@@ -124,7 +124,7 @@ mod:register_view(view_data)
 mod:handle_transition("open_custom_view")
 ```
 
-#### Keybind Widget
+#### Keybind
 ```lua
 -- mod_data.lua
 
