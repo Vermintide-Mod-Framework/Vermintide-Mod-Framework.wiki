@@ -55,7 +55,7 @@ Register a view with Vermintide's UI system.
 ```lua
 CustomView = class(CustomView)
 
--- Optional. Executed by `ingame_ui` when instantiating your custom view
+-- Optional. Executed when instantiating your custom view with `CustomView:new`
 function CustomView:init(ingame_ui_context)
   -- Good idea to create an input service here for use within the view
   local input_manager = ingame_ui_context.input_manager
