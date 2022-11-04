@@ -139,6 +139,8 @@ return {
         type = "keybind",
         keybind_type = "view_toggle",
         view_name = "custom_view_name",
+        keybind_trigger = "pressed",
+        default_value = {},
         transition_data = {
           open_view_transition_name = "open_custom_view",
           close_view_transition_name = "close_custom_view",
