@@ -46,3 +46,107 @@ Register a view with Vermintide's UI system.
 **Returns**
 
 + `success` _[boolean]_ Indicator of whether the function execution was successful.
+
+<!--========================================================================-->
+## Examples
+
+### Custom View Class
+
+```lua
+CustomView = class(CustomView)
+
+-- Optional. Executed by `ingame_ui` when instantiating your custom view
+function CustomView:init(ingame_ui_context)
+  -- Good idea to create an input service here for use within the view
+  local input_manager = ingame_ui_context.input_manager
+  input_manager:create_input_service("custom_view_name", "IngameMenuKeymaps", "IngameMenuFilters")
+  input_manager:map_device_to_service("custom_view_name", "keyboard")
+  input_manager:map_device_to_service("custom_view_name", "mouse")
+  input_manager:map_device_to_service("custom_view_name", "gamepad")
+  self.input_manager = input_manager
+end
+
+-- Optional. Executed by `ingame_ui` after transitioning to your custom view.
+-- Supplied the transition params that are supplied to the transition function
+function CustomView:on_enter(transition_params)
+  -- Disable other input services
+  local input_manager = self.input_manager
+  input_manager:block_device_except_service("custom_view_name", "keyboard", 1)
+  input_manager:block_device_except_service("custom_view_name", "mouse", 1)
+  input_manager:block_device_except_service("custom_view_name", "gamepad", 1)
+end
+
+-- Required. Executed by `ingame_ui` every tick.
+function CustomView:update(dt, t)
+
+end
+
+-- Required. Return our custom input service here.
+function CustomView:input_service()
+  return self.input_manager:get_service("custom_view_name")
+end
+```
+
+### Custom View Registration
+
+```lua
+local view_data = {
+  view_name = "custom_view_name",
+  view_settings = {
+    init_view_function = function(ingame_ui_context)
+      return CustomView:new(ingame_ui_context)
+    end,
+    active = {        -- Only enable in keep
+      inn = true,
+      ingame = false
+    },
+    blocked_transitions = {
+      inn = {},
+      ingame = {}
+    }
+  },
+  view_transitions = {
+    open_custom_view = function(ingame_ui)
+      ingame_ui.current_view = "custom_view_name"
+    end,
+    close_custom_view = function(ingame_ui)
+      ingame_ui.current_view = nil
+    end
+  }
+}
+mod:register_view(view_data)
+```
+
+### Opening Your Custom View
+
+#### Lua
+```lua
+mod:handle_transition("open_custom_view")
+```
+
+#### Keybind Widget
+```lua
+-- mod_data.lua
+
+return {
+  name = "",
+  description = "",
+  . . .
+  options = {
+    widgets = {
+      {
+        setting_id = "open_custom_view",
+        type = "keybind",
+        keybind_type = "view_toggle",
+        view_name = "custom_view_name",
+        transition_data = {
+          open_view_transition_name = "open_custom_view",
+          close_view_transition_name = "close_custom_view",
+          transition_fade = true
+        }
+      }
+    }
+  }
+}
+```
+
