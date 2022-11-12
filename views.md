@@ -121,7 +121,10 @@ mod:register_view(view_data)
 
 #### Lua
 ```lua
-mod:handle_transition("open_custom_view")
+local ignore_active_menu
+local should_fade
+local transition_params
+mod:handle_transition("open_custom_view", ignore_active_menu, should_fade, transition_params)
 ```
 
 #### Keybind
