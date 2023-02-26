@@ -1,32 +1,14 @@
 # Welcome to the VMF documentation!
 
-The Vermintide Mod Framework is an open-source, community-run framework of modules that provides enhanced modding capabilities and support for the [Vermintide](http://www.vermintide.com) game series. The framework is designed to be both independent and lightweight; making no changes to gameplay on its own.
+The Darktide Mod Framework is an open-source, community-run framework of modules that provides enhanced modding capabilities and support. The framework is designed to be both independent and lightweight; making no changes to gameplay on its own.
 
-VMF started as an unofficial modding toolkit made by dedicated fans of [Warhammer: The End Times – Vermintide](http://www.fatsharkgames.com/games/vermintide/). Since then, it has steadily  grown with the combined efforts of the community. What you see now is the culmination of the project, having been rewritten and redesigned to be a cornerstone of the official mod support.
+Mods created for the project may utilize:
 
-<!--========================================================================-->
-## How to use
-To get started making a mod, see the [Initial setup guide](initial-setup.md) for a quick guide to get you started.
+- Mod options
+- Shared function hooks
+- Chat commands
+- Keybinds
+- Rewritten, lightweight mod functions
+- An on-event call system
 
-To run VMF-based mods, install the appropriate version from the Steam Workshop:
-
-+ Vermintide 1 — https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781
-+ Vermintide 2 — https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612
-
-If you're interested to contributing to VMF itself, open a pull request in GitHub.
-
-
-<!--========================================================================-->
-## Copyright
-
-+ This site is **not** affiliated with Games Workshop or Fatshark.
-
-+ Vermintide Mod Framework is licensed under a [MIT License](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/blob/master/LICENSE).
-
-+ Except where otherwise noted, the
-<span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">VMF Documentation</span>
-on this site
-(<a xmlns:cc="http://creativecommons.org/ns#" href="https://vmf-docs.verminti.de" property="cc:attributionName" rel="cc:attributionURL">https://vmf-docs.verminti.de</a>)
-is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-
-+ Code snippets in the documentation are in the public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
+The Darktide Mod Framework is a fork of the Vermintide Mod Framework that originally started in Warhammer End Times: Vermintide as an unofficial modding platform. In the time since, the framework has been rewritten and redesigned with contributions from many unique members of the community; culminating in this unified project.
