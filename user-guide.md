@@ -13,7 +13,7 @@ Once it's installed, open the game launcher. Make sure the mod is enabled and th
 
 ----
 #### Why can't I use this mod in the official realm? What is the _Sanctioned Status_?
-> This subject only applies to Vermintide 2.
+> This section only applies to Vermintide 2.
 
 All mods can be used in the Modded Realm. To use a mod in the Official Realm, it must be approved by Fatshark by going through a sanctioning process. If you see a mod that you'd like to see sanctioned, click that upvote button.
 
@@ -64,11 +64,11 @@ C:\Users\john\AppData\Roaming\Fatshark\Vermintide 2\console_logs
 
 Note that the AppData folder is _hidden_ by default, so it might not be visible in the File Explorer.
 
-You can quickly access this location by opening a Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd> and pasting: `%AppData%\Fatshark\Vermintide 2\console_logs`.
+You can quickly access this location by opening a Windows File Explorer, selecting the address bar (shortcut: <kbd>Alt</kbd> + <kbd>D</kbd>) and pasting: `%AppData%\Fatshark\Vermintide 2\console_logs`.
 
 ----
 #### How to enable the Warhammer: End Times - Vermintide Workshop
-> This Subject only applies to Vermintide 1.
+> This section only applies to Vermintide 1.
 
 The Vermintide 1 workshop is still in an open-beta phase. It's unlikely to change, but it requires some steps to enable it.
 
