@@ -4,6 +4,8 @@ The Vermintide Mod Framework is an open-source, community-run framework of modul
 
 VMF started as an unofficial modding toolkit made by dedicated fans of [Warhammer: The End Times – Vermintide](http://www.fatsharkgames.com/games/vermintide/). Since then, it has steadily  grown with the combined efforts of the community. What you see now is the culmination of the project, having been rewritten and redesigned to be a cornerstone of the official mod support.
 
+> Looking to mod _Warhammer 40k: Darktide_? Check out our sister project, the [Darktide Modding Framework](https://dmf-docs.darkti.de)!
+
 <!--========================================================================-->
 ## How to use
 To get started making a mod, see the [Initial setup guide](initial-setup.md) for a quick guide to get you started.
