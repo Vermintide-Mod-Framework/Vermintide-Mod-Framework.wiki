@@ -41,7 +41,7 @@ Both the documentation for Bitsquid, the game's engine, and instructions to Verm
 ## 5. Subscribe to Vermintide Mod Framework
 
 1. Subscribe to VMF from the appropriate Steam Workshop page:
-   + **Vermintide 1** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781) or [Steam](steam://url/CommunityFilePage/1289946781). To enable Vermintide 1 Workshop please follow these [steps](https://vmf-docs.verminti.de/#/user-guide?id=how-to-enable-the-warhammer-end-times-vermintide-workshop)
+   + **Vermintide 1** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1289946781) or [Steam](steam://url/CommunityFilePage/1289946781). To enable Vermintide 1 Workshop please follow these [steps](https://vmf-docs.verminti.de/#/user-guide?id=how-to-enable-the-warhammer-end-times-vermintide-workshop).
    + **Vermintide 2** – Open in [Web](https://steamcommunity.com/sharedfiles/filedetails/?id=1369573612) or [Steam](steam://url/CommunityFilePage/1369573612).
 2. Adjust the mod load order in the launcher so it is the first (topmost) mod.
 
