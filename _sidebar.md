@@ -11,6 +11,7 @@
   + [Textures](textures)
   + [Units](units)
   + [Mouse Cursors](mouse-cursors)
++ [Sound](sound)
 
 
 + **VMF API reference**
