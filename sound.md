@@ -105,7 +105,7 @@ Click on the *...* button. A new window appears.\
 In the *Commands* section, replace the text with the following three lines:
 ```
 "$(WwiseExePath)\CopyStreamedFiles.exe" -info "$(InfoFilePath)" -outputpath "$(SoundBankPath)" -banks "$(SoundBankList)" -languages "$(LanguageList)"
-"D:\Wwise\wwise_exporter.exe" $(Platform) "$(SoundBankPath)" "D:\Wwise" "results" $(SoundBankListAsTextFile)
+"D:\Wwise\wwise_exporter.exe" $(Platform) "$(SoundBankPath)" "D:\Wwise" "results" "$(SoundBankListAsTextFile)"
 "D:\Wwise\wwise_fix.exe" "D:\Wwise\results"
 ```
 Make sure to replace the paths with yours! It should look like this:
