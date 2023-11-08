@@ -10,6 +10,7 @@
   + [Fonts](fonts)
   + [Textures](textures)
   + [Units](units)
+  + [Animations](animations)
   + [Mouse Cursors](mouse-cursors)
   + [Sound](sound)
 
