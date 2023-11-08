@@ -52,7 +52,7 @@ tolerance = {
 **Note:** No idea what the values in tolerance are for except one of them has to deal with hermition curve tolerance
 **Note 2:** Post Necromancer update it is neccessary for the third item in the `tolerance` list to be a float, in older versions of Vermintid 2 and in Vermintide 1 this is not the case.
 
-#### Creating Statemachine
+### Creating Statemachine
 
 - Under the same folder level as your `<name-of-unit>.unit` create a file called `<name-of-unit>.state_machine`
 
