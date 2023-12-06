@@ -204,6 +204,29 @@ Widget that allows user to set number value within certain range via widget's sl
 
 
 <!--========================================================================-->
+### Text
++ Setting type: _[text]_
+
+Allow the user to type in a freeform string.
+
+```lua
+{
+  setting_id      = "setting_id",
+  type            = "text",
+  default_value   = "Hello, World",
+  max_length      = 15,             -- optional
+  validate        = function(value) -- optional
+      return true                   -- optional
+  end                               -- optional
+}
+```
+
+**Options**
+
++ `max_length` _[number?]_ Defines the maximum number of characters allowed in the value.
++ `validate` _[function?]_ Defines a custom function which can restrict what values are considered valid for this setting. It takes a _[string]_ input and returns true if the input should be considered valid, or false/nil otherwise. If both `max_length` and `validate` are defined, then values will have to pass both checks.
+
+<!--========================================================================-->
 ## Example
 
 ```lua
