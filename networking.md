@@ -12,7 +12,7 @@ The basis for this system are [remote procedure calls](https://en.wikipedia.org/
 
 <!--========================================================================-->
 ### `VMFMod:network_register`
-Register a hnadler for a remote procedure call (RPC).
+Register a handler for a remote procedure call (RPC).
 
 **Parameters**
 
@@ -53,6 +53,6 @@ end)
 -- Define a helper function that calls the RPC after processing arguments.
 function mod.scale_unit_networked(unit, scale)
 	local unit_id = Managers.state.unit_storage:go_id(unit)
-	mod:network_send("all", unit_id, scale)
+	mod:network_send("rpc_scale_unit", "all", unit_id, scale)
 end
 ```
