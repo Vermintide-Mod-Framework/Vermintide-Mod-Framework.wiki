@@ -68,6 +68,7 @@ Some notable modders have graciously uploaded the source code of their mods:
 + level3rat [Vermintide 2](https://github.com/level3rat/Vermintide-2-Mods)
 + raindish [Vermintide 2](https://github.com/danreeves/vermintide-2-mods)
 + SkacikPL [Vermintide 2](https://github.com/SkacikPL/Vermintide-2-mods)
++ Osmium: [Vermintide 2](https://github.com/0sm1um/Dense-Onslaught)
 > IamLupo's repository contains a precursor version of VMF. Although it shares the same name, it is _very_ different from the current VMF.
 
 
