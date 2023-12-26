@@ -2,7 +2,7 @@
 
 ## Add a Physics Object
 
-We can add some ground to stand on by taking the the cube created in the [[units]] tutorial and adding it to the level's `unit = []` definitions.  Make sure you've enabled the physics actor for your unit.  The scale (scl) of this unit is deliberately chosen for use in the [[navmesh|Navmesh]] guide.
+We can add some ground to stand on by taking the the cube created in the [units](units.md) tutorial and adding it to the level's `unit = []` definitions.  Make sure you've enabled the physics actor for your unit.  The scale (scl) of this unit is deliberately chosen for use in the [navmesh](Navmesh.md) guide.
 ```sjson
 {
 	cameras = {
@@ -36,7 +36,6 @@ We can add some ground to stand on by taking the the cube created in the [[units
 }
 ```
 ![custom_level_01](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/assets/87997987/ef50d99f-584b-454f-91bb-c98cc2b0e334)
-_01.jpg]
 
 ## Add a Light
 #TODO
