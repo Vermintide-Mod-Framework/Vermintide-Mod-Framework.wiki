@@ -1,5 +1,5 @@
 # Enabling the ConflictDirector
-Once [[navmesh|Navmesh]] has been generated for a level, it is ready to have enemy AI, a.k.a. the Conflict Director, enabled. 
+Once [navmesh](Navmesh.md) has been generated for a level, it is ready to have enemy AI, a.k.a. the Conflict Director, enabled. 
 
 ## LevelSettings Table
 - Inside the level's, `LevelSettings` table definition make sure the dircector is changed from `level_editor` to one like `skaven` or `chaos`
