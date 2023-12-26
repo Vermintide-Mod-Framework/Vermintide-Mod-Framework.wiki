@@ -300,6 +300,6 @@ Now build the mod, and when in game; type `/"<my_level_name>"` into the chat. On
 ![custom_level](https://github.com/Vermintide-Mod-Framework/Vermintide-Mod-Framework/assets/87997987/5c75e7fd-8298-4c3a-aa57-8d66adfd5090)
 
 ## Adding onto the Level
-### [[Adding Units|Levels/Adding Units.md]]
-### [[Navmesh|Levels/Navmesh.md]]
-### [[Enabling the Conflict Director|Levels/Enabling the ConflictDirector.md]]
+### [[Adding Units|Adding Units.md]]
+### [[Navmesh|Navmesh.md]]
+### [[Enabling the Conflict Director|Enabling the ConflictDirector.md]]
