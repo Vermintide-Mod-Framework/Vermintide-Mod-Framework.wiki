@@ -11,7 +11,7 @@
 Without access to the Stingray engine, the current way to generate navmesh in Vermintide 2, requires you manually deifine the vertices of each nav triagnle with a `Vector3` object, "push" that triagnle to nav world and then generate your `.NavData` file. We are able to generate this `.NavData` due to the GwNavGeneration methods exposed by the `gwnav_pluginw64_dev.dll` from the SDK.
 
 #### Generation
-You will need to know the number of and 3-D vertex points that constittute your triangles, how you figure this out will not be covered here. Building off the cube physics unit defined in the [[Adding Units|Adding Units#add-a-physics-object]] guide, we can easily define our navmesh as two triangle with the vertices `Vector3(12, 16, 5), Vector3(-12, 16, 5), Vector3(12, -16, 5)` and `Vector3(-12, -16, 5), Vector3(-12, 16, 5), Vector3(12, -16, 5)`, respectively. To generate the corresponding navmesh, simple load into any level and run the following lua code, either through Execute Lua or from a a function built in your mod:
+You will need to know the number of and 3-D vertex points that constittute your triangles, how you figure this out will not be covered here. Building off the cube physics unit defined in the [Adding Units](Adding_Units.md) guide, we can easily define our navmesh as two triangle with the vertices `Vector3(12, 16, 5), Vector3(-12, 16, 5), Vector3(12, -16, 5)` and `Vector3(-12, -16, 5), Vector3(-12, 16, 5), Vector3(12, -16, 5)`, respectively. To generate the corresponding navmesh, simple load into any level and run the following lua code, either through Execute Lua or from a a function built in your mod:
 ```lua
 local world = Managers.world:world("level_world")
 local nav_world = GwNavGeneration.create(world)
