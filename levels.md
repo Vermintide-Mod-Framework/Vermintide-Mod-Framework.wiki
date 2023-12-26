@@ -286,6 +286,13 @@ LevelSettings["<my_level_name>"] = {
 }
 ```
 
+#### NetworkLookup table
+```lua
+level_id = mod.level_id or #NetworkLookup.level_keys + 1
+NetworkLookup.level_keys[level_id] = "<my_level_name>"
+NetworkLookup.level_keys["<my_level_name>"] = level_id
+```
+
 ## Starting the Level
 
 To easily start this level, we will use a chat command.
